@@ -1,4 +1,4 @@
-id,prompt,completion,origin,seed_id,category,human_edited
+id,prompt,completion,origin,seed_id,category,edited_in_review
 penziranytu-0001,Mennyi idő alatt épül fel egy jó hitelminősítés?,"Magyarországon nincs egyetlen, mindenki számára látható „hitelpontszám”: a bankok a Központi Hitelinformációs Rendszer (KHR) adatai és a saját szabályaik alapján minősítenek. A KHR a hitelszerződéseidet és azok törlesztését tartja nyilván, ezért jó hiteltörténetet az épít, ha van valamilyen hiteled vagy hitelkereted (például hitelkártya vagy áruhitel), és azt hónapról hónapra pontosan fizeted. Erre nincs hivatalos időkeret, de néhány hónapnyi, még inkább egy-két évnyi hibátlan törlesztés már látható előzmény. Sokat számít a rendszeres, igazolható jövedelem, és az is, hogy a törlesztőid ne vigyék el a fizetésed túl nagy részét.
 
 Ami ront: ha a lejárt tartozásod meghaladja a minimálbér összegét (2026-ban bruttó 322 800 forint), és ez több mint 90 napig fennáll, negatív adósként kerülsz a KHR-be. Az is hátrány, ha rövid időn belül sok hitelt igényelsz.

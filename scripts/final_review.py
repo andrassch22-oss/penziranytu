@@ -1,10 +1,12 @@
-"""Final human review of the Adaption run-2 output (data/final_hu_finance.jsonl, written by finalize_run2.py).
+"""Final manual review of the Adaption run-2 output (data/final_hu_finance.jsonl, written by finalize_run2.py).
 
 - Drops generated rows that are off-topic for Hungarian young adults (foreign tax systems, project management),
   trading-signal style questions, unclear/garbled questions, and rows with a wrong worked calculation.
 - Fixes factual errors Adaption introduced into seed rows and a few generated rows.
 - Replaces English words / non-Latin characters that Prompt Rephrase left in prompts and answers.
 Rewrites data/final_hu_finance.jsonl/.csv in place and records every change in data/intermediate/final_review_log.json.
+Also writes the result to data/intermediate/final_after_run2_review.jsonl (300 rows): that snapshot is the input of the
+next and last step, scripts/align_review.py, which produces the published data/final_hu_finance.jsonl (264 rows).
 """
 import csv
 import json
@@ -111,9 +113,11 @@ for r in rows:
 # renumber ids
 for k, r in enumerate(out):
     r["id"] = f"penziranytu-{k + 1:04d}"
-with open(ROOT / "data" / "final_hu_finance.jsonl", "w", encoding="utf-8") as f:
-    for r in out:
-        f.write(json.dumps(r, ensure_ascii=False) + "\n")
+(ROOT / "data" / "intermediate").mkdir(exist_ok=True)
+for path in (ROOT / "data" / "final_hu_finance.jsonl", ROOT / "data" / "intermediate" / "final_after_run2_review.jsonl"):
+    with open(path, "w", encoding="utf-8") as f:
+        for r in out:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
 with open(ROOT / "data" / "final_hu_finance.csv", "w", encoding="utf-8", newline="") as f:
     w = csv.DictWriter(f, fieldnames=["id", "prompt", "completion", "origin", "seed_id", "category", "checklist_score", "checklist_max"])
     w.writeheader()

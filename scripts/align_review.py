@@ -1,4 +1,4 @@
-"""Step 6: prompt-answer alignment and line-by-line fact review (human pass, December 2026).
+"""Step 6: prompt-answer alignment and line-by-line fact review (manual pass outside Adaption, December 2026).
 
 Reads  data/intermediate/final_after_run2_review.jsonl  (300 rows, output of final_review.py)
        data/intermediate/alignment_edits.json           (every decision of the review)
@@ -99,25 +99,25 @@ for r in rows:
     g["adaption_prompt"] = r["prompt"]          # the long prompt written by Adaption's Prompt Rephrase
     g["prompt"] = EDITS["prompts"][k]           # the aligned prompt
     g["completion"] = c
-    g["human_edited"] = k in touched            # completion changed in this review
+    g["edited_in_review"] = k in touched            # completion changed in this review
     assert not NON_LATIN.search(g["prompt"] + g["completion"]), r["id"]
     log["rows"][r["id"]] = {"prompt_changed": g["prompt"] != r["prompt"], **touched.get(k, {})}
     out.append(g)
 
 FIELDS = ["id", "prompt", "completion", "source_prompt", "adaption_prompt", "origin", "seed_id", "seed_response",
-          "sources", "category", "persona_injection", "checklist_score", "checklist_max", "human_edited"]
+          "sources", "category", "persona_injection", "checklist_score", "checklist_max", "edited_in_review"]
 with open(ROOT / "data" / "final_hu_finance.jsonl", "w", encoding="utf-8") as f:
     for g in out:
         f.write(json.dumps({k: g.get(k) for k in FIELDS}, ensure_ascii=False) + "\n")
 with open(ROOT / "data" / "final_hu_finance.csv", "w", encoding="utf-8", newline="") as f:
-    w = csv.DictWriter(f, fieldnames=["id", "prompt", "completion", "origin", "seed_id", "category", "human_edited"])
+    w = csv.DictWriter(f, fieldnames=["id", "prompt", "completion", "origin", "seed_id", "category", "edited_in_review"])
     w.writeheader()
     for g in out:
         w.writerow({k: g[k] for k in w.fieldnames})
 log["summary"] = {
     "rows_in": len(rows), "rows_out": len(out), "dropped": len(log["dropped"]),
     "prompts_changed": sum(v["prompt_changed"] for v in log["rows"].values()),
-    "completions_edited": sum(1 for g in out if g["human_edited"]),
+    "completions_edited": sum(1 for g in out if g["edited_in_review"]),
     "completions_rewritten": sum(1 for v in log["rows"].values() if v.get("rewritten")),
     "targeted_edits": len(EDITS["ops"]),
 }

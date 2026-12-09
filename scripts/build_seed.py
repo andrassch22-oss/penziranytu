@@ -1,6 +1,6 @@
 """Builds the seed dataset for the Hungarian personal-finance assistant.
 
-All instruction/response pairs were written by hand for this project (original
+All instruction/response pairs were written for this project (original
 content, released under CC BY 4.0). Facts that change over time are stated as of
 2026 and listed with the source used to check them in the `sources` field.
 """

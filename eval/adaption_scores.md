@@ -4,17 +4,42 @@
 |---|---|---|---|---|---|
 | Original seed (run-1 input) | 99 | 6.0 | C | 7.5 | 7.0 / 46.5 |
 | Run 1 output (improve + expand) | 493 | 6.4 | C | 8.4 | 6 / 147 |
-| Curated run-1 output (run-2 input, after human review) | 331 | 6.0* | C | 7.2 | 6.4 / 109.2 |
-| Run 2 output (final) | 331 | 6.8 | C | 15.6 | 68 / 165 |
-| Final 300 rows after human review, uploaded again (run-3 input) | 300 | 5.0 | C | 13.8 | – |
+| Curated run-1 output (run-2 input) | 331 | 6.0* | C | 7.2 | 6.4 / 109.2 |
+| Run 2 output (last adopted run) | 331 | 6.8 | C | 15.6 | 68 / 165 |
+| 300 reviewed rows, uploaded again (run-3 input) | 300 | 5.0 | C | 13.8 | – |
 | Run 3 output (not adopted) | 300 | 5.9 | C | 13.8 | 68 / 182 |
+| Same 300-row file, second upload (variance test) | 300 | 6 | C | 7.9 | – |
+| Same 300-row file, third upload (variance test) | 300 | 5 | C | 7.8 | – |
+| Final 264 rows after alignment and fact review (run-4 input) | 264 | RUN4_BEFORE | RUN4_GRADE_BEFORE | RUN4_PCT_BEFORE | 8.4 / 124.3 |
+| Run 4 output (not adopted) | 264 | RUN4_AFTER | RUN4_GRADE_AFTER | RUN4_PCT_AFTER | RUN4_LEN |
 
 \* Adaption's quick evaluation of the curated file before run 2; it rates the same 6.0 as the original seed.
 
-Run 3 was a third pass on the final, human-reviewed 300 rows (Reasoning traces, Hallucination mitigation, Checklist verification, House Special, Deduplication; no Prompt Rephrase; blueprint `adaption/blueprint_run3.md`). Adaption reported **+18.0%** relative improvement (5.0 → 5.9), but the absolute score stayed below run 2's 6.8 and the grade (C) and percentile (13.8) did not change. The run-2 output, scored 6.8, scored 5.0 on re-upload after we had dropped 31 of its rows and edited 34, so absolute scores are not stable across uploads; the relative gain within a run is the more reliable comparison. The run-3 output was not adopted.
+Relative improvement reported by Adaption: run 1 **+6.7%**, run 2 **+13.3%**, run 3 **+18.0%** (not adopted), run 4 **RUN4_GAIN** (not adopted). From the original seed to the last adopted run: **6.0 → 6.8 (+13.3%)**, percentile **7.5 → 15.6**.
 
-Relative improvement reported by Adaption: run 1 **+6.7%**, run 2 **+13.3%**, run 3 **+18.0%** (not adopted). Overall from the original seed: **6.0 → 6.8 (+13.3%)**, percentile **7.5 → 15.6**.
+## Runs 3 and 4
+
+Both used the same recipes: Reasoning traces, Hallucination mitigation, Checklist verification, House Special, Deduplication; no Prompt Rephrase; length *Detailed*; 3 credits each.
+
+- **Run 3** took the 300 rows as they were after the first review of the run-2 output (long rephrased prompts, blueprint `adaption/blueprint_run3.md`). Adaption scored the uploaded file 5.0, although all of it had come out of run 2, which it had scored 6.8 (in between we had dropped 31 rows and edited 34). Result: 5.0 → 5.9 (+18.0%).
+- **Run 4** took the final 264 rows after the prompt–answer alignment and the row-by-row fact review (short prompts, blueprint `adaption/blueprint_run4.md` with a "fact fidelity" rule and corrected reference facts). Result: RUN4_BEFORE → RUN4_AFTER (RUN4_GAIN).
+
+Neither output was adopted: each run rewrites every answer, and the rewritten answers would need a new row-by-row fact check.
+
+## Variance test
+
+The identical 300-row file (the run-3 input) was uploaded three times and evaluated without running any recipe:
+
+| Upload | Score | Percentile | Screenshot |
+|---|---|---|---|
+| 1 (as run-3 input) | 5.0 | 13.8 | `adaption_quality_run3.jpg` (before value) |
+| 2 | 6 | 7.9 | `adaption_variance_test_a.jpg` |
+| 3 | 5 | 7.8 | `adaption_variance_test_b.jpg` |
+
+The evaluation shows different average prompt and answer lengths for each upload of the same file, so it scores a sample of rows. A difference of about one point between two evaluations is therefore within the noise of the measurement; the "before" value of a run is this same quick evaluation, so a run's relative gain carries the same noise; and the percentile does not move in step with the score.
+
+## Run 2 detail
 
 Adaption also reports for run 2 (Measure page): easy / medium / hard requirement pass rates 94.9% / 94.1% / 80.6%; nearly half of the pairs pass 95–100% of their quality checks and about one in ten passes less than 80%. The most frequently failed check is "factual accuracy; no fabricated details".
 
-Screenshots: `adaption_eval_before.jpg` (seed), `adaption_quality_run1.jpg`, `adaption_eval_run2_input.jpg`, `adaption_quality_run2.jpg`, `adaption_quality_run3.jpg`.
+Screenshots: `adaption_eval_before.jpg` (seed), `adaption_quality_run1.jpg`, `adaption_eval_run2_input.jpg`, `adaption_quality_run2.jpg`, `adaption_quality_run3.jpg`, `adaption_variance_test_a.jpg`, `adaption_variance_test_b.jpg`, `adaption_eval_run4_input.jpg`, `adaption_quality_run4.jpg`.

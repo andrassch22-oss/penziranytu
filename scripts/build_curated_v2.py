@@ -1,4 +1,4 @@
-"""Builds data/curated_v2.jsonl: run-1 output after human review, ready for the second Adaption pass.
+"""Builds data/curated_v2.jsonl: run-1 output after manual review, ready for the second Adaption pass.
 
 Steps
 1. Drop Adaption-generated rows with high-risk flags (scripts/curate_run1.py): unverified figures, named
@@ -6,7 +6,7 @@ Steps
 2. Drop generated rows whose prompt is garbled Hungarian (hunspell, data/spellcheck_run1.json) unless the
    prompt can be repaired with a clear meaning (PROMPT_FIX), and rows with 5+ misspellings in the answer.
 3. Drop near-duplicate generated prompts (DUPLICATES).
-4. Repair specific seed rows by hand (SEED_FIX) and normalise small typos.
+4. Repair specific seed rows individually (SEED_FIX) and normalise small typos.
 5. Remove greeting filler ("Szia!") from the start of answers.
 """
 import json

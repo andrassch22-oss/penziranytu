@@ -3,7 +3,7 @@
 Usage: python3 scripts/finalize_run2.py <run2_export.jsonl>
 Writes data/final_hu_finance.jsonl and .csv with:
   id, prompt (Adaption-rephrased), completion (Adaption-improved), source_prompt (prompt sent to run 2),
-  origin (seed | adaption_expand_similar), seed_id, seed_response (original hand-written answer, seed rows only),
+  origin (seed | adaption_expand_similar), seed_id, seed_response (original seed answer, seed rows only),
   checklist_score, checklist_max
 """
 import csv
