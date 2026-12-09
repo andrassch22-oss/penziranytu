@@ -76,6 +76,10 @@ All Adaption steps were done in the Adaption web app (*Improve Data Quality* = A
 | After run 1 | 493 | 6.4 (+6.7%) | C | 8.4 |
 | Curated run-1 output | 331 | 6.0 | C | 7.2 |
 | **After run 2 (final)** | 331 | **6.8 (+13.3%)** | C | **15.6** |
+| Final 300 rows, uploaded again (run-3 input) | 300 | 5.0 | C | 13.8 |
+| After run 3 (not adopted) | 300 | 5.9 (+18.0%) | C | 13.8 |
+
+**Run 3 – a stability check.** To try to reach grade B we uploaded the final, human-reviewed 300 rows once more and ran a third pass (no Prompt Rephrase; Reasoning traces, Hallucination mitigation, Checklist verification, House Special and Deduplication; blueprint in `adaption/blueprint_run3.md`; 3 credits). Adaption scored the uploaded file **5.0**, although all of it had come out of run 2, which Adaption scored 6.8 (in between we had dropped 31 rows and edited 34). Run 3 raised it to **5.9 (+18.0%)**, the largest relative gain of the three runs, but grade and percentile stayed the same. We did not adopt the run-3 output: its absolute score is below run 2, and it would have needed a new line-by-line factual review. What we learned is that Adaption's absolute score can move by almost two points between uploads of nearly the same data, so we read the relative gain within one run as the more reliable signal.
 
 On the run-2 output Adaption reports easy / medium / hard requirement pass rates of 94.9% / 94.1% / 80.6%, and about half of the pairs pass 95–100% of their per-row quality checks. Its most frequently failed check is "factual accuracy; no fabricated details", which matches what we saw when reading the data and is why we added the human review steps.
 
@@ -83,7 +87,7 @@ On the run-2 output Adaption reports easy / medium / hard requirement pass rates
 
 **What improved, in plain terms:** the seed gave short, correct but bare answers. The final answers explain the rule, give a worked example where it helps, say that the figures are 2026 values that can change, name the official place to check, and end with one practical next step. The dataset also grew from 99 to 300 questions, covering topics the seed did not (e.g. family tax allowance, CSOK Plusz, home-office allowance, property-purchase duty, the szocho cap on capital income).
 
-**What did not reach our target:** we aimed for an Adaption score of 7.5 (grade B). The largest remaining gap is the factual-accuracy check on generated rows; we chose to remove rows we could not verify rather than keep a larger, riskier dataset.
+**What did not reach our target:** we aimed for an Adaption score of 7.5 (grade B). Neither run 2 nor a third run got there. The largest remaining gap is the factual-accuracy check on generated rows; we chose to remove rows we could not verify rather than keep a larger, riskier dataset.
 
 ## Limitations
 
