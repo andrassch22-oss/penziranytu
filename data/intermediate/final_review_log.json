@@ -183,6 +183,11 @@
    "pattern": "аспекtusokra"
   },
   {
+   "id": "penziranytu-0049",
+   "field": "prompt",
+   "pattern": "truncated rephrased prompt -> source prompt"
+  },
+  {
    "id": "penziranytu-0058",
    "field": "prompt",
    "pattern": "Mely形式k"
@@ -203,6 +208,11 @@
    "pattern": "Felkerülsz a listára, ha hitelszerződést kötsz, vagy ha tartozásod 90 napot megh"
   },
   {
+   "id": "penziranytu-0079",
+   "field": "prompt",
+   "pattern": "truncated rephrased prompt -> source prompt"
+  },
+  {
    "id": "penziranytu-0089",
    "field": "completion",
    "pattern": "a current (szabályokat|feltételeket)"
@@ -218,6 +228,11 @@
    "pattern": "bullet pointok segítségével"
   },
   {
+   "id": "penziranytu-0105",
+   "field": "prompt",
+   "pattern": "truncated rephrased prompt -> source prompt"
+  },
+  {
    "id": "penziranytu-0109",
    "field": "prompt",
    "pattern": "válaszkod"
@@ -226,6 +241,11 @@
    "id": "penziranytu-0109",
    "field": "prompt",
    "pattern": "Mention any fees, transaction costs, and tax implications associated with buying"
+  },
+  {
+   "id": "penziranytu-0123",
+   "field": "prompt",
+   "pattern": "truncated rephrased prompt -> source prompt"
   },
   {
    "id": "penziranytu-0131",
@@ -258,6 +278,11 @@
    "pattern": "a current (szabályokat|feltételeket)"
   },
   {
+   "id": "penziranytu-0211",
+   "field": "prompt",
+   "pattern": "truncated rephrased prompt -> source prompt"
+  },
+  {
    "id": "penziranytu-0215",
    "field": "prompt",
    "pattern": "válaszkod"
@@ -276,6 +301,11 @@
    "id": "penziranytu-0245",
    "field": "completion",
    "pattern": "A 20–120 ezer forint közötti nyitási bónuszok vonzók"
+  },
+  {
+   "id": "penziranytu-0271",
+   "field": "prompt",
+   "pattern": "truncated rephrased prompt -> source prompt"
   },
   {
    "id": "penziranytu-0287",
@@ -311,6 +341,11 @@
    "id": "penziranytu-0316",
    "field": "prompt",
    "pattern": "válaszkod"
+  },
+  {
+   "id": "penziranytu-0323",
+   "field": "prompt",
+   "pattern": "truncated rephrased prompt -> source prompt"
   },
   {
    "id": "penziranytu-0326",

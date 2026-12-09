@@ -21,7 +21,7 @@
   },
   "after": {
     "rows": 300,
-    "avg_prompt_words": 68.9,
+    "avg_prompt_words": 68.2,
     "avg_completion_words": 164.8,
     "exact_duplicate_prompts": 0,
     "near_duplicate_prompts": 0,

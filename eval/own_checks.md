@@ -5,7 +5,7 @@ Automatic checks run by `scripts/own_checks.py` (no LLM involved).
 | Check | Before (seed) | After (Adaption) |
 |---|---|---|
 | Rows | 99 | 300 |
-| Avg. prompt length (words) | 6.8 | 68.9 |
+| Avg. prompt length (words) | 6.8 | 68.2 |
 | Avg. completion length (words) | 46.7 | 164.8 |
 | Exact duplicate prompts | 0 | 0 |
 | Near-duplicate prompts (case/accents/punctuation ignored) | 0 | 0 |

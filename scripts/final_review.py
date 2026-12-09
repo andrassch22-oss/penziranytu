@@ -101,6 +101,10 @@ for r in rows:
             if new != r[f]:
                 log["fixed"].append({"id": r["id"], "field": f, "pattern": rx.pattern[:80]})
                 r[f] = new
+    if not re.search(r'[.?!:)\]*"”»]\s*$', r["prompt"].strip()):
+        # Prompt Rephrase cut a few prompts off at a closing quotation mark; fall back to the original question
+        log["fixed"].append({"id": r["id"], "field": "prompt", "pattern": "truncated rephrased prompt -> source prompt"})
+        r["prompt"] = sp
     assert not NON_LATIN.search(r["prompt"] + r["completion"]), r["id"]
     out.append(r)
 
