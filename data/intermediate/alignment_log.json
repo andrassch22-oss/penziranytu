@@ -1,0 +1,1707 @@
+{
+ "dropped": [
+  {
+   "id": "penziranytu-0011",
+   "source_prompt": "Milyen támogatásokat igényelhetek egyéni vállalkozóként?",
+   "reason": "vague answer with unverifiable grant details (accounting terms that do not apply to sole traders)"
+  },
+  {
+   "id": "penziranytu-0015",
+   "source_prompt": "Mennyi az aktuális minimum bére?",
+   "reason": "near-duplicate of seed row 0212 (minimum wage)"
+  },
+  {
+   "id": "penziranytu-0018",
+   "source_prompt": "Mi a legjobb módja a vészraktár építésére?",
+   "reason": "near-duplicate of 0006 (building an emergency fund); source question used a non-existent term"
+  },
+  {
+   "id": "penziranytu-0023",
+   "source_prompt": "Hogyan oszthatom meg a költségeket társbérlőimmel?",
+   "reason": "near-duplicate of seed row 0145 (sharing costs with flatmates)"
+  },
+  {
+   "id": "penziranytu-0042",
+   "source_prompt": "Milyen adókedvezmény illeti meg a nagycsaládokat?",
+   "reason": "near-duplicate of 0218 (allowances for families with several children)"
+  },
+  {
+   "id": "penziranytu-0060",
+   "source_prompt": "Mi a diverzifikáció a befektetéseknél?",
+   "reason": "near-duplicate of 0044 (what is diversification)"
+  },
+  {
+   "id": "penziranytu-0077",
+   "source_prompt": "Mik a legfontosabb változások az idei adótörvényben?",
+   "reason": "unverifiable claims about current tax-law changes"
+  },
+  {
+   "id": "penziranytu-0099",
+   "source_prompt": "Mi a különbség a fix és változó kamat között?",
+   "reason": "near-duplicate of 0030 (fixed vs variable interest)"
+  },
+  {
+   "id": "penziranytu-0132",
+   "source_prompt": "Hogyan kerülhetem el a banki kezelési díjakat?",
+   "reason": "near-duplicate of 0216 (avoiding account fees)"
+  },
+  {
+   "id": "penziranytu-0167",
+   "source_prompt": "Milyen adó terheli a bankbetétek kamatát?",
+   "reason": "near-duplicate of seed row 0140 (tax on deposit interest)"
+  },
+  {
+   "id": "penziranytu-0168",
+   "source_prompt": "Hogyan működik a diákhitel törlesztésének szüneteltetése?",
+   "reason": "near-duplicate of 0178 (pausing student-loan repayment)"
+  },
+  {
+   "id": "penziranytu-0173",
+   "source_prompt": "Hány hónapnyi kiadásra elég vésztartalékot érdemes tartani?",
+   "reason": "near-duplicate of seed row 0244 (size of the emergency fund)"
+  },
+  {
+   "id": "penziranytu-0179",
+   "source_prompt": "Mi az a TBSZ alapvetően?",
+   "reason": "near-duplicate of seed row 0025 (how the TBSZ works)"
+  },
+  {
+   "id": "penziranytu-0182",
+   "source_prompt": "Milyen adókedvezmény van a gyereknek?",
+   "reason": "near-duplicate of 0255/0218 (family tax allowance)"
+  },
+  {
+   "id": "penziranytu-0188",
+   "source_prompt": "Hogyan jelentsem be a külföldi számlámat az NAV-nak?",
+   "reason": "near-duplicate of 0133 (reporting a foreign bank account)"
+  },
+  {
+   "id": "penziranytu-0201",
+   "source_prompt": "Hogyan működik a diákhitel törlesztése?",
+   "reason": "factually wrong on student-loan repayment; topic covered by 0147 and 0192"
+  },
+  {
+   "id": "penziranytu-0203",
+   "source_prompt": "Hogyan igényelhetek támogatást napkollektor telepítéséhez?",
+   "reason": "unverifiable claims about a niche subsidy (solar collectors)"
+  },
+  {
+   "id": "penziranytu-0208",
+   "source_prompt": "Mi az az inflációs vészkörülmény?",
+   "reason": "question built on a non-existent term"
+  },
+  {
+   "id": "penziranytu-0209",
+   "source_prompt": "Milyen adót fizet a kriptovaluta?",
+   "reason": "near-duplicate of seed row 0013 (crypto taxation)"
+  },
+  {
+   "id": "penziranytu-0210",
+   "source_prompt": "Kérhető a diákhitel kamatköltségekre?",
+   "reason": "unclear question; answer contained a wrong statement about student-loan interest"
+  },
+  {
+   "id": "penziranytu-0237",
+   "source_prompt": "Milyen negyedéves adóelőleget kell fizetnem?",
+   "reason": "unverifiable business-tax advance rules"
+  },
+  {
+   "id": "penziranytu-0242",
+   "source_prompt": "Mi a legoptimálisabb vészraktár mérete?",
+   "reason": "answer about physical storage instead of an emergency fund"
+  },
+  {
+   "id": "penziranytu-0246",
+   "source_prompt": "Hogyan működik a részleges adómentesség?",
+   "reason": "near-duplicate of 0170 (under-25 income tax exemption)"
+  },
+  {
+   "id": "penziranytu-0253",
+   "source_prompt": "Mi a különbség a TBSZ és a normál számla között?",
+   "reason": "near-duplicate of seed row 0285 (TBSZ vs ordinary securities account)"
+  },
+  {
+   "id": "penziranytu-0261",
+   "source_prompt": "Hogyan építsem fel a vészpénzt?",
+   "reason": "near-duplicate of 0006 (building an emergency fund)"
+  },
+  {
+   "id": "penziranytu-0262",
+   "source_prompt": "Milyen adózási előnyei vannak a nyugdíjbefektetésnek?",
+   "reason": "near-duplicate of 0093 (tax effects of pension savings)"
+  },
+  {
+   "id": "penziranytu-0273",
+   "source_prompt": "Hogyan csökkentsem a banki költségeimet?",
+   "reason": "near-duplicate of 0216/0131 (reducing bank costs)"
+  },
+  {
+   "id": "penziranytu-0281",
+   "source_prompt": "Milyen banki költségekre kell figyelni?",
+   "reason": "near-duplicate of 0131 (bank costs); contained outdated cash-withdrawal limits"
+  },
+  {
+   "id": "penziranytu-0282",
+   "source_prompt": "Hogyan módosíthatom az adóelőlegemet önállóan?",
+   "reason": "unverifiable form number and procedure"
+  },
+  {
+   "id": "penziranytu-0283",
+   "source_prompt": "Mennyi a minimális bére Magyarországon?",
+   "reason": "near-duplicate of seed row 0212 (minimum wage)"
+  },
+  {
+   "id": "penziranytu-0284",
+   "source_prompt": "Mi a minimálbér nettó összege?",
+   "reason": "near-duplicate of seed row 0251 and 0231 (net minimum wage)"
+  },
+  {
+   "id": "penziranytu-0288",
+   "source_prompt": "Hogyan optimalizáljam a magas jövedelmem adózását?",
+   "reason": "speculative tax-optimisation advice with outdated figures"
+  },
+  {
+   "id": "penziranytu-0292",
+   "source_prompt": "Érdemes-e fix vagy változó kamatozású hitelt választani?",
+   "reason": "near-duplicate of seed row 0030 (fixed vs variable interest)"
+  },
+  {
+   "id": "penziranytu-0295",
+   "source_prompt": "Mi a legjobb módja a takarékosságnak?",
+   "reason": "near-duplicate of 0032 (best ways to save)"
+  },
+  {
+   "id": "penziranytu-0296",
+   "source_prompt": "Mekkora legyen a vésztartalékom havi kiadásaim alapján?",
+   "reason": "near-duplicate of seed row 0244 (size of the emergency fund)"
+  },
+  {
+   "id": "penziranytu-0297",
+   "source_prompt": "Mekkora legyen a vésztartalékom kezdő tőkével?",
+   "reason": "near-duplicate of seed row 0244 (size of the emergency fund)"
+  }
+ ],
+ "rows": {
+  "penziranytu-0001": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0002": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": [
+    "Fontos tudni, hogy a THM plafon szabályozása véd a túlzott kamatoktól, de a konkrét feltételek bankonként eltérnek."
+   ]
+  },
+  "penziranytu-0003": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0004": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0005": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0006": {
+   "prompt_changed": true
+  },
+  "penziranytu-0007": {
+   "prompt_changed": true
+  },
+  "penziranytu-0008": {
+   "prompt_changed": true
+  },
+  "penziranytu-0009": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0010": {
+   "prompt_changed": true
+  },
+  "penziranytu-0012": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0013": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0014": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0016": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0017": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": [
+    "Kerüld a felesleges banki költségeket: 50 000 forint feletti utalásnál 0,45%-os illeték terhel, amit csoportos beszedéssel vagy készpénzfelvétellel optimalizálhatsz."
+   ]
+  },
+  "penziranytu-0019": {
+   "prompt_changed": true
+  },
+  "penziranytu-0020": {
+   "prompt_changed": false,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0021": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0022": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0024": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0025": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0026": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": [
+    "Fontos tudnod, hogy magánszemélyként az 50 000 forint feletti utalások után 0,45%-os illetéket kell fizetned, amely az azonnali tranzakciókra is érvényes."
+   ]
+  },
+  "penziranytu-0027": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": [
+    "A kérdésedben szereplő 2024-es évre vonatkozó adatok már nem aktuálisak, mivel jelenleg 2026-ot írunk."
+   ]
+  },
+  "penziranytu-0028": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0029": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0030": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0031": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 5,
+   "deleted_sentences": [
+    "*   Szerződésváltozás bejelentése öt munkanapon belül.",
+    "Fontos tudni, hogy a közös költség és rezsi csak akkor támogatható, ha azok a bérleti díj részét képezik a szerződés szerint.",
+    "Ha a kapott támogatás meghaladja az igazolt költséget, a különbözet 50%-a után neked kell szja-t fizetned büntetésként.",
+    "A kamatmentes kölcsönök esetén a folyósítás gyakran a Magyar Államkincstáron keresztül történik, mely kezelési költséget számolhat fel."
+   ]
+  },
+  "penziranytu-0032": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0033": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0034": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": [
+    "A 50 000 forint feletti utalások után fizetendő 0,45%-os tranzakciós illeték miatt érdemes lehet a nagyobb összegeket csoportosítani, hogy csökkentsd a bankköltségeidet.",
+    "Ezek az adó- és illetékszabályok 2026-ra vonatkoznak, évente változhatnak, ezért mindig ellenőrizd a NAV vagy a Magyar Nemzeti Bank hivatalos közleményeit."
+   ]
+  },
+  "penziranytu-0035": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0036": {
+   "prompt_changed": true
+  },
+  "penziranytu-0037": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 4,
+   "deleted_sentences": [
+    "Menteség kizárólag törvényben rögzített speciális esetekben (pl. államháztartási szervek részére) fordul elő."
+   ]
+  },
+  "penziranytu-0038": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0039": {
+   "prompt_changed": true
+  },
+  "penziranytu-0040": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0041": {
+   "prompt_changed": true
+  },
+  "penziranytu-0043": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0044": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0045": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0046": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0047": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0048": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0049": {
+   "prompt_changed": true
+  },
+  "penziranytu-0050": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0051": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0052": {
+   "prompt_changed": true
+  },
+  "penziranytu-0053": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0054": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0055": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0056": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0057": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0058": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0059": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": [
+    "A lottónyeremények 2024 óta teljesen adómentesek."
+   ]
+  },
+  "penziranytu-0061": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": [
+    "*   **Kamatátvállalás:** Diákhitel1 esetén a szüneteltetés idején felmerülő kamatot az állam fizeti."
+   ]
+  },
+  "penziranytu-0062": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0063": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": [
+    "Ne feledd, hogy a pénzügyi tudatosság fejlesztése folyamatos folyamat, és a 2026-os adó- illetve illetékszabályok évente változhatnak, ezért érdemes a NAV vagy a Magyar Nemzeti Bank hivatalos tájékoztatóit figyelni."
+   ]
+  },
+  "penziranytu-0064": {
+   "prompt_changed": true
+  },
+  "penziranytu-0065": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0066": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0067": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0068": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0069": {
+   "prompt_changed": false,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0070": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": [
+    "50 000 forint feletti utalásoknál 0,45% illeték terheli a magánszemélyeket, amit érdemes ellenőrizni."
+   ]
+  },
+  "penziranytu-0071": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": [
+    "A 2026-os garantált minimumbér 373 200 forint."
+   ]
+  },
+  "penziranytu-0072": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0073": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 4,
+   "deleted_sentences": []
+  },
+  "penziranytu-0074": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0075": {
+   "prompt_changed": true
+  },
+  "penziranytu-0076": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0078": {
+   "prompt_changed": true
+  },
+  "penziranytu-0079": {
+   "prompt_changed": true
+  },
+  "penziranytu-0080": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0081": {
+   "prompt_changed": true
+  },
+  "penziranytu-0082": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 4,
+   "deleted_sentences": []
+  },
+  "penziranytu-0083": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0084": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0085": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": [
+    "A betétek védelmére vonatkozó szabályozások 2026-os adatok, évente módosulhatnak, ellenőrizd az MNB vagy a Magyar Államkincstár oldalán."
+   ]
+  },
+  "penziranytu-0086": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0087": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0088": {
+   "prompt_changed": true
+  },
+  "penziranytu-0089": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0090": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 4,
+   "deleted_sentences": [
+    "Mindkét esetben szükséges a Diákhitel Számla megnyitása a kiválasztott szolgáltatónál."
+   ]
+  },
+  "penziranytu-0091": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": [
+    "A hozamok ráadásul 28%-os adózósnak (SZJA és szocho) esnek, így nehezen állják meg a helyüket az inflációval szemben."
+   ]
+  },
+  "penziranytu-0092": {
+   "prompt_changed": true
+  },
+  "penziranytu-0093": {
+   "prompt_changed": true
+  },
+  "penziranytu-0094": {
+   "prompt_changed": false
+  },
+  "penziranytu-0095": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0096": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0097": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 4,
+   "deleted_sentences": []
+  },
+  "penziranytu-0098": {
+   "prompt_changed": true
+  },
+  "penziranytu-0100": {
+   "prompt_changed": true
+  },
+  "penziranytu-0101": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 4,
+   "deleted_sentences": []
+  },
+  "penziranytu-0102": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": [
+    "25 év alattiaként 2026-ban havi 715 765 forintig mentesülsz az SZJA alól."
+   ]
+  },
+  "penziranytu-0103": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0104": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": [
+    "Magyar bankszámláról történő utalásnál 50 000 forint felett 0,45 százalékos tranzakciós illeték terhelhet."
+   ]
+  },
+  "penziranytu-0105": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0106": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0107": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0108": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": [
+    "A konkrét árfolyamokat és hozamokat nem közlöm, mivel azok folyamatosan ingadoznak."
+   ]
+  },
+  "penziranytu-0109": {
+   "prompt_changed": false,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0110": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0111": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0112": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0113": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0114": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0115": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0116": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": [
+    "Fontos tudnod, hogy a 25 év alattiak havi 715 765 forintig mentesülnek az SZJA alól, ami sok esetben nagyobb megtakarítást eredményez, mint a hitellel kapcsolatos esetleges kedvezmények keresése."
+   ]
+  },
+  "penziranytu-0117": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0118": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 4,
+   "deleted_sentences": []
+  },
+  "penziranytu-0119": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0120": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0121": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0122": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0123": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0124": {
+   "prompt_changed": true
+  },
+  "penziranytu-0125": {
+   "prompt_changed": false
+  },
+  "penziranytu-0126": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 5,
+   "deleted_sentences": [
+    "A 2026-os garantált minimálbér 373 200 Ft, amely számos állami juttatás alapját képezi."
+   ]
+  },
+  "penziranytu-0127": {
+   "prompt_changed": true
+  },
+  "penziranytu-0128": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": [
+    "Vásárlás előtt mentsd le adataidat és tisztítsd meg a régi gépet az átadás vagy újrahasznosítás érdekében.",
+    "Az új eszköz beüzemelésekor azonnal telepítsd a biztonsági frissítéseket és regisztráld a garanciát."
+   ]
+  },
+  "penziranytu-0129": {
+   "prompt_changed": true
+  },
+  "penziranytu-0130": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0131": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0133": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0134": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0135": {
+   "prompt_changed": true
+  },
+  "penziranytu-0136": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0137": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0138": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0139": {
+   "prompt_changed": true
+  },
+  "penziranytu-0140": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0141": {
+   "prompt_changed": true
+  },
+  "penziranytu-0142": {
+   "prompt_changed": false,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0143": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0144": {
+   "prompt_changed": false,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": [
+    "Fontos tudnod, hogy a 50 000 forintot meghaladó összegű magánszemélyek közötti utalások után 0,45%-os tranzakciós illeték terheli a küldő felet, amit a bank automatikusan levon a folyósított összegből vagy külön terhel."
+   ]
+  },
+  "penziranytu-0145": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0146": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0147": {
+   "prompt_changed": true
+  },
+  "penziranytu-0148": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": [
+    "Az ÁFA-visszaigénylés és az SZJA-visszatérítés korábbi konstrukciók része volt, melyek feltételei folyamatosan változnak a kormányzati döntések alapján."
+   ]
+  },
+  "penziranytu-0149": {
+   "prompt_changed": true
+  },
+  "penziranytu-0150": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": [
+    "Készpénzes befizetés az ügyfélszolgálatokon nem lehetséges."
+   ]
+  },
+  "penziranytu-0151": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": [
+    "Használd ki a 25 év alattiak SZJA mentességét havi 715 765 Ft-ig."
+   ]
+  },
+  "penziranytu-0152": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0153": {
+   "prompt_changed": true
+  },
+  "penziranytu-0154": {
+   "prompt_changed": true
+  },
+  "penziranytu-0155": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0156": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0157": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0158": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": [
+    "A THM maximalizálása miatt a kamatok egységesek lehetnek, de az adminisztrációs díjak eltérőek."
+   ]
+  },
+  "penziranytu-0159": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0160": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0161": {
+   "prompt_changed": true
+  },
+  "penziranytu-0162": {
+   "prompt_changed": true
+  },
+  "penziranytu-0163": {
+   "prompt_changed": true
+  },
+  "penziranytu-0164": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0165": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": [
+    "A fogyasztási hitelek kamata nem csökkenthető adókedvezménnyel, így nincs lehetőséged a teher mérséklésére."
+   ]
+  },
+  "penziranytu-0166": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0169": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0170": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0171": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0172": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": [
+    "Fontos tudni, hogy a magánszemélyek közötti átutalások 50 000 forint felett tranzakciós illetékterhesek lehetnek, amit a bankok nem mindig vállalnak át."
+   ]
+  },
+  "penziranytu-0174": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0175": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 5,
+   "deleted_sentences": [
+    "Tíz év tagság után a szolgáltatás adómentes lehet."
+   ]
+  },
+  "penziranytu-0176": {
+   "prompt_changed": true
+  },
+  "penziranytu-0177": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0178": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0180": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0181": {
+   "prompt_changed": true
+  },
+  "penziranytu-0183": {
+   "prompt_changed": true
+  },
+  "penziranytu-0184": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 4,
+   "deleted_sentences": []
+  },
+  "penziranytu-0185": {
+   "prompt_changed": true
+  },
+  "penziranytu-0186": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 4,
+   "deleted_sentences": [
+    "Ellenőrizd a NAV-befizetések támogatását is, mivel egyes ajánlatok nem használhatóak adók fizetésére."
+   ]
+  },
+  "penziranytu-0187": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 4,
+   "deleted_sentences": []
+  },
+  "penziranytu-0189": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": [
+    "A transzferilleték szabályai miatt, amely 50 000 forint felett 0,45%, különösen fontos a készpénzfelvételek és utalások tervezése is.",
+    "Ezek az értékek a 2026-os szabályozást tükrözik, amelyek évente változhatnak, ezért mindig ellenőrizd a Magyar Nemzeti Bank vagy a NAV hivatalos közleményeit."
+   ]
+  },
+  "penziranytu-0190": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0191": {
+   "prompt_changed": false,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0192": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0193": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0194": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": [
+    "Ha dolgozol, a 2026-os bruttó minimálbér 322 800 forint, de a kezedbe ennél kevesebb érkezik az adók miatt.",
+    "Ezek az összegek éves szinten változhatnak, ezért mindig ellenőrizd a NAV vagy a KSH hivatalos adatait."
+   ]
+  },
+  "penziranytu-0195": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0196": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0197": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0198": {
+   "prompt_changed": true
+  },
+  "penziranytu-0199": {
+   "prompt_changed": true
+  },
+  "penziranytu-0200": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 4,
+   "deleted_sentences": []
+  },
+  "penziranytu-0202": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0204": {
+   "prompt_changed": true
+  },
+  "penziranytu-0205": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0206": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 4,
+   "deleted_sentences": []
+  },
+  "penziranytu-0207": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": [
+    "Nem jár kártalanítás azoknak, akik a befektetővédelmi rendszerből már korábban kifizetést kaptak, vagy ha az ügyfél maga okozta a vagyoni hiányt csalárd módon."
+   ]
+  },
+  "penziranytu-0211": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0212": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0213": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0214": {
+   "prompt_changed": true
+  },
+  "penziranytu-0215": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0216": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0217": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0218": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0219": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": [
+    "Ha mellette dolgozol, érdemes tisztában lenned azzal, hogy a 25 év alattiak SZJA-mentessége havi 715 765 forintig érvényes, ami növeli a nettó béredet."
+   ]
+  },
+  "penziranytu-0220": {
+   "prompt_changed": true
+  },
+  "penziranytu-0221": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": [
+    "Fontos tudnod, hogy a tranzakciós illeték szabályai szerint a 50 000 forint feletti átutalások után 0,45%-os levonás terheli a változó kiadásaidat is.",
+    "Ezek az értékek a 2026-os szabályozást tükrözik, melyeket a NAV és az MNB évente felülvizsgálhat."
+   ]
+  },
+  "penziranytu-0222": {
+   "prompt_changed": true
+  },
+  "penziranytu-0223": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0224": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0225": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": [
+    "Magánszemélyek esetén ötvenezer forint feletti utalásnál 0,45%-os tranzakciós illeték is terhelhet."
+   ]
+  },
+  "penziranytu-0226": {
+   "prompt_changed": true
+  },
+  "penziranytu-0227": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0228": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0229": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0230": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0231": {
+   "prompt_changed": true
+  },
+  "penziranytu-0232": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0233": {
+   "prompt_changed": true,
+   "rewritten": true,
+   "ops": 0,
+   "deleted_sentences": []
+  },
+  "penziranytu-0234": {
+   "prompt_changed": true
+  },
+  "penziranytu-0235": {
+   "prompt_changed": true
+  },
+  "penziranytu-0236": {
+   "prompt_changed": true
+  },
+  "penziranytu-0238": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0239": {
+   "prompt_changed": false,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0240": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 4,
+   "deleted_sentences": []
+  },
+  "penziranytu-0241": {
+   "prompt_changed": false
+  },
+  "penziranytu-0243": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0244": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 4,
+   "deleted_sentences": [
+    "Mivel 50 000 Ft feletti utalásoknál 0,45% tranzakciós illeték vonatkozik, érdemes kisebb részletekben gyűjteni.",
+    "Ez 2026-os adat, évente változhat, ellenőrizd a NAV honlapján."
+   ]
+  },
+  "penziranytu-0245": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": [
+    "Ha 25 év alatti vagy, a havi 715 765 forintos keretig SZJA-mentességet érhetsz el."
+   ]
+  },
+  "penziranytu-0247": {
+   "prompt_changed": true
+  },
+  "penziranytu-0248": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0249": {
+   "prompt_changed": true
+  },
+  "penziranytu-0250": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0251": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0252": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0254": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0255": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0256": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0257": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0258": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": [
+    "Figyelj a tranzakciós illetékre: 50 000 forint feletti megbízásoknál 0,45% illeték terhel, ezért érdemes nagyobb tételeket egyszerre kezelni."
+   ]
+  },
+  "penziranytu-0259": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0260": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0263": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0264": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0265": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 4,
+   "deleted_sentences": [
+    "A hitelezők szavazati joggal rendelkeznek, de késedelmi kamatok terhelnek.",
+    "A személyi hitelek THM-plafonja a jegybanki alapkamat és 24 százalékpont összege."
+   ]
+  },
+  "penziranytu-0266": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0267": {
+   "prompt_changed": true
+  },
+  "penziranytu-0268": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": [
+    "Fizetési késedelem esetén általában inkasszó lép életbe."
+   ]
+  },
+  "penziranytu-0269": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": [
+    "Ha külön számlák között utaltok, a transzferilleték 50 000 Ft felett 0,45%."
+   ]
+  },
+  "penziranytu-0270": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0271": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  },
+  "penziranytu-0272": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0274": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0275": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0276": {
+   "prompt_changed": true
+  },
+  "penziranytu-0277": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": [
+    "A 2026-os bruttó minimálbér 322 800 forint, ehhez igazítsd a terveidet."
+   ]
+  },
+  "penziranytu-0278": {
+   "prompt_changed": true
+  },
+  "penziranytu-0279": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": [
+    "A szabályok a 2024. december 31. után kötött szerződésekre egységesen vonatkoznak, bevonva a szociális hozzájárulási adót is."
+   ]
+  },
+  "penziranytu-0280": {
+   "prompt_changed": true
+  },
+  "penziranytu-0285": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0286": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 6,
+   "deleted_sentences": []
+  },
+  "penziranytu-0287": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0289": {
+   "prompt_changed": false,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": []
+  },
+  "penziranytu-0290": {
+   "prompt_changed": true
+  },
+  "penziranytu-0291": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0293": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": [
+    "A betétek esetén érdemes kihasználni az ingyenes utalási keretet, mivel 50 000 forint felett már tranzakciós illeték terheli a mozgásokat."
+   ]
+  },
+  "penziranytu-0294": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0298": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 1,
+   "deleted_sentences": [
+    "Magánszemélyek közötti átutalásoknál 50 000 forint felett 0,45%-os tranzakciós illeték terheli a műveletet, ami szintén 2026-os adat, évente változhat, ellenőrizd a NAV honlapján."
+   ]
+  },
+  "penziranytu-0299": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 3,
+   "deleted_sentences": []
+  },
+  "penziranytu-0300": {
+   "prompt_changed": true,
+   "rewritten": false,
+   "ops": 2,
+   "deleted_sentences": []
+  }
+ },
+ "summary": {
+  "rows_in": 300,
+  "rows_out": 264,
+  "dropped": 36,
+  "prompts_changed": 253,
+  "completions_edited": 206,
+  "completions_rewritten": 22,
+  "targeted_edits": 402
+ }
+}

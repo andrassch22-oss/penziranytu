@@ -20,21 +20,21 @@
     "contradiction_examples": []
   },
   "after": {
-    "rows": 300,
-    "avg_prompt_words": 68.2,
-    "avg_completion_words": 164.8,
+    "rows": 264,
+    "avg_prompt_words": 8.1,
+    "avg_completion_words": 162.3,
     "exact_duplicate_prompts": 0,
     "near_duplicate_prompts": 0,
     "hungarian_share": 1.0,
-    "official_source_share": 0.827,
-    "next_step_share": 0.933,
+    "official_source_share": 0.814,
+    "next_step_share": 0.939,
     "key_fact_rows": {
-      "interest tax 15% SZJA + 13% szocho = 28%": 62,
-      "2026 under-25 SZJA exemption cap = 715 765 Ft/month": 43,
-      "2026 gross minimum wage = 322 800 Ft": 19,
-      "deposit insurance 100 000 EUR": 26,
-      "voluntary pension fund credit cap 150 000 Ft": 17,
-      "TBSZ: 5-year lock-up, tax-free after 5 years": 56
+      "2026 gross minimum wage = 322 800 Ft": 14,
+      "interest tax 15% SZJA + 13% szocho = 28%": 49,
+      "2026 under-25 SZJA exemption cap = 715 765 Ft/month": 30,
+      "TBSZ: 5-year lock-up, tax-free after 5 years": 52,
+      "deposit insurance 100 000 EUR": 23,
+      "voluntary pension fund credit cap 150 000 Ft": 15
     },
     "key_fact_contradictions": {},
     "contradiction_examples": []

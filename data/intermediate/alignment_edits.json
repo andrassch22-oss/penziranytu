@@ -1,0 +1,2683 @@
+{
+ "_comment": "Human alignment and fact review of the 300-row dataset (December 2026). Keys are the last four digits of the row id. 'prompts' holds the final prompt of every kept row; 'drops' the removed rows with reasons; 'rewrites' full replacements of the completion; 'ops' targeted edits applied in order: sub = replace exact text, del = delete the sentence containing the snippet, ins = insert a sentence after the sentence containing the snippet.",
+ "prompts": {
+  "0001": "Mennyi idő alatt épül fel egy jó hitelminősítés?",
+  "0002": "Kérlek, sorold fel azokat a dokumentumokat, amelyek általában szükségesek egy lakáshitel igényléséhez Magyarországon.",
+  "0003": "Kérlek, lépésről lépésre ismertesd a családi pótlék igénylésének folyamatát Magyarországon.",
+  "0004": "Kérlek, magyarázd el, mi az a lakástakarékpénztár (LTP).",
+  "0005": "Mit jelent a kockázat és a hozam kapcsolata a befektetéseknél?",
+  "0006": "Kérlek, adj lépésről lépésre haladó útmutatót a pénzügyi tartalék kiépítéséhez.",
+  "0007": "Milyen adót kell fizetnem magánszemélyként, ha eladom az autómat? Kérlek, mutasd be a vonatkozó szabályokat, az adókötelezettség feltételeit, a lehetséges mentességeket és a fizetendő összeg kiszámításának módját a jelenlegi magyar jogszabályok alapján.",
+  "0008": "Érdemes-e diákhitelt felvenni külföldi tanulmányokhoz?",
+  "0009": "Kérlek, érthetően magyarázd el, hogyan működik a kamatszámítás hitelek esetén.",
+  "0010": "Mi az infláció, és miért fontos a megtakarításaimnál?",
+  "0012": "Hogyan ismerem fel az adathalász (phishing) e-mailt vagy SMS-t?",
+  "0013": "Hogyan kell adózni a kriptovaluták után?",
+  "0014": "Sorold fel és mutasd be azokat a befektetési típusokat, amelyek rendszeres havi bevételt biztosítanak.",
+  "0016": "Kérlek, érthetően magyarázd el, hogyan lehet csökkenteni a fizetendő adót tőkeveszteség elszámolásával.",
+  "0017": "Kérlek, adj lépésről lépésre haladó útmutatót a havi költségek hatékony tervezéséhez.",
+  "0019": "Kérlek, érthetően ismertesd a betéti kártya és a hitelkártya közötti főbb különbségeket.",
+  "0020": "Mi az a szocho?",
+  "0021": "Mennyi a személyi kölcsönök maximális futamideje?",
+  "0022": "Felhívtak a bankomtól, és kérték az SMS-ben kapott kódot. Mit tegyek?",
+  "0024": "Mit jelent a cafeteria a munkahelyi juttatásoknál?",
+  "0025": "Kérlek, érthetően magyarázd el a TBSZ (Tartós Befektetési Számla) működését.",
+  "0026": "Mi az az azonnali átutalás?",
+  "0027": "Mennyi illeték terheli a lakásvásárlást 2026-ban Magyarországon?",
+  "0028": "Hogyan működnek a magyar állampapírok?",
+  "0029": "Milyen adókötelezettségei vannak egy vállalkozónak Magyarországon?",
+  "0030": "Mi a különbség a fix és a változó kamatozású hitel között?",
+  "0031": "Kérlek, érthetően magyarázd el, hogyan működik a munkáltatói lakhatási támogatás Magyarországon.",
+  "0032": "Kérlek, sorold fel a pénz megtakarításának leghatékonyabb módszereit.",
+  "0033": "Mi az a CFD vagy tőkeáttételes kereskedés, és érdemes-e kezdőként?",
+  "0034": "Hogyan tudom követni, mire költöm a pénzem?",
+  "0035": "Mit jelent a nullaalapú költségvetés?",
+  "0036": "Kérlek, érthetően fejtsd ki a lakáshitel és a fogyasztási hitel közötti főbb különbségeket.",
+  "0037": "Kérlek, ismertesd az ingatlanvásárláskor fizetendő vagyonszerzési illeték mértékét Magyarországon.",
+  "0038": "Hogyan ellenőrizhetem a hitelképességemet online?",
+  "0039": "Hogyan tárgyaljam meg a fizetésemet az első munkahelyemen?",
+  "0040": "Mi az a részvény?",
+  "0041": "Mennyi a személyi kölcsönök THM-jének felső határa 2026-ban?",
+  "0043": "Kérlek, érthetően fejtsd ki a megtakarítási számla és a befektetési számla közötti főbb különbségeket.",
+  "0044": "Mi a diverzifikáció?",
+  "0045": "Mit jelent a számlakivonat, és mit nézzek rajta?",
+  "0046": "Mi az a kötvény?",
+  "0047": "Mi a devizakockázat a befektetéseimnél?",
+  "0048": "Milyen szabályok vonatkoznak a külföldi munkavégzés adózására?",
+  "0049": "Kérlek, adj gyakorlati tanácsokat arra vonatkozóan, hogyan kerülhetem el a hitelkártya-kamatok fizetését.",
+  "0050": "Milyen adózási formát érdemes választani külföldi befektetések esetén?",
+  "0051": "Van-e állami támogatás a fiatalok lakáshiteléhez Magyarországon?",
+  "0052": "Mi a legjobb megtakarítási stratégia egyetemistáknak?",
+  "0053": "Mikor férek hozzá a nyugdíjpénztárban lévő pénzemhez?",
+  "0054": "Kérlek, ismertesd az aranybefektetés lehetőségeit Magyarországon.",
+  "0055": "Milyen befektetési stratégiát érdemes követnem egyetemistaként?",
+  "0056": "Milyen feltételei vannak a CSOK Plusz igénylésének?",
+  "0057": "Lekötött betét vagy állampapír, melyik jobb?",
+  "0058": "Hogyan diverzifikáljam a befektetéseimet biztonságosan?",
+  "0059": "Kérlek, ismertesd a magyarországi adózási szabályokat a szerencsejátékból származó nyeremények után.",
+  "0061": "Kérlek, ismertesd a Diákhitel törlesztési kedvezményeinek feltételrendszerét.",
+  "0062": "Kell adót fizetnem a diákmunka után?",
+  "0063": "Mi az az impulzusvásárlás, és hogyan kerülhetem el?",
+  "0064": "Ha nagyot esik a tőzsde, adjam el a befektetéseimet?",
+  "0065": "Van a Diákhitelnek kamatmentes időszaka?",
+  "0066": "Van felső határa a hitelek THM-ének?",
+  "0067": "Milyen költségek vannak a részvényvásárlásnál?",
+  "0068": "Mi az a KHR lista, és mikor kerülök fel rá?",
+  "0069": "Mi a különbség a bruttó és a nettó fizetés között?",
+  "0070": "Kérlek, ismertesd a bankszámlakivonat hibáinak ellenőrzésére szolgáló lépéseket.",
+  "0071": "Hogyan spóroljak, ha kevés a jövedelmem, például diákként?",
+  "0072": "Milyen részvényalapot válasszak növekedési célra?",
+  "0073": "Mi az az szja-bevallás, és kell-e foglalkoznom vele?",
+  "0074": "Mi a FixMÁP?",
+  "0075": "Milyen adók és járulékok terhelik a magyar munkavállaló bruttó bérét?",
+  "0076": "Mennyi idő alatt térül meg egy ETF (tőzsdén kereskedett alap) befektetés?",
+  "0078": "Mennyit kell félretennem, ha 5 év múlva szeretnék önerőt egy lakáshoz?",
+  "0079": "Kérlek, érthetően magyarázd el, hogyan működik a kamatszámítás a banki betéteknél.",
+  "0080": "Milyen adókedvezmények járnak egyetemistáknak?",
+  "0081": "Mennyi önerő szükséges lakásvásárláshoz hitel felvétele esetén?",
+  "0082": "Kérlek, adj útmutatót arról, hogyan válasszak megfelelő életbiztosítást.",
+  "0083": "Milyen időtávot érdemes választani a kötvényalapokba történő befektetéshez?",
+  "0084": "Kérlek, lépésről lépésre magyarázd el, hogyan ellenőrizhetem a KHR (Központi Hitelinformációs Rendszer) listán szereplő személyes adataimat.",
+  "0085": "Hogyan ismerem fel a befektetési csalást?",
+  "0086": "Hol érdemes vészhelyzeti tartalékot tartani?",
+  "0087": "Most kaptam meg az első fizetésemet. Hogyan osszam be?",
+  "0088": "Mi az a THM?",
+  "0089": "Milyen szempontok alapján válasszak bankszámlát?",
+  "0090": "Kérlek, sorold fel érthetően a Diákhitel felvételének aktuális feltételeit Magyarországon.",
+  "0091": "Érdemes lakástakarékot kötni?",
+  "0092": "Miért drága külföldön a kártyás fizetés, és hogyan spórolhatok?",
+  "0093": "Kérlek, ismertesd a nyugdíjbefektetések adóhatásait.",
+  "0094": "Mi a legbiztosabb rövid távú befektetés?",
+  "0095": "Kérlek, sorold fel és ismertesd a Magyarországon elérhető kötvénytípusokat.",
+  "0096": "Mekkora a korrelációs kockázat a portfóliómban?",
+  "0097": "Hogyan vehetek állampapírt?",
+  "0098": "Melyik állampapír típus a legideálisabb választás kezdő befektetők számára?",
+  "0100": "Milyen államilag támogatott nyugdíj-megtakarítások vannak?",
+  "0101": "Hányszor vehetek fel ingyen készpénzt havonta?",
+  "0102": "Kérlek, érthetően mutasd be a magyar pénzügyi rendszer működését.",
+  "0103": "Milyen típusú magyar állampapírok léteznek?",
+  "0104": "Érdemes külföldi fintech appot (például neobankot) használni utazáshoz?",
+  "0105": "Kérlek, ismertesd a CSOK Plusz igénylésének folyamatát házaspárok számára.",
+  "0106": "Biztos, hogy nem veszíthetek az állampapíron?",
+  "0107": "Mennyi adójóváírást kapok a nyugdíj-megtakarításom után?",
+  "0108": "Mi a BUX?",
+  "0109": "Mi az a pozitív KHR adatátadás?",
+  "0110": "Kérlek, sorold fel és mutasd be a Magyar Államkincstárnál jelenleg elérhető állampapír-típusokat.",
+  "0111": "Hogyan működik a hitelkártya türelmi ideje?",
+  "0112": "Milyen adókedvezmények járnak a fiataloknak Magyarországon?",
+  "0113": "Mit tegyek, ha elvesztettem a bankkártyámat?",
+  "0114": "Mennyit kell befizetnem a nyugdíjpénztárba a maximális adójóváíráshoz?",
+  "0115": "Mire figyeljek, ha megbízási szerződéssel dolgozom?",
+  "0116": "Levonható-e a jelzáloghitel kamata az adóalapomból?",
+  "0117": "Kérlek, lépésről lépésre ismertesd a magyarországi házfelújítási támogatás igénylésének folyamatát.",
+  "0118": "Kérlek, ismertesd a bankváltás folyamatát hitelkiváltás céljából Magyarországon.",
+  "0119": "Mi az a Diákhitel1 és a Diákhitel2?",
+  "0120": "Mennyi illetéket kell fizetnem öröklés esetén?",
+  "0121": "Kérlek, adj útmutatót arról, hogyan építhetek fel nyugdíjcélú megtakarítást adókedvezmény igénybevételével Magyarországon.",
+  "0122": "Nyugdíjpénztár vagy nyugdíjbiztosítás, melyik jobb?",
+  "0123": "Milyen időtávra érdemes részvényekbe fektetni?",
+  "0124": "Kell-e adóznom a tőzsdei osztalékbevételem után?",
+  "0125": "Kérlek, sorold fel a gyakorlati módszereket és stratégiákat, amelyekkel csökkenthetem a havi hitel törlesztőrészletemet.",
+  "0126": "Hogyan készüljek fel pénzügyileg, ha munkanélküli leszek?",
+  "0127": "Mi az az állampapír?",
+  "0128": "Hogyan készüljek fel egy nagyobb kiadásra, például egy új laptopra?",
+  "0129": "Kell-e adóznom a külföldi osztalékbevételem után?",
+  "0130": "Milyen biztosítást érdemes kötni hitelfelvétel mellé?",
+  "0131": "Milyen költségek terhelik a bankszámlát?",
+  "0133": "Be kell-e jelentenem a külföldi bankszámlámat a NAV-nak?",
+  "0134": "Mi a különbség a lakossági és a vállalkozói bankszámlák között?",
+  "0135": "Elszámolható-e költségként a magán-egészségbiztosítás díja vállalkozóként?",
+  "0136": "Kérlek, sorold fel és ismertesd a legfontosabb megtakarítási eszközöket és befektetési lehetőségeket, amelyek hatékony védelmet nyújtanak az infláció ellen.",
+  "0137": "Ki igényelheti a családi adókedvezményt válás után?",
+  "0138": "Kell adót fizetni a részvényeken elért nyereség után?",
+  "0139": "Milyen adókedvezményeket hagynak gyakran figyelmen kívül az emberek?",
+  "0140": "Mennyi adót kell fizetni a bankbetétek kamatai után?",
+  "0141": "Kérlek, sorold fel és mutasd be a Magyarországon jelenleg elérhető főbb befektetési lehetőségeket.",
+  "0142": "Mi az a közérdekű adomány?",
+  "0143": "Mik az előnyei a magyar állampapíroknak?",
+  "0144": "Mennyi idő alatt utalják át a folyósított kölcsönt?",
+  "0145": "Kérlek, adj gyakorlati tanácsokat arra vonatkozóan, hogyan osszuk meg a közös kiadásokat a lakótársammal.",
+  "0146": "Mi történik, ha lejárat előtt szükségem van a pénzre, amit állampapírba tettem?",
+  "0147": "Kérlek, adj útmutatót a Diákhitel visszafizetésének kezeléséhez.",
+  "0148": "Jár-e adókedvezmény a CSOK mellé?",
+  "0149": "Hogyan kezeljem a diákköltségeimet?",
+  "0150": "Kérlek, lépésről lépésre magyarázd el, hogyan vásárolhat magyar állampapírt egy diák.",
+  "0151": "Kérlek, adj gyakorlati tanácsokat arra vonatkozóan, hogyan védhetem meg befektetett tőkém a piaci volatilitástól (az árfolyamok ingatagságától).",
+  "0152": "Kérlek, lépésről lépésre ismertesd a diákhitel igénylésének folyamatát Magyarországon.",
+  "0153": "Kérlek, ismertesd a magyar állampapírokba történő befektetés főbb kockázatait.",
+  "0154": "Hogyan működik a kamatos kamat a hiteleknél?",
+  "0155": "Kérlek, ismertesd a TBSZ (Tartós Befektetési Számla) legfőbb előnyeit.",
+  "0156": "Megéri a „most vásárolj, később fizess” (részletfizetés) lehetőség?",
+  "0157": "Kérlek, elemezd a devizahitel-váltás (a külföldi valutában nyilvántartott hitelek hazai valutára történő átváltása) kockázatait.",
+  "0158": "Mennyi idő alatt bírálnak el egy lakáshitel-kérelmet?",
+  "0159": "Kérlek, érthetően fejtsd ki a betétek és a részvények közötti főbb különbségeket.",
+  "0160": "Kérlek, sorold fel és mutasd be a legmegfelelőbb megtakarítási lehetőségeket kifejezetten egyetemisták számára.",
+  "0161": "Mire figyeljek, mielőtt személyi kölcsönt veszek fel?",
+  "0162": "Mit jelent a Sharpe-ráta?",
+  "0163": "Kérlek, ismertesd a Magyarországon jelenleg hatályos, lakásvásárláshoz kapcsolódó adókedvezményeket.",
+  "0164": "Mi az a költségátlagolás (rendszeres befektetés)?",
+  "0165": "Miért veszélyes csak a minimum összeget befizetni a hitelkártyára?",
+  "0166": "Kérlek, sorold fel az azonnali gyorskölcsön igénylésének feltételeit.",
+  "0169": "Mi az az ETF?",
+  "0170": "Hogyan működik a 25 év alattiak szja-mentessége?",
+  "0171": "Milyen dokumentumok kellenek személyi kölcsön igényléséhez?",
+  "0172": "Kérlek, sorold fel azokat a banki szolgáltatásokat, amelyek Magyarországon ingyenesen igénybe vehetők egyetemisták számára.",
+  "0174": "Kérlek, adj gyakorlati tanácsokat arra vonatkozóan, hogyan kezelhető okosan a diákhitel.",
+  "0175": "Melyik nyugdíjpénztár adózik a legkedvezőbben?",
+  "0176": "Hol tartsam a rövid távú megtakarításomat?",
+  "0177": "Mi a BMÁP?",
+  "0178": "Kérlek, lépésről lépésre ismertesd a Diákhitel törlesztésének halasztására vonatkozó folyamatot.",
+  "0180": "Mit tegyek, ha nem tudom fizetni a hiteltörlesztőmet?",
+  "0181": "Hogyan működnek az opciós ügyletek, egyszerűen elmagyarázva?",
+  "0183": "Kérlek, érthetően magyarázd el, hogy mikor keletkezik adófizetési kötelezettség a részvényopcióknál (stock options) a magyar jogszabályok szerint.",
+  "0184": "Mik a diákigazolvány előnyei?",
+  "0185": "Kérlek, magyarázd el, hogyan számítják ki a késedelmi kamatot hitelkártya esetén.",
+  "0186": "Melyik bankszámla a legjobb választás kezdő vállalkozók számára?",
+  "0187": "Kérlek, sorold fel és mutasd be azokat a befektetési eszközöket, amelyek kis tőkeigénnyel is elérhetők kezdők számára.",
+  "0189": "Mi az a háztartási költségvetés, és miért érdemes vezetni?",
+  "0190": "Mi a MÁP Plusz, és miben más, mint a FixMÁP?",
+  "0191": "Mi az a 72-es szabály?",
+  "0192": "Mikor kezdődik és meddig tart a diákhitel törlesztése?",
+  "0193": "Hogyan kezeljem az érzelmeimet, amikor esnek az árfolyamok?",
+  "0194": "Hogyan kezdjek el rendszeresen megtakarítani?",
+  "0195": "Mennyit fizethetek be legfeljebb a TBSZ-re?",
+  "0196": "Kérlek, érthetően magyarázd el, hogyan működik a házastársak közötti közös bankszámla.",
+  "0197": "Mi a NYESZ?",
+  "0198": "Mennyi legyen a havi megtakarítás ideális százaléka a jövedelemből?",
+  "0199": "Melyik online bank nyújtja a legmagasabb szintű biztonságot a mobilfizetéshez?",
+  "0200": "Kérlek, érthetően magyarázd el a babaváró hitel törlesztési szüneteltetésének működését.",
+  "0202": "Mi a különbség az aktív és a passzív befektetés között?",
+  "0204": "Hogyan változtathatom meg a bankszámlám tulajdonosát?",
+  "0205": "Kérlek, érthetően magyarázd el a magyarországi személyi jövedelemadó (SZJA) számítási módját.",
+  "0206": "Mi az a kockázatvállalási kérdőív (MiFID-teszt), amit a bank kitöltet?",
+  "0207": "Védi valami a befektetéseimet, ha a befektetési szolgáltató csődbe megy?",
+  "0211": "Hogyan igényelhetek tanulmányi vagy szociális ösztöndíjat az egyetemen?",
+  "0212": "Mennyi a minimálbér és a garantált bérminimum 2026-ban?",
+  "0213": "Milyen hitelt érdemes felvenni egyetemistaként?",
+  "0214": "Mennyi a diákmunka adómentes összege?",
+  "0215": "Mi az a kamatos kamat?",
+  "0216": "Kérlek, sorold fel a gyakorlati módszereket és stratégiákat, amelyekkel elkerülhető vagy minimalizálható a bankszámla-vezetési díj Magyarországon.",
+  "0217": "Kérlek, érthetően magyarázd el, mi az a pénzügyi biztonsági háló.",
+  "0218": "Kérlek, sorold fel és mutasd be a Magyarországon jelenleg érvényes, többgyermekes családoknak járó adókedvezményeket.",
+  "0219": "Milyen bankszámlát válasszak egyetemistaként?",
+  "0220": "Mely anyák mentesülnek az szja alól 2026-ban?",
+  "0221": "Mi a különbség a fix és a változó kiadások között?",
+  "0222": "Kérlek, ismertesd a távmunka (otthoni munkavégzés) Magyarországon igénybe vehető adóelőnyeit és kedvezményeit.",
+  "0223": "Mi az az osztalék?",
+  "0224": "Mi a különbség a megtakarítási és a betéti számla között?",
+  "0225": "Kérlek, segíts megtalálni a jelenleg elérhető legolcsóbb bankszámla-csomagot Magyarországon.",
+  "0226": "Miért kötelező minden évben adóbevallást készíteni?",
+  "0227": "Kell adót fizetni az állampapírok kamata után?",
+  "0228": "Mikor éri meg rögzített (fix) kamatozású kötvényt venni?",
+  "0229": "Miért kellene már fiatalon a nyugdíjra gondolnom?",
+  "0230": "Van-e törvényes felső határa a diákmunkának?",
+  "0231": "Számítsd ki és mutasd be a magyarországi minimálbér teljes adó- és járulékterhét.",
+  "0232": "Kérlek, ismertesd a Magyarországon diákok számára elérhető adókedvezményeket és adóvisszatérítési lehetőségeket.",
+  "0233": "Mi az Otthon Start program, és igényelhető-e még?",
+  "0234": "Kérlek, sorold fel a 2026-ban gyermekes családok számára elérhető magyarországi adókedvezményeket és támogatásokat.",
+  "0235": "Mennyi a diákhitel felvehető maximális összege?",
+  "0236": "Mikor minősül az adótervezés adóelkerülésnek?",
+  "0238": "Mekkora összeg írható le az adóból otthoni iroda költségeként?",
+  "0239": "Mennyi a személyi jövedelemadó (SZJA) jelenleg érvényes kulcsa Magyarországon?",
+  "0240": "Kérlek, lépésről lépésre magyarázd el, hogyan válasszak hitelkeretet a bankszámlámra.",
+  "0241": "Mennyi személyi jövedelemadót (SZJA) vonnak le a részmunkaidős fizetésemből?",
+  "0243": "Hogyan számolják ki a szociális hozzájárulási adót (szochót)?",
+  "0244": "Mennyi pénzt érdemes vésztartalékként félretenni?",
+  "0245": "Kérlek, ismertesd a külföldi kötvények magyarországi adóbevallási folyamatát.",
+  "0247": "Kérlek, ismertesd, hogyan igényelhető áthidaló kölcsön ingatlanvásárláshoz, amíg a régi ingatlan el nem kel.",
+  "0248": "Mi a különbség a nominális és a reálkamat között?",
+  "0249": "Hogyan használhatom fel a korábbi évek vállalkozási veszteségeit az adóalap csökkentésére?",
+  "0250": "Milyen költségei vannak a diákszámlának?",
+  "0251": "Mennyi a nettó minimálbér 2026-ban, ha 25 év alatti vagyok?",
+  "0252": "Kérlek, sorold fel a külföldi készpénzfelvétel lehetséges költségeit.",
+  "0254": "Igaz, hogy 25 év alatt nem kell szja-t fizetnem?",
+  "0255": "Kérlek, ismertesd, hogy kik jogosultak a magyarországi családi adókedvezményre.",
+  "0256": "Érdemes diákhitelt felvenni?",
+  "0257": "Van-e díja a bankszámlák közötti átutalásnak?",
+  "0258": "Mennyi pénzzel lehet elkezdeni befektetni?",
+  "0259": "Milyen befektetési stratégiát válasszak nyugdíjcélra?",
+  "0260": "Ha 25 év alatt szja-mentes vagyok, kaphatok adójóváírást a nyugdíjpénztári befizetésemre?",
+  "0263": "Kérlek, sorold fel és mutasd be a főbb megtakarítási számlatípusokat.",
+  "0264": "Mit jelent a befektetési alapok költségmutatója (TER)?",
+  "0265": "Kérlek, érthetően magyarázd el a tartozásrendezés (adósságrendezés) folyamatát fizetésképtelenség esetén.",
+  "0266": "Mi a PMÁP, és mikor éri meg?",
+  "0267": "Melyik befektetési alap a legbiztonságosabb rövid távra?",
+  "0268": "Mi a különbség a lízing és a hitel között?",
+  "0269": "Hogyan osszuk be a bevételeinket a házastársammal?",
+  "0270": "Kérlek, lépésről lépésre ismertesd a támogatott lakáshitel igénylésének folyamatát kifejezetten új építésű ingatlan vásárlása esetén Magyarországon.",
+  "0271": "Hogyan igényelhetem vissza a túlfizetett adómat?",
+  "0272": "Melyek jelenleg a legbiztonságosabb állampapírok?",
+  "0274": "Kérlek, sorold fel és mutasd be a kezdő befektetők számára leginkább ajánlott befektetési lehetőségeket Magyarországon.",
+  "0275": "Kérlek, ismertesd a kötvényvásárlás során figyelembe veendő legfontosabb szempontokat.",
+  "0276": "Mekkora hitelkeretet igényelhetek egyetemistaként?",
+  "0277": "Kérlek, fejtsd ki a pénzügyi stabilitás elérésének lépéseit és stratégiáit.",
+  "0278": "Kérlek, fejtsd ki, miért fontos a tőzsdei befektetés hosszú távon.",
+  "0279": "Hogyan adózik a TBSZ 2026-ban?",
+  "0280": "Kérlek, ismertesd a befektetési jegyek vásárlásával járó főbb kockázatokat.",
+  "0285": "Mi a különbség az értékpapírszámla és a TBSZ között?",
+  "0286": "Milyen lakossági állampapírok vannak 2026-ban?",
+  "0287": "Mennyit költsek lakbérre a fizetésemből?",
+  "0289": "Mi a diákmunka során elérhető maximális kereset összege?",
+  "0290": "Hogyan nyithatok megtakarítási számlát kiskorú gyermeknek?",
+  "0291": "Kérlek, érthetően mutasd be a magyar adórendszer működését.",
+  "0293": "Milyen megtakarítási eszközök tekinthetők kockázatmentesnek?",
+  "0294": "Mi a különbség a megtakarítás és a befektetés között?",
+  "0298": "Érdemes-e devizaszámlát nyitni külföldi utazásokhoz?",
+  "0299": "Biztonságban van a pénzem a bankban, ha a bank csődbe megy?",
+  "0300": "Mire figyeljek az előfizetéseknél?"
+ },
+ "drops": {
+  "0011": "vague answer with unverifiable grant details (accounting terms that do not apply to sole traders)",
+  "0060": "near-duplicate of 0044 (what is diversification)",
+  "0077": "unverifiable claims about current tax-law changes",
+  "0099": "near-duplicate of 0030 (fixed vs variable interest)",
+  "0023": "near-duplicate of seed row 0145 (sharing costs with flatmates)",
+  "0167": "near-duplicate of seed row 0140 (tax on deposit interest)",
+  "0168": "near-duplicate of 0178 (pausing student-loan repayment)",
+  "0179": "near-duplicate of seed row 0025 (how the TBSZ works)",
+  "0188": "near-duplicate of 0133 (reporting a foreign bank account)",
+  "0201": "factually wrong on student-loan repayment; topic covered by 0147 and 0192",
+  "0203": "unverifiable claims about a niche subsidy (solar collectors)",
+  "0208": "question built on a non-existent term",
+  "0209": "near-duplicate of seed row 0013 (crypto taxation)",
+  "0210": "unclear question; answer contained a wrong statement about student-loan interest",
+  "0237": "unverifiable business-tax advance rules",
+  "0242": "answer about physical storage instead of an emergency fund",
+  "0173": "near-duplicate of seed row 0244 (size of the emergency fund)",
+  "0246": "near-duplicate of 0170 (under-25 income tax exemption)",
+  "0182": "near-duplicate of 0255/0218 (family tax allowance)",
+  "0042": "near-duplicate of 0218 (allowances for families with several children)",
+  "0261": "near-duplicate of 0006 (building an emergency fund)",
+  "0018": "near-duplicate of 0006 (building an emergency fund); source question used a non-existent term",
+  "0262": "near-duplicate of 0093 (tax effects of pension savings)",
+  "0273": "near-duplicate of 0216/0131 (reducing bank costs)",
+  "0132": "near-duplicate of 0216 (avoiding account fees)",
+  "0281": "near-duplicate of 0131 (bank costs); contained outdated cash-withdrawal limits",
+  "0282": "unverifiable form number and procedure",
+  "0283": "near-duplicate of seed row 0212 (minimum wage)",
+  "0015": "near-duplicate of seed row 0212 (minimum wage)",
+  "0284": "near-duplicate of seed row 0251 and 0231 (net minimum wage)",
+  "0253": "near-duplicate of seed row 0285 (TBSZ vs ordinary securities account)",
+  "0288": "speculative tax-optimisation advice with outdated figures",
+  "0292": "near-duplicate of seed row 0030 (fixed vs variable interest)",
+  "0295": "near-duplicate of 0032 (best ways to save)",
+  "0296": "near-duplicate of seed row 0244 (size of the emergency fund)",
+  "0297": "near-duplicate of seed row 0244 (size of the emergency fund)"
+ },
+ "rewrites": {
+  "0001": "Magyarországon nincs egyetlen, mindenki számára látható „hitelpontszám”: a bankok a Központi Hitelinformációs Rendszer (KHR) adatai és a saját szabályaik alapján minősítenek. A KHR a hitelszerződéseidet és azok törlesztését tartja nyilván, ezért jó hiteltörténetet az épít, ha van valamilyen hiteled vagy hitelkereted (például hitelkártya vagy áruhitel), és azt hónapról hónapra pontosan fizeted. Erre nincs hivatalos időkeret, de néhány hónapnyi, még inkább egy-két évnyi hibátlan törlesztés már látható előzmény. Sokat számít a rendszeres, igazolható jövedelem, és az is, hogy a törlesztőid ne vigyék el a fizetésed túl nagy részét.\n\nAmi ront: ha a lejárt tartozásod meghaladja a minimálbér összegét (2026-ban bruttó 322 800 forint), és ez több mint 90 napig fennáll, negatív adósként kerülsz a KHR-be. Az is hátrány, ha rövid időn belül sok hitelt igényelsz.\n\nEzek a 2026-os szabályok változhatnak, ezért az aktuális részleteket az MNB vagy a KHR-t kezelő BISZ Zrt. oldalán ellenőrizd.\n\nKérd le ingyenesen a saját hiteljelentésedet a BISZ Zrt.-től, hogy lásd, mit tartanak rólad nyilván.",
+  "0004": "A lakástakarékpénztár (LTP) olyan szakosított hitelintézet, amely lakáscélú előtakarékosságot gyűjt, és ehhez kapcsolódva lakáskölcsönt nyújt. Egy szerződésben vállalod, hogy néhány éven át rendszeresen befizetsz; a megtakarításod kamatozik, a futamidő végén pedig az összeget lakáscélra (vásárlásra, felújításra, hiteltörlesztésre) használhatod fel, és kedvező, fix kamatozású lakáskölcsönt is igényelhetsz mellé.\n\nFontos változás, hogy a 2018. október 17-től kötött szerződésekre már nem jár állami támogatás. Korábban az állam a befizetések 30 százalékát, évente legfeljebb 72 ezer forintot tett hozzá, ezért volt nagyon népszerű; ez ma már csak a régi szerződésekre érvényes. Állami támogatás nélkül az LTP alacsony kockázatú, de kötött célú megtakarítás, ezért érdemes összevetned más lehetőségekkel, például a lakossági állampapírral, amelynek a kamata adómentes.\n\nEzek a 2026-os szabályok változhatnak, ezért az aktuális feltételeket az MNB oldalán és az adott lakástakarékpénztárnál ellenőrizd.\n\nMielőtt szerződnél, kérd el a díjtáblázatot, és számold ki, mennyi marad a számlanyitási és számlavezetési díjak levonása után.",
+  "0009": "A hitel kamata annak az ára, hogy a bank pénzét használod. A **tőke** a felvett összeg, a **kamatláb** ennek éves ára százalékban, a **futamidő** a visszafizetés hossza. A legfontosabb mutató a **THM** (teljes hiteldíj mutató), mert a kamaton felül a kötelező díjakat is tartalmazza, így ez mutatja a hitel valódi árát.\n\nA legtöbb hitel annuitásos: minden hónapban ugyanakkora részletet fizetsz, amely kamatból és tőketörlesztésből áll. A kamatot mindig a még fennálló tartozás után számolják, ezért a futamidő elején a részlet nagyobb része kamat, a vége felé pedig egyre nagyobb része tőke.\n\nPélda: ha 1 millió forintot veszel fel évi 10 százalékos kamatra, az első hónapban a kamat nagyjából 8 300 forint (1 000 000 × 10% / 12). Ahogy törlesztesz, csökken a tartozásod, és vele a havi kamat is. Változó kamatozású hitelnél a kamatláb a futamidő alatt módosulhat, fix kamatnál nem.\n\nA fogyasztási hitelek THM-je nem lehet magasabb a jegybanki alapkamat 24 százalékponttal növelt értékénél. Ezek a 2026-os szabályok változhatnak, ezért az aktuális értékeket az MNB honlapján ellenőrizd.\n\nHasonlítsd össze legalább három bank ajánlatát a THM és a teljes visszafizetendő összeg alapján.",
+  "0016": "A tőkeveszteség azt jelenti, hogy egy befektetésedet olcsóbban adod el, mint amennyiért vetted. Ha ez ellenőrzött tőkepiaci ügyletből származik (ilyen például a tőzsdei részvények adásvétele szabályozott befektetési szolgáltatónál), a veszteséget ugyanilyen ügyletek nyereségével szemben számolhatod el. Más jövedelemből, például a fizetésedből, nem vonhatod le.\n\nÉven belül a nyereségek és a veszteségek összeadódnak: ha 150 ezer forint nyereséged és 100 ezer forint veszteséged van, csak 50 ezer forint után fizetsz 15% szja-t. Ha egy évben összességében veszteséges vagy, azt az úgynevezett adókiegyenlítéssel a következő két adóév nyereségével szemben érvényesítheted. Ennek feltétele, hogy a veszteséget a keletkezése évében feltüntesd az szja-bevallásodban; ha kimarad, később nem használhatod fel.\n\nTartós befektetési számlán (TBSZ) belül a veszteség nem számolható el más számlák nyereségével szemben.\n\nEzek a 2026-os szabályok változhatnak, a részleteket a NAV honlapján ellenőrizd.\n\nKérd el a szolgáltatódtól az éves adóigazolást, és vesd össze a NAV által készített bevallási tervezettel.",
+  "0020": "A szocho, vagyis a szociális hozzájárulási adó 13 százalékos közteher. Két helyen találkozhatsz vele. Egyrészt a munkáltató fizeti a bruttó béred után, a te fizetésedből ezt nem vonják le. Másrészt 2023 óta a legtöbb kamatjövedelmet és befektetési hozamot is terheli a 15 százalék szja mellett, ezért mondják, hogy a bankbetétek kamatadója gyakorlatilag 28 százalék.\n\nNem kell szochót fizetned a lakossági állampapírok kamata után és az öt évig megtartott tartós befektetési számla (TBSZ) hozama után. A befektetési jövedelmeknél a szochónak éves felső határa is van: 2026-ban a minimálbér huszonnégyszerese, azaz 7 747 200 forint jövedelemig kell megfizetni, és ebbe a munkabéred is beleszámít.\n\nEzek a 2026-os szabályok változhatnak, ezért az aktuális mértékeket a NAV tájékoztatóiban ellenőrizd.\n\nNézd meg a bankod vagy a befektetési szolgáltatód éves adóigazolásán, mennyi szja-t és szochót vontak le a hozamaidból.",
+  "0025": "A TBSZ (tartós befektetési számla) olyan értékpapírszámla, amelyen a befektetéseid hozama kedvezményesen vagy adómentesen adózik, ha a pénzt elég sokáig bent hagyod. A megnyitás éve a gyűjtőév: ekkor fizethetsz be rá, utána ötéves lekötési időszak következik, amely alatt újabb befizetés már nem lehetséges. A számlán belül szabadon vehetsz és adhatsz el befektetéseket (részvényt, kötvényt, befektetési jegyet), az adózás csak akkor kerül szóba, amikor pénzt veszel ki.\n\nHa a lekötés első három évében megszakítod a számlát, a hozam után 28 százalék adót fizetsz, a harmadik és az ötödik év között 18 százalékot, az ötödik lekötési év végén pedig a teljes hozam adómentes. Ha például 2026-ban nyitsz TBSZ-t, 2031 végén lesz adómentes. Ha a lekötési idő alatt pénzt veszel ki, az a lekötés megszakításának számít, ezért sokan minden évben új TBSZ-t nyitnak.\n\nEzek a 2026-os szabályok változhatnak, ezért az aktuális előírásokat a NAV oldalán ellenőrizd.\n\nHa hosszú távra fektetnél be, nyisd meg a TBSZ-t még az első vásárlás előtt, hogy a hozam már ezen a számlán keletkezzen.",
+  "0035": "A nullaalapú költségvetés olyan tervezési módszer, amelynél a hónap elején a teljes bevételedet szétosztod: minden forintnak feladatot adsz, amíg a bevétel mínusz a tervezett kiadások és megtakarítások éppen nullát nem ad. Ez nem azt jelenti, hogy mindent elköltesz, hanem azt, hogy a megtakarítás és a vésztartalék is előre betervezett tétel, nem pedig az, ami a hónap végén véletlenül megmarad.\n\nA gyakorlatban így néz ki: írd fel a havi nettó bevételedet, majd sorold fel a fix kiadásokat (lakhatás, rezsi, bérlet), a változó kiadásokat (étel, szórakozás) és a megtakarítási célokat. Addig módosítsd a kereteket, amíg a végösszeg nulla lesz. Ha például 300 ezer forintot keresel, és a kiadásaidra 250 ezret tervezel, a maradék 50 ezernek is adj nevet: például 30 ezer vésztartalék és 20 ezer nyaralás.\n\nA módszer előnye, hogy pontosan látod, mire megy el a pénzed, és tudatosan döntesz róla; hátránya, hogy több odafigyelést kíván, és rendszertelen bevételnél nehezebb alkalmazni.\n\nKövetkező lépés: a következő fizetésed előtt készíts egy egyszerű táblázatot, és oszd szét benne a teljes összeget.",
+  "0038": "Magyarországon nincs egyetlen hivatalos „hitelképességi pontszám”, de két dolgot online is meg tudsz nézni. Az egyik a saját hiteljelentésed: a Központi Hitelinformációs Rendszert (KHR) kezelő BISZ Zrt.-től ingyenesen kikérheted, milyen hiteleket és esetleges mulasztásokat tartanak rólad nyilván. A másik a bankok online kalkulátora vagy előminősítése, amely a megadott jövedelmed és kiadásaid alapján megmutatja, nagyjából mekkora hitelt kaphatnál.\n\nAz előminősítéshez általában a személyes adataidra, a havi nettó jövedelmedre és a meglévő törlesztőidre van szükség; a végleges bírálathoz a bank jövedelemigazolást és bankszámlakivonatot is kér. Az adataidat mindig a bank hivatalos weboldalán vagy alkalmazásában add meg.\n\nA bank azt is vizsgálja, hogy a törlesztőid a jövedelmedhez képest ne legyenek túl magasak, és hogy szerepelsz-e negatív adósként a KHR-ben. Ezek a 2026-os szabályok változhatnak, az aktuális előírásokat az MNB honlapján ellenőrizd.\n\nElső lépésként kérd le a saját hiteljelentésedet, utána próbáld ki két-három bank online kalkulátorát.",
+  "0065": "A Diákhitelnél nem kamatmentes időszak van, hanem kamatmentes konstrukció. A képzési költségre (önköltségre) fordítható Diákhitel2 teljes egészében kamatmentes: sem a tanulmányaid alatt, sem a későbbi törlesztés idején nem fizetsz rá kamatot. A szabad felhasználású Diákhitel1 viszont kamatozik, mégpedig a folyósítás napjától; a kamat mértéke félévente változhat.\n\nAmi sokakat megtéveszt, az a törlesztési szünet: amíg hallgatói jogviszonyod van, egyik hitelnél sem kell törlesztened, a kötelező törlesztés csak a jogviszony megszűnése után indul. A Diákhitel1-nél a kamat ez alatt az idő alatt is hozzáadódik a tartozásodhoz, ezért érdemes csak annyit felvenni, amennyire valóban szükséged van. Előtörleszteni bármikor lehet, így a tanulmányok alatt befizetett összegekkel is csökkentheted a később fizetendő kamatot.\n\nEzek a 2026-os feltételek változhatnak, az aktuális kamatokat a Diákhitel Központ oldalán ellenőrizd.\n\nLépj be a Diákhitel Központ online felületére, és nézd meg, melyik konstrukcióban van szerződésed, és mennyi a jelenlegi kamata.",
+  "0074": "A FixMÁP, azaz a Fix Magyar Állampapír olyan lakossági állampapír, amely a teljes futamidő alatt előre rögzített, fix kamatot fizet, így már vásárláskor pontosan tudod, mennyit hoz. A 2026 júliusától kibocsátott új sorozatok futamideje három év. A kamata, mint a többi lakossági állampapíré, adómentes, szemben a bankbetétek kamatával, amelyet 28 százalék adó terhel.\n\nAkkor jó választás, ha a pénzt a lejáratig nélkülözni tudod, és arra számítasz, hogy a kamatok a következő években csökkenni fognak, mert a rögzített kamatot akkor is megkapod. Ha viszont a lejárat előtt váltod vissza, díjjal kell számolnod, ezért vésztartaléknak kevésbé alkalmas. Megvásárolhatod a Magyar Államkincstárnál, valamint a forgalmazó bankoknál és befektetési szolgáltatóknál.\n\nEzek 2026-os adatok, a sorozatok kamata és feltételei változhatnak, ezért vásárlás előtt nézd meg az aktuális sorozatot az ÁKK oldalán.\n\nHasonlítsd össze az éppen elérhető FixMÁP-sorozat kamatát a többi lakossági állampapíréval, mielőtt döntesz.",
+  "0076": "Egy ETF-nél (tőzsdén kereskedett alapnál) nincs előre megmondható megtérülési idő, mert a hozama nem garantált: az alap értéke az általa követett piaccal együtt emelkedik és esik.\n\nAmit érdemes tudni:\n- Egy széles részvényindexet követő ETF értéke rövid távon akár jelentősen is csökkenhet, ezért részvény-ETF-be csak olyan pénzt tegyél, amire legalább öt-tíz évig nincs szükséged.\n- A költségek (az alap éves kezelési díja, a vételi és eladási díj, az átváltás) az első perctől csökkentik a hozamot, ezért először ezeket kell „visszakeresned”.\n- Minél hosszabb az időtáv, annál kisebb az esélye, hogy veszteséggel zársz, de garancia erre sincs; a múltbeli hozamok nem jelzik előre a jövőbelieket.\n\nAz adózásban segít a TBSZ: három éven belüli megszakításnál 28%, három és öt év között 18%, öt év után 0% az adó. Ezek 2026-os adatok, évente változhatnak, a részleteket a NAV oldalán ellenőrizd.\n\nKövetkező lépés: nézd meg a kiszemelt ETF kiemelt befektetői információit, és írd fel az éves költségét és a kockázati besorolását.",
+  "0084": "A KHR-ben (Központi Hitelinformációs Rendszer) rólad tárolt adatokat a Saját Hiteljelentés lekérésével ellenőrizheted, díjmentesen.\n\nLépések:\n1. Válaszd ki, hol kéred: bármelyik banknál vagy más hitelezőnél, illetve közvetlenül a KHR-t kezelő BISZ Zrt.-nél, akár online is.\n2. Azonosítsd magad: személyesen a személyi okmányaiddal, online ügyintézésnél elektronikus azonosítással.\n3. Add le a kérelmet; a jelentést a választásod szerint elektronikusan vagy postán kapod meg.\n4. Nézd át, hogy minden hiteled valós adatokkal szerepel-e, és nincs-e benne olyan mulasztás, amelyről nem tudsz.\n\nHa hibás adatot találsz, kifogást nyújthatsz be annál a hitelezőnél, amely az adatot átadta, vagy a BISZ Zrt.-nél; a kifogást ki kell vizsgálniuk, és az eredményről értesíteniük kell téged.\n\nEzek a 2026-os szabályok változhatnak, a részleteket az MNB és a BISZ Zrt. oldalán ellenőrizd.\n\nKérd le még ma a Saját Hiteljelentésedet, különösen, ha hitelfelvétel előtt állsz.",
+  "0103": "A magyar állampapírokat az Államadósság Kezelő Központ (ÁKK) bocsátja ki. A főbb típusok:\n\n*   **Lakossági állampapírok:** például a fix kamatozású FixMÁP, az évente emelkedő kamatú MÁP Plusz és az inflációkövető Prémium Magyar Állampapír (PMÁP). Kis összeggel is megvehetők, a kamatuk adómentes.\n*   **Diszkont kincstárjegy (DKJ):** egy évnél rövidebb lejáratú papír, amely nem fizet kamatot: névérték alatt veszed meg, és lejáratkor a névértéket kapod vissza.\n*   **Magyar Államkötvény:** hosszabb futamidejű, jellemzően fix kamatozású kötvény, amelyet főként intézményi befektetők vásárolnak; az árfolyama a lejáratig ingadozhat.\n*   **Devizakötvények:** külföldi piacokon, devizában kibocsátott papírok, árfolyamkockázattal.\n\nA lakossági állampapírok kamata adómentes, a többi állampapír hozamára más adószabályok vonatkozhatnak. Ezek 2026-os adatok, az éppen elérhető sorozatok és kamatok változnak, ezért vásárlás előtt nézd meg az ÁKK vagy a Magyar Államkincstár oldalát.\n\nHasonlítsd össze a jelenleg forgalmazott lakossági sorozatok futamidejét és kamatát az ÁKK honlapján.",
+  "0109": "A KHR (Központi Hitelinformációs Rendszer) minden hitelszerződésed alapadatait nyilvántartja, akkor is, ha rendben fizetsz; ezeket hívják pozitív adatoknak. A pozitív adatátadás arról szól, hogy hozzájárulsz-e ahhoz, hogy ezeket az adatokat más hitelezők is lássák, amikor hitelt igényelsz. Erről hitelfelvételkor nyilatkozol, és a döntésedet később megváltoztathatod.\n\nHa hozzájárulsz, a bank látja, hogy a meglévő vagy korábbi hiteleidet pontosan fizeted, így jobban fel tudja mérni a hitelképességedet, és gyorsabban, akár kedvezőbb feltételekkel bírálhatja el a kérelmedet. Ha nem járulsz hozzá, a bank csak azt látja, van-e negatív adatod. A negatív adatok ugyanis a hozzájárulásodtól függetlenül bekerülnek és lekérdezhetők: például ha a lejárt tartozásod meghaladja a minimálbér összegét, és ez több mint 90 napig fennáll.\n\nEzek a 2026-os szabályok változhatnak, a részleteket az MNB és a KHR-t kezelő BISZ Zrt. oldalán ellenőrizd.\n\nKérd le ingyenesen a saját hiteljelentésedet, és nézd meg, milyen nyilatkozat szerepel a hiteleidnél.",
+  "0119": "A Diákhitel1 szabad felhasználású hitel: bármire költheted, például lakhatásra vagy megélhetésre. Kamatozik, a kamatát félévente határozzák meg, és havonta vagy félévente egy összegben kérheted a folyósítását. A Diákhitel2 kötött felhasználású: csak a képzésed önköltségére fordítható, ezért nem te kapod meg, hanem közvetlenül az egyetemnek utalják. Cserébe kamatmentes, a tanulmányaid alatt és a törlesztés idején is.\n\nMindkettőt felsőoktatási hallgatók igényelhetik hitelbírálat és fedezet nélkül, és a kettő egyszerre is felvehető. Amíg hallgatói jogviszonyod van, nem kell törlesztened; a törlesztés a tanulmányaid befejezése után indul, a Diákhitel1-nél a jövedelmedhez igazodó részletekkel. Bizonyos élethelyzetekben kedvezmények járnak: gyermekvállalásnál például a törlesztés szüneteltethető, több gyermek után pedig a tartozás egy részét vagy egészét elengedik.\n\nEzek a 2026-os szabályok változhatnak, az aktuális kamatot és feltételeket a Diákhitel Központ oldalán ellenőrizd.\n\nMielőtt igényelsz, számold ki a Diákhitel Központ kalkulátorával, mennyi lenne a várható törlesztőrészleted.",
+  "0137": "Válás után a családi kedvezményt az a szülő érvényesítheti, aki a gyermek után családi pótlékra jogosult, vagyis akinél a gyermek él. 2026-ban ez egy gyermek esetén havi 133 340 forint adóalap-kedvezmény, ami 20 000 forinttal csökkenti a fizetendő adót. A külön élő szülő, akinél a gyermek nem lakik, a kedvezményt nem veheti igénybe, akkor sem, ha gyermektartást fizet.\n\nMás a helyzet, ha a szülők bírósági döntés vagy egyezség alapján felváltva, egyenlő időszakokban gondozzák a gyermeket: ilyenkor a családi pótlékra 50-50 százalékban jogosultak, és a családi kedvezményt is fele-fele arányban érvényesíthetik. Ha a gyermeket nevelő szülő új házastársával vagy élettársával él, a kedvezményt vele megoszthatja.\n\nA kedvezményt év közben a munkáltatónak adott adóelőleg-nyilatkozattal vagy az éves szja-bevallásban lehet érvényesíteni. Ezek a 2026-os szabályok változhatnak, a részleteket a NAV tájékoztatójában ellenőrizd.\n\nNézd meg, ki kapja a családi pótlékot, mert a kedvezmény jogosultja ehhez igazodik.",
+  "0142": "A közérdekű adomány olyan pénzbeli vagy tárgyi juttatás, amelyet ellenszolgáltatás nélkül adsz közérdekű célra, jellemzően egy közhasznú szervezetnek, alapítványnak vagy egyháznak. A lényege, hogy az adományozó cserébe nem kap gazdasági előnyt.\n\nAdózási szempontból fontos különbség van a cégek és a magánszemélyek között. A vállalkozások a közhasznú szervezetnek adott adományt elszámolhatják, és bizonyos feltételekkel a társasági adóalapjukat is csökkenthetik vele; ehhez a szervezet igazolására van szükségük. Magánszemélyként viszont az adományod után nem jár személyijövedelemadó-kedvezmény. Te úgy támogathatsz adózási úton, hogy az éves szja-bevallásodhoz kapcsolódva rendelkezel a befizetett adód 1 százalékáról egy civil szervezet, további 1 százalékáról pedig egy egyház vagy a kiemelt költségvetési előirányzat javára; ez neked nem kerül pénzbe.\n\nEzek a 2026-os szabályok változhatnak, a részleteket a NAV tájékoztatóiban ellenőrizd.\n\nMielőtt adományozol, nézd meg a szervezet beszámolóját, a rendelkező nyilatkozatodat pedig május 20-ig add le.",
+  "0146": "A legtöbb lakossági állampapírt a lejárat előtt is visszaválthatod a Magyar Államkincstárnál vagy annál a forgalmazónál, ahol vetted, tehát a pénzedhez hozzá tudsz férni. Ennek azonban ára van: a visszaváltás jellemzően a névérték körülbelül 1 százalékának megfelelő díjjal vagy ennyivel alacsonyabb visszaváltási árfolyammal jár, így a már megszerzett kamat egy részét elveszítheted. Az addig felhalmozott, időarányos kamatot megkapod.\n\nKivétel a MÁP Plusz, amely évente egyszer, a kamatfizetést követő néhány napban díj nélkül visszaváltható. A tőzsdén forgó államkötvényeknél más a helyzet: ott az aktuális piaci árfolyamon tudsz eladni, ami a vételárnál alacsonyabb is lehet.\n\nA visszaváltott összeg jellemzően néhány munkanapon belül megérkezik a számládra. Ezért a vésztartalékodat ne olyan papírba tedd, amelyet csak veszteséggel tudsz gyorsan pénzzé tenni.\n\nEzek 2026-os adatok, a díjak sorozatonként eltérhetnek, ezért visszaváltás előtt nézd meg az adott papír ismertetőjét az ÁKK oldalán.\n\nNézd meg a kincstári számládon, milyen visszaváltási árfolyam érvényes ma a papírodra.",
+  "0177": "A BMÁP a Bónusz Magyar Állampapír rövidítése. Ez változó kamatozású lakossági állampapír: a kamata nem rögzített, hanem a rövid lejáratú diszkont kincstárjegyek aukciós hozamához igazodik, amelyhez egy előre meghatározott kamatprémium adódik. A kamatot a futamidő alatt rendszeresen fizeti, és mint a többi lakossági állampapíré, adómentes.\n\nAkkor lehet jó választás, ha arra számítasz, hogy a kamatok emelkedni fognak, mert ilyenkor a BMÁP kamata is követi az emelkedést. Ha viszont a piaci kamatok csökkennek, a hozama is lemegy, ezért csökkenő kamatkörnyezetben egy fix kamatozású papír, például a FixMÁP, kiszámíthatóbb. Lejárat előtt visszaváltható, de ez jellemzően díjjal jár.\n\nEzek 2026-os adatok, az aktuális sorozat kamatát, kamatprémiumát és futamidejét az ÁKK oldalán ellenőrizd.\n\nMielőtt vásárolsz, hasonlítsd össze a BMÁP aktuális kamatát a FixMÁP és a PMÁP kamatával.",
+  "0190": "A MÁP Plusz (Magyar Állampapír Plusz) ötéves futamidejű lakossági állampapír, amelynek kamata sávosan, évről évre emelkedik, az előre meghirdetett ütemezés szerint. Fő előnye a rugalmasság: évente egyszer, a kamatfizetést követő napokban névértéken, díj nélkül visszaváltható, így akkor is jó választás, ha nem tudod biztosan, mikor lesz szükséged a pénzre.\n\nA FixMÁP ezzel szemben a teljes futamidő alatt ugyanazt a rögzített kamatot fizeti; a 2026 júliusától kibocsátott új sorozatok futamideje három év. A kamata jellemzően valamivel magasabb, mint a MÁP Pluszé, cserébe ha lejárat előtt váltod vissza, díjjal kell számolnod.\n\nRöviden: a MÁP Plusz a rugalmasságot, a FixMÁP a magasabb, végig kiszámítható kamatot adja. Mindkettő kamata adómentes, és mindkettőt megveheted a Magyar Államkincstárnál vagy a forgalmazóknál.\n\nEzek 2026-os adatok, a sorozatok kamata és feltételei változhatnak, ezért vásárlás előtt nézd meg az aktuális ismertetőket az ÁKK oldalán.\n\nDöntsd el, mennyi ideig tudod biztosan nélkülözni a pénzt, és ehhez válassz a két papír közül.",
+  "0205": "A személyi jövedelemadó (szja) Magyarországon egykulcsos: az adóalap 15 százaléka. Munkabérnél az adóalap maga a bruttó bér, költséget vagy járulékot nem lehet levonni belőle. Az adót a munkáltatód havonta adóelőlegként vonja le, és befizeti helyetted.\n\nA számítás menete:\n1. Vedd a bruttó béredet: ez az adóalap.\n2. Vond le belőle az adóalap-kedvezményeket, ha jár ilyen: például a 25 év alattiak kedvezményét (2026-ban havi 715 765 forintig) vagy a családi kedvezményt (egy gyermeknél havi 133 340, két gyermeknél gyermekenként 266 660 forint).\n3. A maradék 15 százaléka az szja.\n\nPélda: bruttó 400 000 forintos bérnél kedvezmény nélkül az szja 60 000 forint. A béredből ezen felül 18,5 százalék társadalombiztosítási járulékot (74 000 forintot) is levonnak, így a nettód 266 000 forint. Ha 25 év alatti vagy, az szja nulla, és 326 000 forintot kapsz kézhez.\n\nEzek 2026-os adatok, évente változhatnak, az aktuális értékeket a NAV oldalán ellenőrizd.\n\nSzámold ki a saját nettódat egy online bérkalkulátorral, és vesd össze a bérjegyzékeddel.",
+  "0233": "Az Otthon Start az első lakás megvásárlását segítő állami hitelprogram volt, amely 2025 szeptemberében indult: legfeljebb 50 millió forint lakáshitelt kínált, a teljes futamidő alatt fix, legfeljebb 3 százalékos kamattal, legfeljebb 25 éves futamidőre. Házasság vagy gyermekvállalás nem volt feltétel, egyedül is igényelni lehetett.\n\nFontos változás, hogy a programot 2026 őszén lezárták: új kérelmet 2026. november közepe óta nem lehet benyújtani. A már megkötött Otthon Start-szerződések nem változnak, azoknál a kamat a futamidő végéig fix 3 százalék marad.\n\nA helyébe a Wekerle Plusz lakáshitel lépett, amelyet 18 és 45 év közöttiek igényelhetnek az első lakásukhoz: szintén legfeljebb 50 millió forint, legfeljebb 25 évre, új lakás vásárlásánál vagy építésnél legfeljebb 3, használt lakásnál legfeljebb 5 százalékos fix kamattal.\n\nEz a 2026. decemberi állapot; a támogatott hitelek feltételei gyorsan változhatnak, ezért igénylés előtt nézd meg a kormányzati tájékoztatót és a bankok aktuális ajánlatait.\n\nHa most vásárolnál első lakást, kérj a bankodtól Wekerle Plusz-kalkulációt, és vesd össze egy piaci lakáshitellel."
+ },
+ "ops": [
+  [
+   "sub",
+   "0002",
+   "Vállalkozóknak a NAV által lepecsételt előző évi adóbevallás és a tárgyévi mérleg bizonyítja a fizetőképességet.",
+   "Vállalkozóknak jellemzően NAV-jövedelemigazolás és az előző lezárt év adóbevallása kell."
+  ],
+  [
+   "del",
+   "0002",
+   "THM plafon szabályozása"
+  ],
+  [
+   "sub",
+   "0003",
+   "A kérelmet négyféleképpen nyújthatod be: személyesen az illetékes kormányhivatalnál vagy kormányablaknál, postán a 1919 Budapest címre, munkahelyi kifizetőhelyen, illetve elektronikusan",
+   "A kérelmet többféleképpen nyújthatod be: személyesen kormányablaknál, postán a Magyar Államkincstárnak címezve, vagy elektronikusan"
+  ],
+  [
+   "sub",
+   "0003",
+   "lassítja az elbírást",
+   "lassítja az elbírálást"
+  ],
+  [
+   "sub",
+   "0005",
+   "Kezd el összeállítani",
+   "Kezdd el összeállítani"
+  ],
+  [
+   "ins",
+   "0005",
+   "nem garancia",
+   "Ha valaki magas hozamot ígér kockázat nélkül, az szinte biztosan csalás."
+  ],
+  [
+   "sub",
+   "0012",
+   "sosem nyomást gyakorolnak rád",
+   "sosem sürgetnek így"
+  ],
+  [
+   "ins",
+   "0012",
+   "azonnal töröld azt",
+   "A bankod oldalát mindig magad írd be a böngészőbe, vagy használd a hivatalos alkalmazást."
+  ],
+  [
+   "sub",
+   "0014",
+   "**Állampapírok:** A kamatfizetés általában féléves, de a hozamok újrabefektetésével vagy speciális konstrukciókkal havi likviditás teremthető. A magyar államkötvények kamata adómentes, míg a betétek után 28% adót kell fizetni. Ezek alacsony kockázatúak, kezdőtőkéje már néhány tízezer forint is lehet.",
+   "**Lakossági állampapírok:** Egyes sorozatok negyedévente, mások évente fizetnek kamatot; havonta fizető állampapír jellemzően nincs. A lakossági állampapírok kamata adómentes, a bankbetétek kamata után viszont 28% adót kell fizetni. Alacsony kockázatúak, és már kis összeggel is elérhetők."
+  ],
+  [
+   "del",
+   "0015",
+   "napi és órabérek"
+  ],
+  [
+   "del",
+   "0017",
+   "készpénzfelvétellel"
+  ],
+  [
+   "sub",
+   "0017",
+   "Használd az 50/30/20 szabályt módosítva:",
+   "Használd az 50/30/20 szabályt:"
+  ],
+  [
+   "sub",
+   "0018",
+   "A vészraktár célja",
+   "A vésztartalék célja"
+  ],
+  [
+   "del",
+   "0018",
+   "THM plafonját"
+  ],
+  [
+   "sub",
+   "0021",
+   "jelenleg általában 120 hónap, azaz 10 év, azonban ez",
+   "jogszabályban nincs rögzítve: a bankok jellemzően 7–8 éves, egyes esetekben 10 éves leghosszabb futamidőt kínálnak, és ez"
+  ],
+  [
+   "sub",
+   "0022",
+   "Ez minden esetben banki csalás, a kapott kódot azonnal és véglegesen tagadd meg.",
+   "Ne add meg a kódot: ez szinte biztosan csalás."
+  ],
+  [
+   "sub",
+   "0023",
+   "a written megállapodás: foglalkozzatok írásba",
+   "az írásos megállapodás: foglaljatok írásba"
+  ],
+  [
+   "del",
+   "0023",
+   "transzferilleték"
+  ],
+  [
+   "del",
+   "0023",
+   "illetékmértékek"
+  ],
+  [
+   "sub",
+   "0024",
+   "Gyakori választható elemek például az étkezési utalvány, az önkéntes egészség- vagy nyugdíjpénztári befizetés, a sportutalvány, illetve a helyi közlekedési bérlet támogatása.",
+   "A legismertebb eleme a SZÉP-kártya, de cégtől függően választható lehet például önkéntes nyugdíj- vagy egészségpénztári hozzájárulás, sport- vagy kulturális belépő és helyi bérlet is."
+  ],
+  [
+   "sub",
+   "0024",
+   "Magyarországon a rendszer adózási háttere 2026-ban szigorúan szabályozott: a juttatások többsége adóköteles, de sok esetben kedvezőbb kulcs alá esnek, mint a rendszeres munkabér. Például bizonyos elemek után csak a személyi jövedelemadót kell megfizetni, míg a társadalombiztosítási járulékok alól mentesülnek.",
+   "Adózási szempontból a juttatások nem egyformák: a SZÉP-kártyára adott támogatás egy éves keretösszegig kedvezményes adózású, más elemek viszont ugyanúgy adóznak, mint a bér. Állásajánlatok összehasonlításánál ezért a cafeteria értékét is számold bele."
+  ],
+  [
+   "sub",
+   "0026",
+   "10 millió forint összeghatár vonatkozik tranzakciónként, felette a pénz automatikusan hagyományos úton indul",
+   "20 millió forintos összeghatár vonatkozik tranzakciónként (2023 szeptembere óta), e fölött az utalás a hagyományos elszámolásban teljesül"
+  ],
+  [
+   "del",
+   "0026",
+   "illetéket kell fizetned"
+  ],
+  [
+   "sub",
+   "0026",
+   "Ezek a díjak és limitek 2026-os adatok, melyeket a Magyar Nemzeti Bank évente felülvizsgálhat, ezért indulás előtt mindig ellenőrizd a hivatalos közleményeket.",
+   "Utaláshoz számlaszám helyett másodlagos azonosítót (telefonszámot vagy e-mail-címet) is használhatsz, ha a kedvezményezett beállította. Küldés előtt mindig ellenőrizd a kedvezményezett nevét, mert az elküldött azonnali utalást nehéz visszahívni. Az összeghatár 2026-os adat, az aktuális szabályokat az MNB oldalán ellenőrizd."
+  ],
+  [
+   "del",
+   "0027",
+   "kérdésedben szereplő 2024-es"
+  ],
+  [
+   "sub",
+   "0028",
+   "Vásárláshoz nyiss ingyenes „MAGÁLLAMKincstár\" számlát online vagy ügyfélszolgálaton.",
+   "Vásárláshoz nyithatsz ingyenes értékpapírszámlát a Magyar Államkincstárnál online vagy ügyfélszolgálaton."
+  ],
+  [
+   "sub",
+   "0028",
+   "és a kamatjövedelem személyi jövedelemadó-mentes",
+   "és a lakossági állampapírok kamata adómentes"
+  ],
+  [
+   "sub",
+   "0028",
+   "a korai felszámítás miatti árfolyamvesztés",
+   "a lejárat előtti visszaváltás költsége"
+  ],
+  [
+   "sub",
+   "0029",
+   "**TA és KIVA:**",
+   "**TAO és KIVA:**"
+  ],
+  [
+   "sub",
+   "0029",
+   "TA- vagy KIVA-fizetési",
+   "TAO- vagy KIVA-fizetési"
+  ],
+  [
+   "sub",
+   "0030",
+   "jövelmed",
+   "jövedelmed"
+  ],
+  [
+   "sub",
+   "0031",
+   "A munkáltatói lakhatási támogatás két fő formában létezik 2026-ban: adómentes béren kívüli juttatásként vagy kamatmentes kölcsönként.",
+   "A munkáltató 2025 óta kedvezményes adózású béren kívüli juttatásként adhat lakhatási támogatást a fiatal munkavállalóinak."
+  ],
+  [
+   "del",
+   "0031",
+   "öt munkanapon"
+  ],
+  [
+   "del",
+   "0031",
+   "közös költség és rezsi"
+  ],
+  [
+   "del",
+   "0031",
+   "büntetésként"
+  ],
+  [
+   "del",
+   "0031",
+   "Magyar Államkincstáron keresztül"
+  ],
+  [
+   "sub",
+   "0032",
+   "négy pillérre épül, amelyet 2026-os szabályok szerint kell alkalmaznod.",
+   "négy pillérre épül."
+  ],
+  [
+   "sub",
+   "0032",
+   "hogy ne kelljen akaraterejét használnod",
+   "hogy ne az akaraterődön múljon"
+  ],
+  [
+   "sub",
+   "0033",
+   "Az árfolyam-különbözeti szerződés egy olyan",
+   "A CFD (árfolyam-különbözeti szerződés) olyan"
+  ],
+  [
+   "sub",
+   "0033",
+   "a veszteség pedig meghaladhatja a befizetett összeget is",
+   "és akár a teljes befizetésedet is elveszítheted"
+  ],
+  [
+   "sub",
+   "0033",
+   "Helyette a hagyományos, adómentes állampapírok biztonságosabb alternatívát jelentenek.",
+   "Kezdőként inkább hosszú távú, diverzifikált befektetéssel indulj."
+  ],
+  [
+   "del",
+   "0034",
+   "tranzakciós illeték"
+  ],
+  [
+   "del",
+   "0034",
+   "illetékszabályok"
+  ],
+  [
+   "sub",
+   "0037",
+   "aki lakást vásárol és közben másik lakást elad:",
+   "aki lakást vásárol, és a vásárlást megelőző öt vagy az azt követő egy éven belül eladja a másik lakását:"
+  ],
+  [
+   "sub",
+   "0037",
+   "Első lakásvásárlókra, életkorra vagy családi állapotra vonatkozó általános illetékmentesség a jelenlegi szabályozás szerint nem létezik, bár fiataloknál az SZJA-mentesség segíthet az önerő előteremtésében.",
+   "A 35 év alatti első lakásszerzők 15 millió forintos forgalmi értékig 50 százalék kedvezményt kapnak, vállalkozótól vásárolt új lakásnál pedig 15 millió forintos értékig nem kell illetéket fizetni."
+  ],
+  [
+   "del",
+   "0037",
+   "Menteség kizárólag"
+  ],
+  [
+   "sub",
+   "0037",
+   "Az illetéket a szerződés aláírását követő 30 napon belül kell bevallani és megfizetni a NAV felé.",
+   "Az illetéket nem neked kell kiszámolnod: a NAV fizetési meghagyásban közli az összeget és a befizetés határidejét."
+  ],
+  [
+   "sub",
+   "0040",
+   ", ha az értékpapírt három éven belül értékesíted",
+   ""
+  ],
+  [
+   "del",
+   "0042",
+   "ÁFA-kedvezmény"
+  ],
+  [
+   "del",
+   "0042",
+   "gépjárműadó"
+  ],
+  [
+   "sub",
+   "0042",
+   "szülök",
+   "szülők"
+  ],
+  [
+   "sub",
+   "0043",
+   "mennyi időre nélkülözöd a félretett pénzedet",
+   "mennyi ideig tudod nélkülözni a félretett pénzedet"
+  ],
+  [
+   "ins",
+   "0044",
+   "kiegyensúlyozva",
+   "Egy széles indexkövető alap már önmagában is jól diverzifikált."
+  ],
+  [
+   "sub",
+   "0045",
+   "*   **Tranzakciós illeték:** 50 000 forint feletti utalásoknál 0,45%-os levont összeget vizsgálj, mivel ez gyakran rejtett költség.",
+   "*   **Ismeretlen tételek és előfizetések:** Nézd meg, nincs-e olyan terhelés, amelyet nem ismersz fel, vagy elfelejtett előfizetés. Ha hibás terhelést találsz, minél hamarabb jelezd a bankodnak."
+  ],
+  [
+   "sub",
+   "0046",
+   "rendszeresen, általában félévente kamatot fizet utánad",
+   "rendszeresen kamatot fizet neked"
+  ],
+  [
+   "sub",
+   "0046",
+   "a magyar állampapírok kamata adómentes",
+   "a lakossági állampapírok kamata adómentes"
+  ],
+  [
+   "ins",
+   "0046",
+   "stabilabb hozamot keresel",
+   "A cégkötvényeknél fennáll a kibocsátó csődjének kockázata, és ha a piaci kamatok emelkednek, a már forgalomban lévő kötvények árfolyama csökken."
+  ],
+  [
+   "sub",
+   "0047",
+   "devizafedezeti alapok",
+   "devizafedezett alapok"
+  ],
+  [
+   "sub",
+   "0048",
+   "A társadalombiztosítási járulékokat és a bejelentési kötelezettségeket – például a T104-es nyomtatványt – a munkavégzés helye és az ottani szabályok határozzák meg.",
+   "A társadalombiztosítást főszabály szerint a munkavégzés országában kell fizetni; EU-n belüli kiküldetésnél az A1-es igazolás tanúsítja, hogy továbbra is a magyar rendszerhez tartozol."
+  ],
+  [
+   "sub",
+   "0050",
+   "Passzív jövedelmeknél TEÁOR kód nem szükséges, vállalkozási formát vagy társasági adózást",
+   "Vállalkozási formát vagy társasági adózást"
+  ],
+  [
+   "sub",
+   "0050",
+   "Magánszemélyként a jövedelmed után 15% SZJA-t és 13% SZOCHO-t kell fizetni.",
+   "Magánszemélyként a kamat és az osztalék után jellemzően 15% szja-t és 13% szochót fizetsz, a tőzsdei árfolyamnyereség után 15% szja-t."
+  ],
+  [
+   "sub",
+   "0050",
+   "Egyes, 2024 júliusa előtt indított befektetéseknél a SZOCHO alóli mentesség is szóba jöhet.",
+   "A 2023. július 1. előtt megszerzett kamatozó befektetések kamatát nem terheli szocho. Hosszú távra a TBSZ a legkedvezőbb: öt év után a hozam adómentes."
+  ],
+  [
+   "sub",
+   "0051",
+   "a Wekerle+ Vásárlási és Építési Hitel támogatja, amely október végétől váltotta fel a korábbi Otthon Start konstrukciót",
+   "a Wekerle Plusz vásárlási és építési hitel támogatja, amely 2026. október végén váltotta fel a korábbi Otthon Start hitelt"
+  ],
+  [
+   "sub",
+   "0051",
+   "Ebben az évben a klasszikus CSOK, a babaváró hitel vagy a falusi CSOK már nem igényelhető új szerződésként, helyettük ez az új, kamattámogatott kölcsön áll rendelkezésre 18 és 45 év közötti korosztály számára.",
+   "Ezt a kamattámogatott kölcsönt 18 és 45 év közöttiek igényelhetik az első lakásukhoz, házasság és gyermekvállalás nélkül is. Mellette továbbra is elérhető a babaváró hitel, a CSOK Plusz és a falusi CSOK, de a Wekerle Plusz a CSOK Plusz és a falusi CSOK hitelével nem vonható össze."
+  ],
+  [
+   "sub",
+   "0053",
+   "de a befizetett tőkerész után személyi jövedelemadót és szociális hozzájárulási adót kell fizetni.",
+   "de a befizetett tőkerész adóköteles; ez az adóköteles rész a tizedik év után évről évre csökken, és húsz év tagság után a teljes összeg adómentesen vehető fel."
+  ],
+  [
+   "sub",
+   "0053",
+   "egyéni projected számítást",
+   "egyéni előzetes számítást"
+  ],
+  [
+   "sub",
+   "0054",
+   "Az eladásból származó árfolyamnyereség után 15% SZJA és 13% szocho fizetendő, kivéve TBSZ számlán belül, ahol 5 év elteltével 0% az adó.",
+   "A fizikai arany eladása ingóértékesítésnek számít, a nyereség után 15% szja-t kell fizetni. Az aranyat követő alapok hozamának adózása a termék típusától függ; TBSZ-en tartva öt év után adómentes."
+  ],
+  [
+   "sub",
+   "0054",
+   "Hasonlítsd össze legalább három szolgáltató kondícióit, és a fizikai arany vásárlása előtt ellenőrizd a Magyar Nemzeti Bank hivatalos befektetési aranyérmékről szóló listáját!",
+   "Hasonlítsd össze legalább három forgalmazó vételi és eladási árait, és csak ismert, megbízható kereskedőtől vásárolj!"
+  ],
+  [
+   "sub",
+   "0055",
+   "A diákhitel kezelése során a hitelekről az állami hitelező honlapján tájékozódhatsz.",
+   "Ha van diákhiteled, a feltételeiről a Diákhitel Központ honlapján tájékozódhatsz."
+  ],
+  [
+   "sub",
+   "0055",
+   "adás-értékesítést",
+   "adásvételt"
+  ],
+  [
+   "sub",
+   "0056",
+   "vásárlására, építésére, bővítésére, illetve Otthon Start-kölcsön előtörlesztésére használható fel.",
+   "vásárlására, építésére vagy bővítésére használható fel."
+  ],
+  [
+   "sub",
+   "0056",
+   "Az ingatlan értékhatára első lakásszerzésnél 80 millió, egyéb esetekben 150 millió forint.",
+   "A megvásárolható ingatlan árára felső határ vonatkozik, amely az első közös lakásnál alacsonyabb; az aktuális összegeket az igénylés előtt ellenőrizd."
+  ],
+  [
+   "sub",
+   "0057",
+   "A betétkamata 15% SZJA és 13% szocho (összesen 28%) terhelésű",
+   "A betét kamatát 15% SZJA és 13% szocho (összesen 28%) terheli"
+  ],
+  [
+   "sub",
+   "0058",
+   "ne tedd minden tojás egy kosárba",
+   "ne tegyél minden tojást egy kosárba"
+  ],
+  [
+   "sub",
+   "0058",
+   "strategiád",
+   "stratégiád"
+  ],
+  [
+   "del",
+   "0059",
+   "lottónyeremények"
+  ],
+  [
+   "del",
+   "0061",
+   "Kamatátvállalás"
+  ],
+  [
+   "del",
+   "0063",
+   "illetékszabályok"
+  ],
+  [
+   "sub",
+   "0063",
+   "*   **Költségnapló vezetése:**",
+   "*   **Kevesebb kísértés:** Kapcsold ki a webshopok értesítéseit, és ne mentsd el a kártyaadataidat minden oldalon.\n*   **Költségnapló vezetése:**"
+  ],
+  [
+   "ins",
+   "0066",
+   "féléves ciklusokban",
+   "2026 második félévében a személyi kölcsönöknél 30,25 százalék a maximum."
+  ],
+  [
+   "sub",
+   "0067",
+   "és közvetve növeli a belépési küszöbödet",
+   "így már a vásárlás pillanatában kis veszteséggel indulsz"
+  ],
+  [
+   "sub",
+   "0067",
+   "TBSZ esetén a kamatadó mértéke",
+   "TBSZ esetén az adó mértéke"
+  ],
+  [
+   "sub",
+   "0068",
+   "kérj ingyenes éves adósminősítést a hiteleződtől vagy a KHR kezelőjétől",
+   "kérd le ingyenesen a saját hiteljelentésedet bármelyik banktól vagy a KHR-t kezelő BISZ Zrt.-től"
+  ],
+  [
+   "ins",
+   "0068",
+   "javítja hitelképességedet",
+   "Negatív státusszal szinte lehetetlen új hitelt kapni, ezért ha fizetési gondod van, minél előbb beszélj a bankoddal."
+  ],
+  [
+   "sub",
+   "0069",
+   "gyermekszámtól függően akár havi 440 000 forinttal is",
+   "három vagy több gyermeknél gyermekenként havi 66 000 forinttal"
+  ],
+  [
+   "ins",
+   "0069",
+   "18,5 százalékos teljes járulék",
+   "Kedvezmények nélkül így a nettó a bruttó nagyjából 66,5 százaléka: a bruttó 322 800 forintos minimálbérből 214 662 forint marad."
+  ],
+  [
+   "del",
+   "0070",
+   "0,45% illeték terheli"
+  ],
+  [
+   "sub",
+   "0070",
+   "vagy a tévesen felszámított tranzakciós illeték",
+   "vagy a tévesen felszámított díj"
+  ],
+  [
+   "sub",
+   "0070",
+   "adókulcsok és illetékmértékek",
+   "adókulcsok"
+  ],
+  [
+   "del",
+   "0071",
+   "garantált minimumbér"
+  ],
+  [
+   "sub",
+   "0072",
+   "Láthattál már akár 40%-os magyar vagy 10%-os globális átlaghozamokat is, de a múltbeli eredmények",
+   "A múltbeli eredmények"
+  ],
+  [
+   "sub",
+   "0073",
+   "és a munkáltatód elvégezte az éves elszámolást, akkor a NAV automatikusan elkészíti helyetted az összevont adóalapú bevallást",
+   "a NAV a munkáltatód adatai alapján elkészíti a bevallási tervezetedet, amely május 20-án automatikusan bevallássá válik, ha nem módosítod"
+  ],
+  [
+   "sub",
+   "0073",
+   "vagy külföldről származó bevételed volt.",
+   "külföldi brókernél értél el nyereséget, vagy kriptoügyletből volt jövedelmed."
+  ],
+  [
+   "sub",
+   "0073",
+   ", vagy ha a munkáltatói elszámolást nem kérted",
+   ", vagy ha önkéntes nyugdíjpénztári adójóváírást kérsz"
+  ],
+  [
+   "sub",
+   "0073",
+   "Látogass el a NAV ügyfélkapus felületére, hogy megtekintsd, készít-e már számodra tervezetet az adóhatóság.",
+   "Tavasszal lépj be az eSZJA felületre, és nézd át a bevallási tervezetedet."
+  ],
+  [
+   "sub",
+   "0080",
+   "A családi adókedvezményt nem közvetlenül az egyetemista, hanem a szülő veheti igénybe utánad, amennyiben nappali tagozaton tanulsz és nem rendelkezel rendszeres, minimálbért meghaladó jövedelemmel. Ha ezek a feltételek teljesülnek, eltartottként számítasz bele a szülő kedvezményalapjába.",
+   "Családi adókedvezmény utánad egyetemistaként már nem jár a szüleidnek, de ha nappali tagozaton tanulsz, és nincs rendszeres jövedelmed, eltartottként beleszámítasz a gyermekek számába, ami a testvéreid után járó kedvezmény összegét növelheti."
+  ],
+  [
+   "sub",
+   "0080",
+   "Lépj be az Ügyfélkapudra, és ellenőrizd a „Diákévek\" menüpont alatt a személyes adóelőleg-nyilatkozatodat a kedvezmények helyes érvényesítése érdekében.",
+   "Kérdezd meg a munkáltatódat vagy az iskolaszövetkezetedet, hogy a bérszámfejtésnél figyelembe veszik-e a 25 év alattiak kedvezményét."
+  ],
+  [
+   "sub",
+   "0082",
+   "A megtakarításos életbiztosítás adókedvezményei a 2026-os szabályok szerint 130 ezer forintos adókedvezményt igénybe véve alakíthatók, amelyek évente változhatnak, a részleteket a NAV-nál ellenőrizheted.",
+   "Először azt döntsd el, mire kell a biztosítás: a családod anyagi védelmére vagy megtakarításra. Nyugdíjbiztosításnál a befizetéseid 20 százalékát, évente legfeljebb 130 ezer forintot igényelhetsz vissza az szja-dból; ez 2026-os szabály, a részleteket a NAV-nál ellenőrizd."
+  ],
+  [
+   "sub",
+   "0082",
+   "összeagot",
+   "összeget"
+  ],
+  [
+   "sub",
+   "0082",
+   "de lejáratkor visszajár a befizetett összeg",
+   "de lejáratkor megtakarítást is fizet"
+  ],
+  [
+   "sub",
+   "0082",
+   "kifizetetlen kártérítéshez vezethet",
+   "a kifizetés megtagadásához vezethet"
+  ],
+  [
+   "sub",
+   "0083",
+   "a tranzakciós illeték és a kezelési díjak",
+   "a forgalmazási díjak és a kezelési költségek"
+  ],
+  [
+   "del",
+   "0085",
+   "betétek védelmére"
+  ],
+  [
+   "sub",
+   "0085",
+   "- **Átláthatatlanság:**",
+   "- **Szokatlan megkeresés és fizetés:** Gyanús, ha ismeretlen „tanácsadó” keres meg közösségi médiában, vagy ha kriptóban, ajándékkártyával kérik a pénzt.\n- **Átláthatatlanság:**"
+  ],
+  [
+   "sub",
+   "0085",
+   "Mindig ellenőrizd a szolgáltató MNB-engedélyét a hivatalos nyilvántartásban.",
+   "Mindig ellenőrizd az MNB honlapján, hogy a szolgáltatónak van-e engedélye, és nem szerepel-e a jegybank figyelmeztetései között."
+  ],
+  [
+   "sub",
+   "0086",
+   "tűz vagy selejtesedés",
+   "tűz vagy sérülés"
+  ],
+  [
+   "sub",
+   "0087",
+   "A magyar kibocsátású állampapírok kamata",
+   "A lakossági állampapírok kamata"
+  ],
+  [
+   "sub",
+   "0089",
+   "A havi számlavezetési díj mellett a tranzakciós illeték kritikus: magánszemélyként 50 000 forintig ingyenes az átutalás, efelett azonban 0,45%-os illeték terhel, amit a bankok gyakran áthárítanak.",
+   "A havi számlavezetési díj mellett nézd meg az utalások, a kártyahasználat és a készpénzfelvétel díját is; a bankok a tranzakciós illetéket jellemzően a díjaikba építve hárítják át."
+  ],
+  [
+   "sub",
+   "0089",
+   "A készpénzfelvétel díja gyakran magasabb, ezért érdemes a bank saját ATM-hálózatát használni.",
+   "Készpénzt havonta kétszer, összesen 300 000 forintig díjmentesen vehetsz fel, ha erről nyilatkozol a bankodnál; e fölött érdemes a bank saját ATM-jeit használni."
+  ],
+  [
+   "del",
+   "0090",
+   "Diákhitel Számla megnyitása"
+  ],
+  [
+   "sub",
+   "0090",
+   "az intézmény utalják",
+   "az intézménynek utalják"
+  ],
+  [
+   "sub",
+   "0090",
+   "amikor ezt elérjed",
+   "amikor ezt eléred"
+  ],
+  [
+   "sub",
+   "0090",
+   "A következő lépésként regisztrálj a hivatalos ügyfélkapus felületen, és ellenőrizd, hogy a neptun kódod és a bejelentkezési adataid szinkronban vannak-e a rendszerrel az igénylés megkezdése előtt.",
+   "Következő lépésként lépj be a Diákhitel Központ online felületére, és nézd meg, melyik konstrukció illik a helyzetedhez."
+  ],
+  [
+   "sub",
+   "0091",
+   "magas kezelési költségek és inflexibilitás",
+   "magas kezelési költségek és rugalmatlanság"
+  ],
+  [
+   "del",
+   "0091",
+   "adózósnak"
+  ],
+  [
+   "sub",
+   "0091",
+   "A kamatadó mértéke 28%, ezek 2026-os adatok, évente változhatnak, ellenőrizd a NAV-nál és a Magyar Államkincstárnál.",
+   "Ezek 2026-os szabályok, évente változhatnak, ellenőrizd a NAV és az MNB oldalán."
+  ],
+  [
+   "sub",
+   "0095",
+   "Ezek lakossági befektetőknek is elérhetők, adómentesek, és nincs kereskedési költségük.",
+   "A lakossági állampapírok kamata adómentes, és a Magyar Államkincstárnál díjmentesen tarthatók."
+  ],
+  [
+   "sub",
+   "0095",
+   "az állampapírok kamata adómentes, míg a vállalati kötvények után",
+   "a lakossági állampapírok kamata adómentes, míg a vállalati kötvények kamata után"
+  ],
+  [
+   "sub",
+   "0096",
+   "A betéti kamok 28%-os adóterhelésűek, a TBSZ-nél",
+   "A TBSZ-nél"
+  ],
+  [
+   "sub",
+   "0097",
+   "vagy online Ügyfélkapu-val, illetve MobilKincstár alkalmazással, ahol NFC-képes igazolvány is elegendő lehet",
+   "vagy online, elektronikus azonosítással"
+  ],
+  [
+   "sub",
+   "0097",
+   "az inflációkövető PMÁP és KMÁP, melyek kockázati profiljukban térnek el",
+   "az inflációkövető PMÁP, amelyek a futamidejükben és a kamatozásukban térnek el"
+  ],
+  [
+   "ins",
+   "0097",
+   "szemben a bankbetétekkel",
+   "Állampapírt bankoknál és befektetési szolgáltatóknál is vehetsz, de ott nézd meg a számlavezetési és tranzakciós díjakat, mert ezek csökkentik a hozamot."
+  ],
+  [
+   "sub",
+   "0097",
+   "Lépj be az Ügyfélkapudra, és kezdd el a számlanyitási folyamatot a MobilKincstár igénylésével.",
+   "Nyisd meg a Magyar Államkincstár oldalát, és indítsd el az online számlanyitást."
+  ],
+  [
+   "sub",
+   "0101",
+   "intézméynél",
+   "intézménynél"
+  ],
+  [
+   "sub",
+   "0101",
+   "rejülhet",
+   "rejlhet"
+  ],
+  [
+   "sub",
+   "0101",
+   "Lépj be most a internetbankodba",
+   "Lépj be most az internetbankodba"
+  ],
+  [
+   "ins",
+   "0101",
+   "közösen használja fel",
+   "Boltban, vásárláskor havonta kétszer, összesen 40 ezer forintig szintén díjmentesen vehetsz fel készpénzt."
+  ],
+  [
+   "del",
+   "0102",
+   "25 év alattiaként"
+  ],
+  [
+   "sub",
+   "0102",
+   "A kereskedelmi bankok bonyolítják a napi ügyleteket, a felügyeleti szervek pedig a fogyasztóvédelmet biztosítják.",
+   "A kereskedelmi bankok bonyolítják a napi ügyleteket, a pénzügyi fogyasztóvédelmet is az MNB látja el."
+  ],
+  [
+   "del",
+   "0104",
+   "0,45 százalékos tranzakciós illeték"
+  ],
+  [
+   "ins",
+   "0104",
+   "hétvégi felárakat",
+   "A magyar törvényi ingyenes készpénzfelvétel nem minden külföldi szolgáltatóra vonatkozik, és a fizetésed fogadására, a közüzemi díjak fizetésére érdemes egy hazai bankszámlát is megtartani."
+  ],
+  [
+   "sub",
+   "0105",
+   "Vásárlásnál az adásvételi szerződéstől számított 180 napon belül kell benyújtani a kérelmet a választott banknál.",
+   "A kérelmet a választott banknál kell benyújtani, vásárlásnál az adásvételi szerződés megkötése után, a rendeletben megadott határidőn belül."
+  ],
+  [
+   "sub",
+   "0105",
+   "A bank 30-60 napon belül bírálja el, a folyósításhoz közjegyzői okirat szükséges.",
+   "A folyósításhoz közjegyzői okirat szükséges."
+  ],
+  [
+   "sub",
+   "0105",
+   "a támogatást vissza kell fizetni",
+   "a kamattámogatást vissza kell fizetni"
+  ],
+  [
+   "sub",
+   "0106",
+   "a tőkéd egy részét elveszítheted az előre hozott kiváltáskor",
+   "a tőkéd egy részét elveszítheted; a lakossági állampapírok lejárat előtti visszaváltásakor pedig díjat kell fizetned"
+  ],
+  [
+   "sub",
+   "0106",
+   "adóssodik",
+   "adósodik"
+  ],
+  [
+   "sub",
+   "0107",
+   "a jóváírás ezen a felső határon csapódik le",
+   "a jóváírás legfeljebb ennyi lehet"
+  ],
+  [
+   "sub",
+   "0108",
+   "amely a tőzsdezáró árfolyamok alapján számított, súlyozott átlag, és a legnagyobb forgalmú magyar részvények teljesítményét tükrözi",
+   "amely a legnagyobb magyar tőzsdei cégek (például bankok, olaj- és gyógyszeripari cégek) részvényeinek együttes árfolyam-alakulását mutatja"
+  ],
+  [
+   "sub",
+   "0108",
+   "Emellett létezik a BUMIX, amely a teljes piacot lefedi, valamint a BIX, a bankpapírokra fókuszáló index.",
+   "Emellett létezik a BUMIX is, amely a közepes és kisebb tőzsdei cégek indexe. Csak a BUX-ra építeni kevésbé diverzifikált befektetés, mert néhány nagy cég nagy súlyt képvisel benne."
+  ],
+  [
+   "del",
+   "0108",
+   "nem közlöm"
+  ],
+  [
+   "sub",
+   "0110",
+   "Nyiss ügyfélkaput vagy látogass el egy okmányirodába állampapírszámla nyitásához.",
+   "Állampapírszámlát a Magyar Államkincstárnál nyithatsz online vagy személyesen."
+  ],
+  [
+   "sub",
+   "0111",
+   "általában 20-25 napot tesz ki",
+   "ami bankonként eltérő, jellemzően két-három hét"
+  ],
+  [
+   "sub",
+   "0111",
+   ", és elveszíted a kedvezményt a következő ciklusra is",
+   ""
+  ],
+  [
+   "sub",
+   "0111",
+   "április 10-ig nem kerül kamat terhelésre",
+   "május 10-ig nem számítanak fel kamatot"
+  ],
+  [
+   "sub",
+   "0112",
+   "amely a 25. születésnapot követő hónapig vehető igénybe",
+   "amely utoljára abban a hónapban vehető igénybe, amikor betöltöd a 25. életévedet"
+  ],
+  [
+   "sub",
+   "0112",
+   "30 év alatti édesanyák számára korlátlan összegű SZJA-mentesség jár a gyermekre vagy magzatra tekintettel kapott jövedelmek után.",
+   "A 30 év alatti édesanyák kedvezménye hasonló összeghatárig ad szja-mentességet azoknak a fiatal anyáknak, akik gyermeket nevelnek vagy várnak."
+  ],
+  [
+   "sub",
+   "0113",
+   "vagy beküldhetsz egy fiókba az átvételhez",
+   "vagy egy bankfiókban veheted át"
+  ],
+  [
+   "ins",
+   "0113",
+   "vitatott tételként",
+   "Érdemes előre beállítani a kártyalimiteket is, hogy baj esetén kisebb legyen a kár."
+  ],
+  [
+   "sub",
+   "0114",
+   "a befizetéseket december 31-ig meg kell történnie",
+   "a befizetéseknek december 31-ig meg kell érkezniük"
+  ],
+  [
+   "ins",
+   "0114",
+   "együttes éves felső határa 280 000 forint",
+   "A 150 000 forintos pénztári keret közös az egészség- és önsegélyező pénztári befizetésekkel."
+  ],
+  [
+   "sub",
+   "0115",
+   ", de a 13%-os szocho továbbra is megjelenhet a levonások között",
+   "; a 18,5 százalékos járulékot viszont ekkor is levonják, ha a díjad eléri a biztosítási kötelezettség határát (a minimálbér 30 százalékát)"
+  ],
+  [
+   "sub",
+   "0116",
+   "az egészségpénztári befizetéseknél",
+   "az önsegélyező pénztári befizetéseknél"
+  ],
+  [
+   "del",
+   "0116",
+   "25 év alattiak"
+  ],
+  [
+   "sub",
+   "0116",
+   "érdemes inkább az államilag támogatott lakásmegtakarítási formák vagy a CSOK plusz igénylésének feltételeit megvizsgálnod a következő lépésben",
+   "következő lépésként érdemes inkább az államilag támogatott lakáshitelek (például a CSOK Plusz vagy a Wekerle Plusz) feltételeit megnézned"
+  ],
+  [
+   "sub",
+   "0117",
+   " (1 gyermeknél 600 ezer, 2-nél 2 millió, 3-nál 7,5 millió forint)",
+   " (az összeg a gyermekek számától függ)"
+  ],
+  [
+   "ins",
+   "0117",
+   "jogosultnak kell lennie",
+   "2026 őszén a kormány a Wekerle Plusz program részeként új felújítási támogatást is bejelentett; ennek indulását és feltételeit a hivatalos tájékoztatókban kövesd."
+  ],
+  [
+   "sub",
+   "0118",
+   "csökkentve a havidíjedet",
+   "csökkentve a havi törlesztődet"
+  ],
+  [
+   "sub",
+   "0118",
+   "Ne csak a havidíjet",
+   "Ne csak a havi törlesztőt"
+  ],
+  [
+   "sub",
+   "0118",
+   "az új hiteladó",
+   "az új hitelező"
+  ],
+  [
+   "sub",
+   "0118",
+   ", emellett magánszemélyek 50 000 Ft feletti utalásainál 0,45%-os tranzakciós illeték is terhelhet",
+   ""
+  ],
+  [
+   "sub",
+   "0120",
+   "A befizetési kötelezettség a hagyatéki eljárás lezárását követően, a határozat jogerőre emelkedésétől számított 30 napon belül áll fenn.",
+   "A hagyatéki eljárás lezárása után a NAV fizetési meghagyásban közli a fizetendő összeget és a határidőt."
+  ],
+  [
+   "sub",
+   "0121",
+   "a NYESZ kizárólag állampapírokat tartalmazhat, így stabilabb, de korai hozzáférés esetén az adóvisszatérítést és büntetőkamatot is visszafizetheted",
+   "a NYESZ értékpapírszámla, amelyen magad választod ki a befektetéseket (például állampapírt, részvényt, befektetési jegyet), de ha a nyugdíjjogosultság előtt megszünteted, a kapott adójóváírást 20 százalékkal növelten vissza kell fizetned"
+  ],
+  [
+   "sub",
+   "0121",
+   "bérszámfejtési jegyzetedet",
+   "bérjegyzékedet"
+  ],
+  [
+   "ins",
+   "0122",
+   "a biztosításé 130 000 Ft",
+   "Sokan mindkettőt használják, hogy mindkét keretet kihasználják; együtt legfeljebb évi 280 000 Ft jóváírás kapható."
+  ],
+  [
+   "sub",
+   "0122",
+   "Korai felvételkor az adókedvezményt vissza kell fizetni.",
+   "A nyugdíjbiztosítás korai megszüntetésekor az adójóváírást 20 százalékkal növelten vissza kell fizetni; a pénztári megtakarításhoz tíz év várakozási idő után már hozzáférhetsz, részben adókötelesen."
+  ],
+  [
+   "sub",
+   "0123",
+   "így a történelmi adatok alapján a hozamok pozitívvá válnak",
+   "így a történelmi tapasztalatok szerint nő a pozitív hozam esélye, bár ez nem garancia"
+  ],
+  [
+   "sub",
+   "0126",
+   "félretélve",
+   "félretéve"
+  ],
+  [
+   "sub",
+   "0126",
+   "a magyar retail állampapírok kamatai adómentesek lehetnek",
+   "a lakossági állampapírok kamata adómentes"
+  ],
+  [
+   "del",
+   "0126",
+   "garantált minimálbér"
+  ],
+  [
+   "sub",
+   "0126",
+   "ezért mindig a NAV hivatalos oldalán tájékozódj",
+   "ezért a járási hivatal foglalkoztatási osztályán vagy a kormányzati oldalakon tájékozódj"
+  ],
+  [
+   "sub",
+   "0126",
+   "Diákhitelked",
+   "diákhiteled"
+  ],
+  [
+   "sub",
+   "0128",
+   "hitel felvétele előtt számold ki a THM-et, amelynek felső határát a jegybanki alapkamat határozza meg",
+   "ha 0%-os részletfizetést ajánlanak, nézd meg, van-e mellette díj vagy kötelező biztosítás"
+  ],
+  [
+   "del",
+   "0128",
+   "mentsd le adataidat"
+  ],
+  [
+   "del",
+   "0128",
+   "biztonsági frissítéseket"
+  ],
+  [
+   "sub",
+   "0130",
+   "Fedezetlen hiteleknél gyakran kötelező, egyébként önkéntes.",
+   "Nagyobb összegű hitelnél a bank előírhatja, egyébként önkéntes."
+  ],
+  [
+   "sub",
+   "0131",
+   "az átutalások illetéke",
+   "az átutalások díja"
+  ],
+  [
+   "sub",
+   "0131",
+   "míg a készpénzfelvétel bankautomatánál gyakran ingyenes saját banknál, de más intézménynél magas lehet",
+   "a készpénzfelvétel pedig havonta kétszer, összesen 300 000 forintig díjmentes, ha erről nyilatkozol a bankodnál, e fölött viszont drága lehet"
+  ],
+  [
+   "sub",
+   "0131",
+   "Fontos szabály, hogy magánszemélyként az 50 000 forintot meghaladó átutalások után 0,45%-os, maximum 30 000 forintos tranzakciós illetéket kell fizetned.",
+   "Az átutalások díját a bankod díjtáblázata határozza meg; a tranzakciós illetéket a bank fizeti, de jellemzően beépíti a díjaiba."
+  ],
+  [
+   "sub",
+   "0132",
+   "Érdemes kihasználni a jogszabályi lehetőséget: magánszemélyként havonta egy alkalommal, legfeljebb 50 000 forint összegű átutalás mentes a tranzakciós illeték alól; efölött 0,45%-os költség terheli a műveletet, ezért az egyszeri nagyobb utalások helyett érdemes több részletben vagy más módszerrel megoldani a transzfereket.",
+   "Érdemes kihasználni a jogszabályi lehetőséget is: havonta kétszer, összesen 300 000 forintig díjmentesen vehetsz fel készpénzt, ha erről nyilatkozol a bankodnál."
+  ],
+  [
+   "sub",
+   "0132",
+   "vagy a havi ingyenes utalási keret megfelelő időzítésével",
+   "vagy az ingyenes készpénzfelvételi keret kihasználásával"
+  ],
+  [
+   "sub",
+   "0133",
+   ", például a '17MK-ra, sem",
+   ", sem"
+  ],
+  [
+   "sub",
+   "0134",
+   ", azonban 50 000 forint feletti utalásoknál 0,45%-os tranzakciós illeték terheli a magánszemélyeket",
+   ""
+  ],
+  [
+   "sub",
+   "0134",
+   "gyakran kondíciós teljesítéssel elengedhető",
+   "gyakran bizonyos feltételek teljesítésével elengedhető"
+  ],
+  [
+   "sub",
+   "0136",
+   "A legbiztonságosabb eszköz a magyar állampapír, mivel kamata adómentes, és a változó kamatozású típusok követik a piaci trendeket, így védik a vásárlóerőt.",
+   "A legbiztonságosabb eszköz a lakossági állampapír, mivel a kamata adómentes, és az inflációkövető típusok kamata az inflációhoz igazodik, így védik a vásárlóerőt."
+  ],
+  [
+   "sub",
+   "0136",
+   "mivel az bérleti díjak",
+   "mivel a bérleti díjak"
+  ],
+  [
+   "ins",
+   "0138",
+   "csökkentve a fizetendő adót",
+   "A bevallott veszteség az úgynevezett adókiegyenlítéssel a következő két adóév nyereségével szemben is elszámolható."
+  ],
+  [
+   "sub",
+   "0140",
+   "A magyar állampapírok kamatai teljesen adómentesek.",
+   "A lakossági állampapírok kamata adómentes."
+  ],
+  [
+   "sub",
+   "0140",
+   "Fontos tudnod, hogy ha 25 év alatti vagy, bizonyos jövedelmek után mentesülhetsz az SZJA alól, de ez a kamatadóra nem feltétlenül vonatkozik automatikusan minden esetben.",
+   "A 25 év alattiak szja-mentessége a kamatjövedelemre nem vonatkozik, mert az csak a munkából származó jövedelmekre érvényes."
+  ],
+  [
+   "sub",
+   "0143",
+   "így a tőkevesztés kockázata gyakorlatilag nulla",
+   "így a tőkevesztés kockázata nagyon alacsony"
+  ],
+  [
+   "sub",
+   "0143",
+   "Likviditásuk kiváló: a kincstári jegyek lejárat előtt is visszaválthatók, bár ez kamatvesztéssel járhat, míg a hosszabb lejáratú papírok másodpiacán kereskedhető az érték.",
+   "A lakossági állampapírok a lejárat előtt is visszaválthatók, de ez jellemzően díjjal jár."
+  ],
+  [
+   "sub",
+   "0143",
+   ", bankszámla nélkül is",
+   ""
+  ],
+  [
+   "del",
+   "0144",
+   "tranzakciós illeték terheli a küldő felet"
+  ],
+  [
+   "sub",
+   "0144",
+   "munkanapon 14:00 előtt megtörténik",
+   "munkanapon, napközben megtörténik"
+  ],
+  [
+   "sub",
+   "0144",
+   "és ha 12:00-ig nem érkezik meg az összeg",
+   "és ha addig sem érkezik meg az összeg"
+  ],
+  [
+   "sub",
+   "0145",
+   "A magánszemélyek közötti utalások 50 000 Ft alatt ingyenesek, afölött pedig tranzakciós illeték vonatkozik rájuk. Ezek 2026-os adatok, évente változhatnak, ellenőrizd a NAV irányelveit.",
+   "Az egymás közötti utalások díja a bankotoktól függ, ezért nézzétek meg a számlacsomagotok feltételeit."
+  ],
+  [
+   "sub",
+   "0145",
+   "Fogljátok írásba",
+   "Foglaljátok írásba"
+  ],
+  [
+   "sub",
+   "0148",
+   "Új CSOK kérelmet 2024. január 1-jétől általában már nem lehet benyújtani, kivéve utóbb született gyermek esetén, amikor 1 millió forint igényelhető fennálló hiteltartozás csökkentésére.",
+   "A klasszikus CSOK-ot 2024-től a kamattámogatott CSOK Plusz hitel váltotta fel, a kistelepüléseken pedig a falusi CSOK maradt elérhető."
+  ],
+  [
+   "del",
+   "0148",
+   "ÁFA-visszaigénylés és az SZJA-visszatérítés"
+  ],
+  [
+   "sub",
+   "0148",
+   "A jogosultságot alapvetően a gyermekszám, a házassági státusz és az ingatlanfedezet határozza meg, míg a folyósítást a Magyar Államkincstár végzi.",
+   "A jogosultság alapvetően a gyermekek számától és a házassági státusztól függ, az igénylést pedig a bankoknál lehet benyújtani."
+  ],
+  [
+   "del",
+   "0150",
+   "Készpénzes befizetés"
+  ],
+  [
+   "sub",
+   "0150",
+   "Ezek a 2026-os szabályok, amelyekért a Magyar Államkincstár a felelős.",
+   "Ezek a 2026-os szabályok változhatnak, a részleteket a Magyar Államkincstár oldalán ellenőrizd."
+  ],
+  [
+   "del",
+   "0151",
+   "25 év alattiak SZJA mentességét"
+  ],
+  [
+   "sub",
+   "0151",
+   "nem nyersz ki pénzt",
+   "nem veszel ki pénzt"
+  ],
+  [
+   "sub",
+   "0152",
+   "az intézmény utalják",
+   "az intézménynek utalják"
+  ],
+  [
+   "sub",
+   "0155",
+   "bármilyen magyar állampapír vagy befektetési alap kereskedhető",
+   "részvény, állampapír és befektetési alap is tartható és cserélhető"
+  ],
+  [
+   "sub",
+   "0155",
+   "Ne feledd, hogy a számla megszüntetése vagy a pénz kivétele az ötödik év előtt automatikusan elveszíti az adókedvezményt.",
+   "Ne feledd, hogy ha a harmadik év vége előtt megszakítod a lekötést, nem jár adókedvezmény."
+  ],
+  [
+   "sub",
+   "0156",
+   ", és elkerülheted a 50 000 forint feletti átutalások 0,45%-os illetékét",
+   ""
+  ],
+  [
+   "sub",
+   "0156",
+   "bekerülhet a adósságregiszterbe",
+   "bekerülhet a KHR-be, a hitelinformációs rendszerbe"
+  ],
+  [
+   "sub",
+   "0156",
+   "magasabb kamatozó hiteled",
+   "magas kamatozású hiteled"
+  ],
+  [
+   "sub",
+   "0157",
+   "a váratlanul megemelkedő havidíj",
+   "a váratlanul megemelkedő törlesztő"
+  ],
+  [
+   "sub",
+   "0157",
+   "a váltás utáni havidíjadról",
+   "a váltás utáni törlesztőrészletedről"
+  ],
+  [
+   "del",
+   "0158",
+   "THM maximalizálása miatt"
+  ],
+  [
+   "sub",
+   "0158",
+   "Ne feledd, hogy a személyi jövedelemadó kedvezmények vagy a családi támogatások igénylése további időt vehet igénybe a hivatalos ügyintézés miatt.",
+   "Ha állami támogatást (például CSOK Pluszt vagy Wekerle Pluszt) is igényelsz, az ügyintézés tovább tarthat."
+  ],
+  [
+   "sub",
+   "0158",
+   "selected pénzintézet",
+   "kiválasztott pénzintézet"
+  ],
+  [
+   "sub",
+   "0159",
+   "kamataikat 15% SZJA és 13% szocho terheli, kivéve az állampapírokat",
+   "kamatukat 15% SZJA és 13% szocho terheli"
+  ],
+  [
+   "sub",
+   "0160",
+   "a magyar államkötvények kamatai adómentesek",
+   "a lakossági állampapírok kamata adómentes"
+  ],
+  [
+   "sub",
+   "0160",
+   "a hozam után fizetendő adó teljesen elengedhető",
+   "a hozam adómentes"
+  ],
+  [
+   "ins",
+   "0164",
+   "alacsonyabb lesz, mint",
+   "Havi 20 ezer forint öt év alatt 1,2 millió forint befizetést jelent."
+  ],
+  [
+   "del",
+   "0165",
+   "nem csökkenthető adókedvezménnyel"
+  ],
+  [
+   "sub",
+   "0165",
+   "Bár a személyi hitelek THM-plafonja a jegybanki alapkamat plusz 24 százalékpont, a hitelkártyák költségei ennél is magasabbak lehetnek, ami veszélyezteti a pénzügyi stabilitásodat.",
+   "A hitelkártyák THM-plafonja magasabb, mint a személyi kölcsönöké: a jegybanki alapkamat 39 százalékponttal növelt értéke, vagyis ez az egyik legdrágább hitelfajta."
+  ],
+  [
+   "sub",
+   "0165",
+   "Nézd meg a hitelkártyád legutóbbi közleményét, számold ki a pontos kamatlábat",
+   "Nézd meg a hitelkártyád legutóbbi kivonatát és a kamatát"
+  ],
+  [
+   "sub",
+   "0166",
+   "az existing tartozásaid",
+   "a meglévő tartozásaid"
+  ],
+  [
+   "sub",
+   "0166",
+   "legutóbbi fizetési csekk vagy munkáltatói igazolás",
+   "bérjegyzék vagy munkáltatói igazolás"
+  ],
+  [
+   "sub",
+   "0168",
+   "Pénzügyi szempontból Diákhitel1 esetén az állam a szünetelés alatt átvállalja az ügyleti kamatot, míg Diákhitel2-nél csak a törlesztést állítod meg, a kamatok tovább gyűlnek. Ez utóbbinál a futamidő meghosszabbodik vagy a későbbi törlesztőrészlet nő.",
+   "Pénzügyi szempontból a kamatmentes Diákhitel2-nél a szüneteltetés nem növeli a tartozásodat. A Diákhitel1 kamatozik, ezért ott nézd meg, hogy a te jogcímednél jár-e kamattámogatás a szünetelés idejére, mert enélkül a tartozásod közben nő."
+  ],
+  [
+   "sub",
+   "0169",
+   "több ezer nagyvállalatba",
+   "több száz vagy akár több ezer vállalatba"
+  ],
+  [
+   "sub",
+   "0169",
+   "a nyereség után 15% SZJA-t és 13% szocho-t kell fizetni, hacsak nem TBSZ számlán történik az üzletkötés, ahol öt év után az adó nullára csökken",
+   "a nyereség után adót kell fizetni (15% szja-t, bizonyos esetekben 13% szochót is), hacsak nem TBSZ számlán tartod, ahol öt év után az adó nullára csökken"
+  ],
+  [
+   "sub",
+   "0170",
+   "Az SZJA-alapmentesség nem közvetlen adóvisszatérítést jelent, hanem azt a jogszabályi lehetőséget, amikor",
+   "Magyarországon nincs mindenkire érvényes adómentes jövedelemsáv; adómentességet az adóalap-kedvezmények adnak, amikor"
+  ],
+  [
+   "sub",
+   "0170",
+   "Készítsd elő a személyi igazolványodat és a lakcímkártyádat, majd egyeztess",
+   "Egyeztess"
+  ],
+  [
+   "sub",
+   "0171",
+   ", valamint a legtöbb esetben a vezetői engedély vagy útlevél is",
+   " (vagy más érvényes személyazonosító okmány, például útlevél vagy vezetői engedély)"
+  ],
+  [
+   "sub",
+   "0171",
+   "legfeljebb 30 napnál nem régebbi",
+   "30 napnál nem régebbi"
+  ],
+  [
+   "sub",
+   "0171",
+   "a pénzforgalmad regularitását",
+   "a pénzforgalmad rendszerességét"
+  ],
+  [
+   "sub",
+   "0172",
+   "Az elektronikus átutalások általában 50 000 vagy 100 000 forintig ingyenesek, míg a készpénzfelvétel bankautomatáknál havi néhány alkalommal díjmentes lehet.",
+   "Az elektronikus átutalások sok diákszámlán díjmentesek, a készpénzfelvétel pedig a törvény szerint havonta kétszer, összesen 300 000 forintig ingyenes, ha erről nyilatkozol a bankodnál."
+  ],
+  [
+   "del",
+   "0172",
+   "tranzakciós illetékterhesek"
+  ],
+  [
+   "sub",
+   "0172",
+   "a Magyar Nemzeti Bank felügyeleti adatai vagy a banki hirdetmények alapján",
+   "a banki hirdetmények alapján"
+  ],
+  [
+   "sub",
+   "0173",
+   "A javasolt vésztartalék mértéke hat havi teljes havi kiadásoddal egyenlő.",
+   "Általában három-hat havi kiadásnak megfelelő vésztartalékot érdemes tartani; ha a jövedelmed bizonytalan, inkább a hat hónaphoz közelíts."
+  ],
+  [
+   "sub",
+   "0173",
+   "a célzott hat havi összeget",
+   "a kitűzött összeget"
+  ],
+  [
+   "sub",
+   "0174",
+   "törlesztési szünetet, kamatmentességet, vagy akár teljes elengedést",
+   "törlesztési szünetet, kamattámogatást vagy akár tartozáselengedést"
+  ],
+  [
+   "sub",
+   "0175",
+   "Mivel 25 év alatti vagy",
+   "Ha 25 év alatti vagy"
+  ],
+  [
+   "sub",
+   "0175",
+   "van-e elegendő befizetett SZJÁ-d",
+   "van-e elegendő befizetett szja-d"
+  ],
+  [
+   "sub",
+   "0175",
+   "nem fizetsz SZJÁ-t",
+   "nem fizetsz szja-t"
+  ],
+  [
+   "del",
+   "0175",
+   "Tíz év tagság után"
+  ],
+  [
+   "sub",
+   "0175",
+   "majd kérd le a NAV-tól a 2026-os SZJA-mentességedet",
+   "majd nézd meg a bérjegyzékeden, mennyi szja-t fizetsz"
+  ],
+  [
+   "sub",
+   "0178",
+   "Fontos tudnod, hogy ez a kedvezmény a Diákhitel1 és Diákhitel2 esetén elérhető, a Diákhitel Pluszra azonban nem vonatkozik.",
+   "Ez a kedvezmény a Diákhitel1 és a Diákhitel2 esetén is elérhető."
+  ],
+  [
+   "sub",
+   "0178",
+   "és Diákhitel1 esetén az állam a halasztás alatt a kamatokat is átvállalja",
+   "és a Diákhitel1-nél a gyermekvállaláshoz kapcsolódó szüneteltetés idejére célzott kamattámogatás is igényelhető"
+  ],
+  [
+   "sub",
+   "0180",
+   "alakkamat",
+   "alapkamat"
+  ],
+  [
+   "sub",
+   "0182",
+   "az személyi jövedelemadóról",
+   "a személyi jövedelemadóról"
+  ],
+  [
+   "sub",
+   "0182",
+   "a 18,5 százalékos nyugdíj- és egészségbiztosítási járulékból",
+   "a 18,5 százalékos társadalombiztosítási járulékból"
+  ],
+  [
+   "sub",
+   "0184",
+   "amit minden félévben újratöltetni szükséges az oktatási intézményedben",
+   "amit félévente érvényesíttetni kell az oktatási intézményedben"
+  ],
+  [
+   "sub",
+   "0184",
+   ", beleértve az ingyenes készpénzfelvételt is",
+   ""
+  ],
+  [
+   "sub",
+   "0184",
+   "a Magyar Államkincstár vagy a helyi közlekedési vállalatok hivatalos honlapján",
+   "a közlekedési társaságok és az Oktatási Hivatal honlapján"
+  ],
+  [
+   "sub",
+   "0184",
+   "igényeld meg a féléves pecsétet",
+   "kérd az érvényesítő matricát"
+  ],
+  [
+   "sub",
+   "0186",
+   "A „díjmentes utalás” sokszor csak a banki díjat engedi el, a 0,45%-os illeték továbbra is fizetendő.",
+   "A „díjmentes utalás” feltételeit mindig nézd meg pontosan, mert a bankok a tranzakciós illetéket jellemzően áthárítják."
+  ],
+  [
+   "sub",
+   "0186",
+   " (akár 40 000 Ft)",
+   ""
+  ],
+  [
+   "sub",
+   "0186",
+   "a adminisztrációban",
+   "az adminisztrációban"
+  ],
+  [
+   "del",
+   "0186",
+   "NAV-befizetések támogatását"
+  ],
+  [
+   "sub",
+   "0187",
+   "elérhetők számotokra",
+   "elérhetők számodra"
+  ],
+  [
+   "sub",
+   "0187",
+   "Már 1000 forinttól vásárolhatsz. A magyar államkötvények kamata adómentes",
+   "Már kis összeggel is vásárolhatsz. A lakossági állampapírok kamata adómentes"
+  ],
+  [
+   "sub",
+   "0187",
+   "a hozam a piagtól függ",
+   "a kamatuk sorozatonként eltér"
+  ],
+  [
+   "sub",
+   "0187",
+   "egy megbízható szolgáltatódnál",
+   "egy megbízható szolgáltatónál"
+  ],
+  [
+   "del",
+   "0189",
+   "transzferilleték"
+  ],
+  [
+   "del",
+   "0189",
+   "2026-os szabályozást tükrözik"
+  ],
+  [
+   "sub",
+   "0191",
+   "hozamid",
+   "hozamaid"
+  ],
+  [
+   "sub",
+   "0191",
+   "míg az állampapír-kamatok adómentesek lehetnek",
+   "míg a lakossági állampapírok kamata adómentes"
+  ],
+  [
+   "sub",
+   "0192",
+   "tanulmányid",
+   "tanulmányaid"
+  ],
+  [
+   "sub",
+   "0193",
+   "Helyette fókuszálj",
+   "A napi árfolyamok helyett fókuszálj"
+  ],
+  [
+   "sub",
+   "0193",
+   "visszanézhessed",
+   "elő tudd venni"
+  ],
+  [
+   "del",
+   "0194",
+   "bruttó minimálbér 322 800"
+  ],
+  [
+   "del",
+   "0194",
+   "KSH"
+  ],
+  [
+   "sub",
+   "0195",
+   "Ha a gyűjtőév december 31-ig nem nyitsz új számlát, a későbbi befizetésekhez már egy következő évi indulású új TBSZ-re lesz szükséged, mivel a meglévő számla ezen időszak után nem bővíthető.",
+   "A gyűjtőév december 31-e után a meglévő számlára már nem fizethetsz be; a későbbi megtakarításodhoz új TBSZ-t kell nyitnod."
+  ],
+  [
+   "sub",
+   "0196",
+   "közös számlánál ez a keret megoszlik a tulajdonosok között",
+   "közös számlánál a határ mindkét tulajdonosra külön érvényes"
+  ],
+  [
+   "sub",
+   "0196",
+   "közösen írjátok bele a rendelkezési limiteket",
+   "közösen állítsátok be a rendelkezési szabályokat és limiteket"
+  ],
+  [
+   "sub",
+   "0197",
+   "Az befizetéseid",
+   "A befizetéseid"
+  ],
+  [
+   "sub",
+   "0197",
+   "A megtakarításhoz csak nyugdíjba vonulásodkor, vagy speciális esetekben (például súlyos betegség) férhetsz hozzá; ha előtte kiveszed a pénzt, elveszíted az addig kapott támogatást és adót kell fizetned.",
+   "A megtakarításhoz kedvezményesen akkor férhetsz hozzá, ha nyugdíjra jogosulttá válsz, és a számlád legalább tízéves; ha előbb veszed ki a pénzt, a kapott jóváírást 20 százalékkal megnövelve vissza kell fizetned, és a hozam után is adóznod kell."
+  ],
+  [
+   "sub",
+   "0197",
+   "egy megbízható szolgáltatódnál",
+   "egy megbízható szolgáltatónál"
+  ],
+  [
+   "sub",
+   "0200",
+   "*   **Jogosultság:** Minden házaspár igényelheti, ahol legalább az egyik fél 41 év alatti, és gyermek születését vagy örökbefogadását vállalják.",
+   "*   **Jogosultság:** A babaváró hitelt házaspárok igényelhetik; a feleség életkorára vonatkozó felső határ többször változott, ezért az aktuális feltételt igénylés előtt ellenőrizd."
+  ],
+  [
+   "sub",
+   "0200",
+   "Második gyermek esetén újabb 3 év, ikreknél pedig további 2 év hosszabbítás igényelhető.",
+   "A második gyermek után újabb 3 év szüneteltetés kérhető, és a tartozás 30 százalékát elengedik; a harmadik gyermeknél a teljes fennálló tartozás megszűnik."
+  ],
+  [
+   "sub",
+   "0200",
+   "Fontos határidő, hogy a gyermek születésétől vagy az örökbefogadás jogerőre emelkedésétől számított 180 napon belül kell beadni az igénylést, ellenkező esetben a jogosultság elvész.",
+   "A kérelmet a rendeletben megadott határidőn belül kell benyújtani, ezért a születés után ne halogasd."
+  ],
+  [
+   "sub",
+   "0200",
+   "*   **Határidők:** Egy gyermekkel 3 év, két gyermekkel összesen 6 év, ikreknél pedig 8 év szüneteltetés érhető el.",
+   "*   **Összesen:** Egy gyermekkel 3 év, két gyermekkel összesen 6 év szüneteltetés érhető el."
+  ],
+  [
+   "ins",
+   "0202",
+   "csökkenti a nettó hozamot",
+   "A kutatások szerint hosszú távon az aktív alapok többsége a díjak levonása után nem tudja megverni az indexet."
+  ],
+  [
+   "sub",
+   "0206",
+   "leheted konzervatív",
+   "lehetsz konzervatív"
+  ],
+  [
+   "sub",
+   "0206",
+   "Ha alacsony a kockázattűrőd",
+   "Ha alacsony a kockázattűrésed"
+  ],
+  [
+   "sub",
+   "0206",
+   "A kérdőívet rendszeresen, általában évente vagy a pénzügyi helyzeted",
+   "A kérdőívet időnként, illetve a pénzügyi helyzeted"
+  ],
+  [
+   "sub",
+   "0206",
+   "Most ellenőrizd a bankszámládon elérhető ügyfélportálon, hogy mikor járt le a legutóbbi kockázati profilod érvényessége.",
+   "Töltsd ki őszintén a kérdőívet, mert ettől függ, milyen termékekhez férhetsz hozzá."
+  ],
+  [
+   "sub",
+   "0207",
+   "Ez a védelem kiterjed a részvényekre, kötvényekre és befektetési jegyekre is, amennyiben azok a szolgáltató tulajdonában voltak, illetve a készpénzállományra.",
+   "Az értékpapírjaid jogilag a te tulajdonodban vannak, és a szolgáltató elkülönítve tartja őket, így csőd esetén sem a csődvagyon részei; a BEVA akkor fizet, ha a szolgáltató mégsem tudja kiadni a nála tartott értékpapírjaidat vagy pénzedet."
+  ],
+  [
+   "del",
+   "0207",
+   "már korábban kifizetést kaptak"
+  ],
+  [
+   "sub",
+   "0211",
+   ", például szeptember 9-re, ahol az elektronikus feltöltés és a papíralapú dokumentumok beérkezése között néhány óra eltérés is lehetséges",
+   ""
+  ],
+  [
+   "sub",
+   "0212",
+   "a fizetési szalagod tervezéséhez",
+   "a költségvetésed tervezéséhez"
+  ],
+  [
+   "sub",
+   "0213",
+   "míg a Diákhitel2 kifejezetten tandíjfizetésre szolgál",
+   "míg a kamatmentes Diákhitel2 kifejezetten az önköltség (tandíj) fizetésére szolgál"
+  ],
+  [
+   "sub",
+   "0215",
+   "kivéve a magyar állampapírokat, amelyek kamata adómentes",
+   "kivéve a lakossági állampapírokat, amelyek kamata adómentes"
+  ],
+  [
+   "sub",
+   "0216",
+   "A bankszámladíjak elkerülése érdekében elsőként a jogi mentességeket érdemes vizsgálni. 25 év alatt automatikusan mentesülsz a havi számlavezetési díjtól, ha a jóváírásaid nem haladják meg a minimálbér kétszeresét. Ez a szabály a 2026-os adatokra vonatkozik, melyeket évente módosíthatnak, ezért ellenőrizd a pontos limiteket a Magyar Nemzeti Bank honlapján.",
+   "A számlavezetési díjat jogszabály nem engedi el automatikusan, de több módon is elkerülheted. Sok bank kínál díjmentes diák- vagy ifjúsági számlát egy bizonyos életkorig, ezért fiatalként először ezeket nézd meg; a feltételek bankonként eltérnek."
+  ],
+  [
+   "sub",
+   "0216",
+   "általában nettó 100-150 ezer forint felett",
+   "egy meghatározott összeg felett"
+  ],
+  [
+   "sub",
+   "0216",
+   "meghaladja a havi 1000-1500 forintot, és",
+   "magas, és"
+  ],
+  [
+   "sub",
+   "0217",
+   "sokrok",
+   "sokkok"
+  ],
+  [
+   "sub",
+   "0218",
+   "az ANYACSKA elnevezésű összevont nyilatkozatot",
+   "az összevont adóelőleg-nyilatkozatot"
+  ],
+  [
+   "sub",
+   "0112",
+   "A 30 év alatti édesanyák kedvezménye hasonló összeghatárig ad szja-mentességet azoknak a fiatal anyáknak, akik gyermeket nevelnek vagy várnak.",
+   "A 30 év alatti édesanyák munkával szerzett jövedelme 2026-tól szja-mentes."
+  ],
+  [
+   "sub",
+   "0219",
+   "Az átutalásoknál figyelj a keretre: magánszemélyek között 50 000 Ft felett 0,45%-os tranzakciós illeték terheli az utalást. A törvényi ingyenes készpénzfelvétel lehetősége is fontos szempont.",
+   "Nézd meg az utalások és a kártyahasználat díját is. A törvény szerint havonta kétszer, összesen 300 000 forintig díjmentesen vehetsz fel készpénzt, ha erről nyilatkozol a bankodnál."
+  ],
+  [
+   "del",
+   "0219",
+   "SZJA-mentessége havi 715 765"
+  ],
+  [
+   "del",
+   "0221",
+   "tranzakciós illeték szabályai"
+  ],
+  [
+   "del",
+   "0221",
+   "2026-os szabályozást tükrözik"
+  ],
+  [
+   "ins",
+   "0223",
+   "pénzügyi stabilitásukat",
+   "Nem minden cég fizet osztalékot: a gyorsan növekvő vállalatok gyakran visszaforgatják a nyereséget."
+  ],
+  [
+   "sub",
+   "0223",
+   "amelyet általában a kifizető automatikusan levon.",
+   "amelyet általában a kifizető automatikusan levon, és bizonyos esetekben 13 százalék szocho is terheli (az EGT-tőzsdén jegyzett részvények osztalékát nem). TBSZ-en tartott részvénynél öt év után az osztalék is adómentes."
+  ],
+  [
+   "sub",
+   "0223",
+   "„korporációs események\"",
+   "„társasági események”"
+  ],
+  [
+   "sub",
+   "0224",
+   "cserébe viszont korlátozzák a pénzfelvételt: havi néhány tranzakció után már nem jár kamat, vagy díjat számolnak fel",
+   "cserébe viszont a kedvezőbb kamat gyakran feltételekhez kötött"
+  ],
+  [
+   "sub",
+   "0224",
+   "A megtakarítási számláról történő felvétel gyakran csak munkanapokon lehetséges, és a túlzott felhasználás esetén elveszítheted a kamatkedvezményt.",
+   "A megtakarítási számlán a magasabb kamat feltétele lehet például, hogy az egyenleged ne csökkenjen."
+  ],
+  [
+   "sub",
+   "0224",
+   "összesen 28%-ot, kivéve az állampapírokat",
+   "összesen 28%-ot"
+  ],
+  [
+   "del",
+   "0225",
+   "ötvenezer forint feletti"
+  ],
+  [
+   "ins",
+   "0227",
+   "Plusz típusokra is érvényes",
+   "Külföldi állampapírokra ez a mentesség nem vonatkozik."
+  ],
+  [
+   "sub",
+   "0228",
+   "Magyar Államkincstár (ÁKK) honlapjára",
+   "Magyar Államkincstár vagy az ÁKK honlapjára"
+  ],
+  [
+   "sub",
+   "0229",
+   "Fiatalon bírnod kell a kockázatot, hiszen",
+   "Fiatalon több kockázatot vállalhatsz, hiszen"
+  ],
+  [
+   "ins",
+   "0229",
+   "exponenciálisan gyarapodhat",
+   "Például 1 millió forint évi 7 százalékos hozammal 30 év alatt nagyjából 7,6 millió forintra nőhet."
+  ],
+  [
+   "sub",
+   "0230",
+   "a Nemzeti Adó- és Vámhivatal vagy az Innovációs és Technológiai Minisztérium aktuális tájékoztatóiból",
+   "a NAV és a munkaügyi hatóság aktuális tájékoztatóiból"
+  ],
+  [
+   "sub",
+   "0232",
+   "A jogosultság feltétele a nappali tagozatos tanulmányi jogviszony igazolása és a 25. életév be nem töltése",
+   "A jogosultság egyetlen feltétele az életkor, tanulói vagy hallgatói jogviszony nem kell hozzá"
+  ],
+  [
+   "sub",
+   "0232",
+   "Töltsd ki a „25 év alatti fiatalok kedvezménye\" nyilatkozatot és juttasd el azt a munkáltatódhoz vagy az iskolaszövetkezethez még a első fizetésed előtt.",
+   "Nézd meg az első bérjegyzékeden, hogy a munkáltatód vagy az iskolaszövetkezeted érvényesítette-e a kedvezményt."
+  ],
+  [
+   "sub",
+   "0238",
+   "A tényleges üzleti használat arányában, vagy hiányzó mérés esetén megadott százalékban (gyakran 30-50%). Telephely bejegyzésekor a számla 50%-a is elfogadott lehet.",
+   "A tényleges üzleti használat arányában számolható el; ha ez nem különíthető el, a jogszabály rögzített arányt ad meg."
+  ],
+  [
+   "sub",
+   "0239",
+   "Fontos tudnod, hogy a bruttó bérből először levonják a járulékokat, és a fennmaradó összegre számítják ki ezt a 15 százalékos tételt.",
+   "Fontos tudnod, hogy munkabérnél az adó alapja a teljes bruttó bér; a 18,5 százalékos járulékot ettől függetlenül, szintén a bruttóból vonják le."
+  ],
+  [
+   "sub",
+   "0239",
+   "Töltsd le a NAV mobilalkalmazását, és ellenőrizd, hogy",
+   "Ellenőrizd a bérjegyzékeden, hogy"
+  ],
+  [
+   "sub",
+   "0240",
+   "ha kései befizetés miatt fix költségeket kell fizetned",
+   "ha a fizetésed késik, de a fix kiadásaidat ki kell fizetned"
+  ],
+  [
+   "sub",
+   "0240",
+   "bankszámlakivonatra vagy fizetési számlákra",
+   "bankszámlakivonatra vagy bérjegyzékre"
+  ],
+  [
+   "sub",
+   "0240",
+   "de a hitelkeretek ettől eltérhetnek",
+   "a folyószámlahitelnél pedig az alapkamat plusz 39 százalékpont"
+  ],
+  [
+   "sub",
+   "0240",
+   "Gyűjtsd össze az utolsó három hónap fizetési számláit",
+   "Gyűjtsd össze az utolsó három hónap bankszámlakivonatát"
+  ],
+  [
+   "sub",
+   "0243",
+   "például fiatal munkavállalók vagy hátrányos helyzetű személyek foglalkoztatása esetén",
+   "például a munkaerőpiacra lépők vagy a megváltozott munkaképességűek foglalkoztatása esetén"
+  ],
+  [
+   "sub",
+   "0243",
+   "vagy a Nemzeti Foglalkoztatási Szolgálat hivatalos tájékoztatóit és kalkulátorait. Használd a Nemzeti Foglalkoztatási Szolgálat online bérkalkulátorát a konkrét munkáltatói költségek és kedvezmények pontos meghatározásához.",
+   "hivatalos tájékoztatóit. Egy online bérkalkulátorral megnézheted, mennyi a munkáltatód teljes költsége a bruttó béred mellett."
+  ],
+  [
+   "sub",
+   "0244",
+   "minden hövedelem után",
+   "minden jövedelem után"
+  ],
+  [
+   "del",
+   "0244",
+   "tranzakciós illeték vonatkozik"
+  ],
+  [
+   "del",
+   "0244",
+   "Ez 2026-os adat"
+  ],
+  [
+   "sub",
+   "0244",
+   "Az állampapír kamadómentes",
+   "Az állampapír kamata adómentes"
+  ],
+  [
+   "sub",
+   "0245",
+   ", a 05. lapon kell",
+   " kell"
+  ],
+  [
+   "del",
+   "0245",
+   "SZJA-mentességet érhetsz el"
+  ],
+  [
+   "sub",
+   "0248",
+   "Ezek a 2026-os gazdasági környezetre vonatkozó elméleti alapok, amelyek változhatnak az aktuális inflációs adatok függvényében; a pontos statisztikákért mindig a Központi Statisztikai Hivatalt érdemes figyelni.",
+   "Az aktuális inflációs adatokat a Központi Statisztikai Hivatal közli."
+  ],
+  [
+   "sub",
+   "0250",
+   "összesen 150 000 forintig mentesülhetsz a díjak alól, amennyiben elmúltál 18 éves és nyilatkoztál a bankodnál. Ezen felüli készpénzkivét vagy a belföldi utalás 50 000 forint feletti része már tranzakciós illetékköteles lehet.",
+   "összesen 300 000 forintig mentesülhetsz a díjak alól, ha nyilatkoztál a bankodnál. Az ezen felüli készpénzfelvételért a bankod díjat számíthat fel."
+  ],
+  [
+   "sub",
+   "0251",
+   "közel 48 420 forinttal",
+   "48 420 forinttal"
+  ],
+  [
+   "sub",
+   "0252",
+   "A saját bankod általában tranzakciós díjat számol fel, ha a felvett összeg meghaladja az 50 000 forintot, ekkor a forgalmi adó (0,45%) terhel, míg az ez alatti összegek ingyenesek lehetnek bizonyos feltételekkel.",
+   "A saját bankod általában díjat számol fel a külföldi készpénzfelvételért, amely jellemzően egy fix összegből és a felvett összeg százalékából áll; a magyar törvényi ingyenes készpénzfelvétel csak a belföldi ATM-ekre érvényes."
+  ],
+  [
+   "sub",
+   "0252",
+   "ezt bármikor lemondhatod, ha nem fogadod el a költséget",
+   "a tranzakciót ilyenkor megszakíthatod, ha nem fogadod el a költséget"
+  ],
+  [
+   "sub",
+   "0253",
+   "Normál számlán a realizált nyereség után azonnal 28%-os adót (15% SZJA + 13% szocho) kell fizetned.",
+   "Normál számlán a realizált hozam után adót kell fizetned: kamatjövedelemnél 28%-ot (15% SZJA + 13% szocho), tőzsdei árfolyamnyereségnél 15% SZJA-t."
+  ],
+  [
+   "sub",
+   "0254",
+   "Nem igaz, hogy 25 év alatt automatikusan mentesülsz minden személyi jövedelemadó (SZJA) fizetése alól pusztán az életkorod miatt. Létezik azonban egy kifejezett „25 év alatti fiatalok kedvezménye\", amely 2026-ban havi 715 765 forint adóalap erejéig mentesít az SZJA megfizetése alól.",
+   "Nagyrészt igen: a 25 év alatti fiatalok kedvezménye 2026-ban havi 715 765 forint jövedelemig mentesít az SZJA megfizetése alól, ami legfeljebb havi 107 365 forint megtakarítást jelent."
+  ],
+  [
+   "sub",
+   "0255",
+   ", vagy megállapodhatnak annak teljes összegű átruházásáról egyikük javára",
+   ""
+  ],
+  [
+   "sub",
+   "0255",
+   "Ezek az összegek az szja-előlegből vonhatók le, de",
+   "Ezek adóalap-kedvezmények, amelyek gyermekenként havi 20 000, 40 000, illetve 66 000 forinttal csökkentik az adót;"
+  ],
+  [
+   "ins",
+   "0256",
+   "törlesztés csak a diploma után kezdődik",
+   "A tandíjra fordítható Diákhitel2 kamatmentes, a szabad felhasználású Diákhitel1 kamatozik."
+  ],
+  [
+   "sub",
+   "0257",
+   "Más személy vagy cég felé indított átutalásnál a magánszemélyeknek szóló törvényi kedvezmény érvényesül: havi két alkalommal, összesen legfeljebb 50 000 forint értékben díjmentes az átutalás. Ezen felül, vagy ha az összeg meghaladja az ötvenezer forintot, akkor 0,45 százalékos tranzakciós illeték terhel, amelyet a bank automatikusan levon.",
+   "Más személy vagy cég felé indított átutalás díját a bankod díjtáblázata határozza meg: lehet fix összeg, az utalt összeg százaléka vagy a kettő kombinációja. A tranzakciós illetéket a bank fizeti az államnak, de jellemzően beépíti a díjaiba."
+  ],
+  [
+   "sub",
+   "0258",
+   "már 1000 forinttól is vásárolhatsz diszkont kincstárjegyet vagy más állampapírt",
+   "már nagyon kis összegtől vásárolhatsz lakossági állampapírt"
+  ],
+  [
+   "del",
+   "0258",
+   "tranzakciós illetékre"
+  ],
+  [
+   "ins",
+   "0258",
+   "költségek minimalizálása",
+   "Kis összegnél a fix díjak arányaiban sokat elvihetnek, ezért nézd meg a szolgáltató díjait."
+  ],
+  [
+   "sub",
+   "0259",
+   "Állampapírok kamadója mentes.",
+   "A lakossági állampapírok kamata adómentes."
+  ],
+  [
+   "ins",
+   "0260",
+   "más jövedelemforrásból nem igényelhető",
+   "Nyugdíjbiztosításnál van kiút: ha egy szja-t fizető családtagod a szerződő, ő igényelheti a jóváírást."
+  ],
+  [
+   "sub",
+   "0263",
+   "a magyar államkötvények kamatjövedelme adómentes",
+   "a lakossági állampapírok kamata adómentes"
+  ],
+  [
+   "sub",
+   "0263",
+   "a kamatadó teljesen elengedett",
+   "a hozam adómentes"
+  ],
+  [
+   "sub",
+   "0263",
+   "melyeket a NAV éves rendeletei módosíthatnak",
+   "amelyek évente változhatnak"
+  ],
+  [
+   "sub",
+   "0264",
+   "de nem tartalmazza a tranzakciós illetéket vagy a teljesítménydíjat",
+   "de jellemzően nem tartalmazza az alap kereskedési költségeit"
+  ],
+  [
+   "ins",
+   "0264",
+   "erodálja a kamatos kamat hatását",
+   "Az indexkövető ETF-ek költsége általában jóval alacsonyabb, mint az aktívan kezelt alapoké."
+  ],
+  [
+   "sub",
+   "0264",
+   "a legfrissebb kezelési tájékoztatót",
+   "a kiemelt befektetői információkat"
+  ],
+  [
+   "sub",
+   "0265",
+   "tisztessges",
+   "tisztességes"
+  ],
+  [
+   "del",
+   "0265",
+   "szavazati joggal rendelkeznek"
+  ],
+  [
+   "del",
+   "0265",
+   "THM-plafonja"
+  ],
+  [
+   "sub",
+   "0265",
+   "Ezek 2026-os adatok, amelyek évente változhatnak; a részletekért keresd fel az MNB-t.",
+   "A szabályok változhatnak; a részletekről a Családi Csődvédelmi Szolgálat ad tájékoztatást."
+  ],
+  [
+   "sub",
+   "0266",
+   "melynek kamata a megelőző havi infláció plusz egy fix prémium összege",
+   "amelynek kamata az előző évi átlagos infláció és egy kamatprémium összege; a jelenleg forgalmazott sorozat futamideje 10 év"
+  ],
+  [
+   "sub",
+   "0266",
+   "A befektetés akkor éri meg leginkább, ha legalább egy éves időtávban gondolkodsz, mivel a rövid távú ingadozások kiegyenlítődnek.",
+   "Akkor éri meg leginkább, ha hosszabb távra fektetsz be, és tartasz attól, hogy az infláció megugrik; ha az infláció alacsony marad, a fix kamatozású papírok többet hozhatnak."
+  ],
+  [
+   "del",
+   "0268",
+   "inkasszó"
+  ],
+  [
+   "sub",
+   "0269",
+   "mindkétőtöknek",
+   "mindkettőtöknek"
+  ],
+  [
+   "del",
+   "0269",
+   "transzferilleték"
+  ],
+  [
+   "ins",
+   "0270",
+   "például a Wekerle Plusz vagy a CSOK Plusz",
+   "A kettő ugyanarra a lakásra nem vonható össze, ezért választanod kell közülük."
+  ],
+  [
+   "sub",
+   "0270",
+   "Magyarországi lakcím és megfelelő TB-jogviszony is kell.",
+   "A Wekerle Plusznál, a korábbi Otthon Starttal szemben, nincs előírt TB-jogviszony-idő."
+  ],
+  [
+   "sub",
+   "0271",
+   "A túlfizetett adó visszáigényléséhez",
+   "A túlfizetett adó visszaigényléséhez"
+  ],
+  [
+   "sub",
+   "0271",
+   " (170-es lap)",
+   ""
+  ],
+  [
+   "sub",
+   "0272",
+   "jelentenik",
+   "jelentik"
+  ],
+  [
+   "sub",
+   "0272",
+   "vonzerején",
+   "vonzerejét"
+  ],
+  [
+   "sub",
+   "0272",
+   "a kamatjellegét",
+   "a kamatozás típusát"
+  ],
+  [
+   "sub",
+   "0274",
+   "vásárolni az ÁKK honlapján elérhető állampapírokat",
+   "vásárolni lakossági állampapírt"
+  ],
+  [
+   "sub",
+   "0275",
+   "A betéti kamatokat 28% terhelte, de a magyar állampapírok kamatjövedelme adómentes.",
+   "A betéti kamatokat 28% adó terheli, a lakossági állampapírok kamata viszont adómentes."
+  ],
+  [
+   "del",
+   "0277",
+   "ehhez igazítsd a terveidet"
+  ],
+  [
+   "sub",
+   "0277",
+   "Kezdj magyar állampapírokkal, mivel kamatadómentesek.",
+   "Kezdj lakossági állampapírral, mert a kamata adómentes."
+  ],
+  [
+   "sub",
+   "0279",
+   "Ha ezen időszak lejárta előtt hozzáférsz a pénzhez, a hozam után 28% adót",
+   "Ha a lekötés első három évében megszakítod, a hozam után 28% adót"
+  ],
+  [
+   "del",
+   "0279",
+   "2024. december 31. után kötött"
+  ],
+  [
+   "sub",
+   "0279",
+   "ezért mindig ellenőrizze a NAV vagy az ÁKK hivatalos közleményeit. Indítsa el a számlanyitási folyamatot még 2026 decemberében, hogy a gyűjtőévben elhelyezett tőkéjére már jövő januártól kússzon az ötéves határidő.",
+   "ezért mindig ellenőrizd a NAV hivatalos közleményeit. Ha még idén nyitsz TBSZ-t és fizetsz be rá, az ötéves lekötési időszak már jövő januárban elindul."
+  ],
+  [
+   "sub",
+   "0285",
+   "A hagyományos számlán a realizált nyereség után azonnal 28% adót (15% SZJA + 13% szocho) kell fizetned.",
+   "A hagyományos számlán a realizált hozam után adót kell fizetned: kamatjövedelemnél 28%-ot (15% SZJA + 13% szocho), tőzsdei árfolyamnyereségnél 15% SZJA-t."
+  ],
+  [
+   "sub",
+   "0286",
+   "a kamatfutamidejére rögzített hozamot kínál",
+   "a teljes futamidejére rögzített kamatot kínál"
+  ],
+  [
+   "sub",
+   "0286",
+   "így a kockázatmentes, kiszámítható jövedelmet keresőknek ideális",
+   "így a kiszámítható jövedelmet keresőknek ideális"
+  ],
+  [
+   "sub",
+   "0286",
+   "A Magyar Állampapír Plusz sávos kamatozású, öt év feletti futamidejű konstrukció, amely a türelmes megtakarítóknak biztosít magasabb átlaghozamot.",
+   "A Magyar Állampapír Plusz sávos, évről évre emelkedő kamatozású, ötéves futamidejű konstrukció, amely évente egyszer díj nélkül visszaváltható."
+  ],
+  [
+   "sub",
+   "0286",
+   "Ezek a konstrukciók a tervek szerint 2026-ban is folyamatosan elérhetők maradnak a Magyar Államkincstárnál.",
+   "Az aktuális sorozatokat és kamatokat az ÁKK lakossági állampapír-oldalán találod."
+  ],
+  [
+   "sub",
+   "0286",
+   "Lejárat előtti visszaváltáskor azonban költség merülhet fel, és az árfolyam ingadozhat a változó kamatozású papíroknál.",
+   "Lejárat előtti visszaváltáskor azonban költség merülhet fel."
+  ],
+  [
+   "sub",
+   "0286",
+   "nyiss ingyenes Állampapírszámlát a kincstári ügyfélszolgálaton vagy a bankodnál",
+   "nyiss értékpapírszámlát a Magyar Államkincstárnál vagy egy forgalmazónál"
+  ],
+  [
+   "sub",
+   "0287",
+   "A 2026-os bruttó minimálbér 322 800 forint, ezek az adatok évente változhatnak, ellenőrizd a NAV vagy a Magyar Államkincstár honlapján.",
+   "Ez 2026-os adat, évente változhat, ellenőrizd a NAV honlapján."
+  ],
+  [
+   "sub",
+   "0289",
+   "a bérjed után",
+   "a béred után"
+  ],
+  [
+   "sub",
+   "0291",
+   "A családi kedvezmény egy gyermekre 133 340 Ft, kettőre 266 660 Ft, háromra 440 000 Ft.",
+   "A családi kedvezmény adóalap-csökkentő tétel: egy gyermeknél havi 133 340 Ft, két gyermeknél gyermekenként 266 660 Ft, három vagy több gyermeknél gyermekenként 440 000 Ft."
+  ],
+  [
+   "sub",
+   "0291",
+   "Ezek 2026-os adatok, a NAV rendezi.",
+   "Ezek 2026-os adatok."
+  ],
+  [
+   "sub",
+   "0291",
+   "A TB-, nyugdíj- és munkaerő-piaci járulékok a munkabérből vonandók",
+   "A 18,5%-os társadalombiztosítási járulékot a munkabérből vonják le"
+  ],
+  [
+   "del",
+   "0293",
+   "ingyenes utalási keretet"
+  ],
+  [
+   "sub",
+   "0294",
+   "early kivétele",
+   "idő előtti kivétele"
+  ],
+  [
+   "sub",
+   "0294",
+   "a kamatadó 28% lehet, kivéve az állampapíroknál",
+   "a betéti kamat adója 28%, a lakossági állampapírok kamata viszont adómentes"
+  ],
+  [
+   "sub",
+   "0294",
+   "biztonsárod",
+   "biztonságod"
+  ],
+  [
+   "del",
+   "0298",
+   "Magánszemélyek közötti átutalásoknál 50 000 forint felett"
+  ],
+  [
+   "sub",
+   "0299",
+   "amely automatikusan illet minden hazai bankot",
+   "amelynek minden hazai bank tagja"
+  ],
+  [
+   "ins",
+   "0299",
+   "nem minősülnek betétnek",
+   "Az állampapírokért a magyar állam felel, ezek nem az OBA alá tartoznak."
+  ],
+  [
+   "sub",
+   "0299",
+   "A kártalanítás folyamata általában néhány héten belül lezajlik a hivatalos csődeljárás megindítása után.",
+   "A kártalanítást az OBA jogszabályban rögzített, rövid határidőn belül fizeti ki."
+  ],
+  [
+   "sub",
+   "0300",
+   "gyakran fair use policyba ütközik",
+   "gyakran méltányos használati korlátba ütközik"
+  ],
+  [
+   "ins",
+   "0300",
+   "hibaelhárítás átlagos idejét",
+   "Negyedévente nézd át a bankszámlakivonatodat, és mondd le, amit nem használsz; az ingyenes próbaidőszakot is mondd le időben, különben fizetős lesz."
+  ],
+  [
+   "sub",
+   "0062",
+   "ellenőriznod",
+   "ellenőrizned"
+  ],
+  [
+   "sub",
+   "0219",
+   "vetd össze",
+   "vesd össze"
+  ],
+  [
+   "sub",
+   "0083",
+   "időtávát",
+   "időtávját"
+  ],
+  [
+   "sub",
+   "0071",
+   "priorizáld a diákmenzát",
+   "részesítsd előnyben a diákmenzát"
+  ],
+  [
+   "sub",
+   "0024",
+   "cafetéria-szabályzatát",
+   "cafeteria-szabályzatát"
+  ],
+  [
+   "sub",
+   "0014",
+   "biztosítja a cash-flow-t",
+   "biztosítja a rendszeres bevételt"
+  ],
+  [
+   "sub",
+   "0013",
+   "mert az adókiegyenlítés szabályai szerint két adóéven át felhasználhatod későbbi jövedelmed ellen",
+   "mert a bevallott veszteséget az adókiegyenlítés szabályai szerint a későbbi évek kriptonyereségével szemben is elszámolhatod; ennek korábbi kétéves időkorlátja megszűnt"
+  ]
+ ]
+}
