@@ -37,7 +37,7 @@ Hungarian is a mid-resource language with about 13 million speakers, and Hungari
 | `data/final_hu_finance.jsonl` / `.csv` | **Improved dataset** after two Adaption passes and human curation (300 rows). Seed rows keep a link (`seed_id`) and the original answer (`seed_response`) |
 | `data/intermediate/` | Run-1 output, curation report (why each row was dropped) and the curated input of run 2 |
 | `eval/` | Before/after evaluation: Adaption screenshots and our own checks |
-| `adaption/` | The blueprints (rule sets) used in the two Adaption runs |
+| `adaption/` | The blueprints (rule sets) used in the three Adaption runs (run 3 was not adopted) |
 | `demo/index.html` | The assistant demo (single self-contained page, served via GitHub Pages) |
 | `scripts/` | Scripts that build the seed, curate run-1 output, run our checks and build the demo |
 
