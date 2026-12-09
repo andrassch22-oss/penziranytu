@@ -1,0 +1,3195 @@
+[
+ {
+  "i": 0,
+  "origin": "seed",
+  "prompt": "Nyugdíjpénztár vagy nyugdíjbiztosítás, melyik jobb?",
+  "flags": []
+ },
+ {
+  "i": 1,
+  "origin": "seed",
+  "prompt": "Érdemes külföldi fintech appot (például neobankot) használni utazáshoz?",
+  "flags": []
+ },
+ {
+  "i": 2,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a különbség a menetvonal és a tőke között?",
+  "flags": []
+ },
+ {
+  "i": 3,
+  "origin": "seed",
+  "prompt": "Mit jelent a nullaalapú költségvetés?",
+  "flags": []
+ },
+ {
+  "i": 4,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik nyugdíjpénztár adózik a legkedvezőbben?",
+  "flags": []
+ },
+ {
+  "i": 5,
+  "origin": "adaption_expand_similar",
+  "prompt": "Érdemes-e diákhitelt felvenni külföldi tanulmányokhoz?",
+  "flags": []
+ },
+ {
+  "i": 6,
+  "origin": "seed",
+  "prompt": "Kell adót fizetni az állampapírok kamata után?",
+  "flags": []
+ },
+ {
+  "i": 7,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen feltételei vannak a diákhitelnek?",
+  "flags": []
+ },
+ {
+  "i": 8,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mikor hosszú távú a tőkegain adózása?",
+  "flags": []
+ },
+ {
+  "i": 9,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen kockázatai vannak a crowdfunding befektetésnek?",
+  "flags": []
+ },
+ {
+  "i": 10,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a TBSZ fő előnye?",
+  "flags": []
+ },
+ {
+  "i": 11,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hol találom a legolcsóbb bankszámla-csomagot?",
+  "flags": []
+ },
+ {
+  "i": 12,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen feltételekkel kaphatok gyorskölcsönt azonnal?",
+  "flags": []
+ },
+ {
+  "i": 13,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen szempontok fontosak a kötvényvásárlásnál?",
+  "flags": []
+ },
+ {
+  "i": 14,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi idő alatt térül meg egy ETF befektetés?",
+  "flags": []
+ },
+ {
+  "i": 15,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik online bank a legbiztonságosabb mobilfizetéshez?",
+  "flags": []
+ },
+ {
+  "i": 16,
+  "origin": "seed",
+  "prompt": "Igaz, hogy 25 év alatt nem kell szja-t fizetnem?",
+  "flags": []
+ },
+ {
+  "i": 17,
+  "origin": "seed",
+  "prompt": "Mi a különbség az aktív és a passzív befektetés között?",
+  "flags": []
+ },
+ {
+  "i": 18,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan igényeljem a családi pótlékot?",
+  "flags": []
+ },
+ {
+  "i": 19,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a kamatadó a magyar bankszámlákon?",
+  "flags": []
+ },
+ {
+  "i": 20,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmény illeti meg a nagycsaládokat?",
+  "flags": []
+ },
+ {
+  "i": 21,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan védjem meg a tőkém a volatilitástól?",
+  "flags": []
+ },
+ {
+  "i": 22,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan adózzak szerencsejátékból származó nyeremény után?",
+  "flags": []
+ },
+ {
+  "i": 23,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan használjam fel a korábbi évek veszteségeit?",
+  "flags": []
+ },
+ {
+  "i": 24,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi idő alatt zárul le egy lakáshitel kérelem?",
+  "flags": []
+ },
+ {
+  "i": 25,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen kockázatai vannak a devizahitel-váltásnak?",
+  "flags": []
+ },
+ {
+  "i": 26,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen kamatot kapok jelenleg a lakossági állampapírokra?",
+  "flags": [
+   "unverified_rate:4,50,5,00,5,47,5,50,6,00",
+   "current_market_rate"
+  ]
+ },
+ {
+  "i": 27,
+  "origin": "adaption_expand_similar",
+  "prompt": "Leírható-e a jelzálogkamat adóalapomból?",
+  "flags": []
+ },
+ {
+  "i": 28,
+  "origin": "adaption_expand_similar",
+  "prompt": "Leírható-e az egészségbiztosítás vállalkozóként?",
+  "flags": []
+ },
+ {
+  "i": 29,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan csökkentsem az adót tőkeveszteséggel?",
+  "flags": []
+ },
+ {
+  "i": 30,
+  "origin": "seed",
+  "prompt": "Érdemes lakástakarékot kötni?",
+  "flags": []
+ },
+ {
+  "i": 31,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a legjobb kamat a betétekre?",
+  "flags": [
+   "named_bank_or_product",
+   "non_latin_characters",
+   "unverified_rate:5,76,8,00,8,50",
+   "current_market_rate"
+  ]
+ },
+ {
+  "i": 32,
+  "origin": "seed",
+  "prompt": "Mikor férek hozzá a nyugdíjpénztárban lévő pénzemhez?",
+  "flags": []
+ },
+ {
+  "i": 33,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a magyar adórendszer?",
+  "flags": []
+ },
+ {
+  "i": 34,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a különbség a megtakarítási és betéti számla között?",
+  "flags": []
+ },
+ {
+  "i": 35,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan kezeljem a duplán bejelentett K-1 jövedelmet?",
+  "flags": [
+   "foreign_jurisdiction"
+  ]
+ },
+ {
+  "i": 36,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a pénzügyi biztonsági háló?",
+  "flags": []
+ },
+ {
+  "i": 37,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működnek egyszerűen az opciós ügyletek?",
+  "flags": []
+ },
+ {
+  "i": 38,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a legjobb megtakarítási számla?",
+  "flags": [
+   "unverified_rate:4,5"
+  ]
+ },
+ {
+  "i": 39,
+  "origin": "seed",
+  "prompt": "Mennyit kell befizetnem a nyugdíjpénztárba a maximális adójóváíráshoz?",
+  "flags": []
+ },
+ {
+  "i": 40,
+  "origin": "seed",
+  "prompt": "Megéri a ‘most vásárolj, később fizess’ (részletfizetés) lehetőség?",
+  "flags": []
+ },
+ {
+  "i": 41,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működnek a magyar államértékpapírok?",
+  "flags": []
+ },
+ {
+  "i": 42,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi az aktuális SZJA mértéke?",
+  "flags": []
+ },
+ {
+  "i": 43,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adót fizet a szabadfoglalkoztatás?",
+  "flags": []
+ },
+ {
+  "i": 44,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adóvonatok vonatkoznak magánszemély autójának eladására?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 45,
+  "origin": "seed",
+  "prompt": "Mi történik, ha lejárat előtt szükségem van a pénzre, amit állampapírba tettem?",
+  "flags": []
+ },
+ {
+  "i": 46,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen megtakarítási eszközök vannak infláció ellen?",
+  "flags": []
+ },
+ {
+  "i": 47,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mire fordítják a magyar szolidaritási adót?",
+  "flags": [
+   "known_hallucination"
+  ]
+ },
+ {
+  "i": 48,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a különbség a PMK és a PMS között?",
+  "flags": []
+ },
+ {
+  "i": 49,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a legjobb módja a takarékosságnak?",
+  "flags": []
+ },
+ {
+  "i": 50,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan igényeljem a tanulmányi támogatást?",
+  "flags": []
+ },
+ {
+  "i": 51,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a munkáltatói lakáscélú támogatás?",
+  "flags": []
+ },
+ {
+  "i": 52,
+  "origin": "adaption_expand_similar",
+  "prompt": "Fennáll-e a tőkevesztés veszélye most?",
+  "flags": []
+ },
+ {
+  "i": 53,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan kerüljem el a hitalkártya kamatokat?",
+  "flags": []
+ },
+ {
+  "i": 54,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adóelőnyökkel jár a távmunka Magyarországon?",
+  "flags": []
+ },
+ {
+  "i": 55,
+  "origin": "seed",
+  "prompt": "Mi a különbség a bruttó és a nettó fizetés között?",
+  "flags": []
+ },
+ {
+  "i": 56,
+  "origin": "seed",
+  "prompt": "Mi az a THM?",
+  "flags": []
+ },
+ {
+  "i": 57,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan számítják at a tőkeátruházást?",
+  "flags": [
+   "known_hallucination",
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 58,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezményeket vehetek igénybe családakkal?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 59,
+  "origin": "seed",
+  "prompt": "Hogyan spóroljak, ha kevés a jövedelmem, például diákként?",
+  "flags": [
+   "current_market_rate"
+  ]
+ },
+ {
+  "i": 60,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan válasszak hitelkeretet a számlámra?",
+  "flags": []
+ },
+ {
+  "i": 61,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a különbség a fix és változó kamat között?",
+  "flags": []
+ },
+ {
+  "i": 62,
+  "origin": "seed",
+  "prompt": "Mi az a 72-es szabály?",
+  "flags": []
+ },
+ {
+  "i": 63,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik bank kínál legjobb kamatot lekötött betétre?",
+  "flags": [
+   "named_bank_or_product",
+   "unverified_rate:5,76,8,00,8,25"
+  ]
+ },
+ {
+  "i": 64,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan válasszak student bankszámlát?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 65,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan jelentsem be brazil külföldi eszközeimet?",
+  "flags": []
+ },
+ {
+  "i": 66,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen befektetési eszközök vannak kevés tőkével?",
+  "flags": []
+ },
+ {
+  "i": 67,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a legbiztosabb rövid távú befektetés?",
+  "flags": []
+ },
+ {
+  "i": 68,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan vásárolhatok magyar állampapírt diákként?",
+  "flags": []
+ },
+ {
+  "i": 69,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan építsem fel a vészpénzt?",
+  "flags": []
+ },
+ {
+  "i": 70,
+  "origin": "seed",
+  "prompt": "Mi a diverzifikáció?",
+  "flags": []
+ },
+ {
+  "i": 71,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a kamatkálap?",
+  "flags": []
+ },
+ {
+  "i": 72,
+  "origin": "seed",
+  "prompt": "Hogyan működik a TBSZ számla?",
+  "flags": []
+ },
+ {
+  "i": 73,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mit jelent a kamatadó a kifizetéseknél?",
+  "flags": []
+ },
+ {
+  "i": 74,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi legyen a vészlegcserépe összege?",
+  "flags": []
+ },
+ {
+  "i": 75,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan csökkenthetem a bankszámlám havi díjait?",
+  "flags": [
+   "known_hallucination",
+   "unverified_specific_amount:645600"
+  ]
+ },
+ {
+  "i": 76,
+  "origin": "seed",
+  "prompt": "Hol tartsam a rövid távú megtakarításomat?",
+  "flags": []
+ },
+ {
+  "i": 77,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adó terheli at atólagos kamatokat?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 78,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen megtakarítási eszközök vannak kockázatmentesek?",
+  "flags": []
+ },
+ {
+  "i": 79,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adót kell fizetni kamat után?",
+  "flags": []
+ },
+ {
+  "i": 80,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mekkora pozícióméret illik a kripto portfóliómba?",
+  "flags": []
+ },
+ {
+  "i": 81,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan vegyek ki profitot volatilis piacon?",
+  "flags": [
+   "trading_advice"
+  ]
+ },
+ {
+  "i": 82,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mekkora legyen a vésztartalékom havi kiadásaim alapján?",
+  "flags": []
+ },
+ {
+  "i": 83,
+  "origin": "seed",
+  "prompt": "Hogyan kezdjek el rendszeresen megtakarítani?",
+  "flags": []
+ },
+ {
+  "i": 84,
+  "origin": "seed",
+  "prompt": "Mi a NYESZ?",
+  "flags": []
+ },
+ {
+  "i": 85,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan vásárolhatok állampapírt mobilbankon keresztül?",
+  "flags": [
+   "named_bank_or_product"
+  ]
+ },
+ {
+  "i": 86,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmény jár kínai kisvállalkozásoknak?",
+  "flags": []
+ },
+ {
+  "i": 87,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi a törvényes kamat késedelmes fizetés esetén?",
+  "flags": []
+ },
+ {
+  "i": 88,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik technikai elemzés segít a belépésben?",
+  "flags": []
+ },
+ {
+  "i": 89,
+  "origin": "seed",
+  "prompt": "Hogyan készüljek fel egy nagyobb kiadásra, például egy új laptopra?",
+  "flags": []
+ },
+ {
+  "i": 90,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan adózok a kripto-pénzből származó nyereség után?",
+  "flags": []
+ },
+ {
+  "i": 91,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen kockázat-jövedelem arány ideális ma?",
+  "flags": []
+ },
+ {
+  "i": 92,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mit jelent pontosan a Sharpe-ráta magyarul?",
+  "flags": []
+ },
+ {
+  "i": 93,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a tőkeátcsoportálás?",
+  "flags": [
+   "current_market_rate"
+  ]
+ },
+ {
+  "i": 94,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a SZJA alapmentessége?",
+  "flags": []
+ },
+ {
+  "i": 95,
+  "origin": "adaption_expand_similar",
+  "prompt": "Érdemes-e shortolni ezt a részvényt most?",
+  "flags": [
+   "trading_advice"
+  ]
+ },
+ {
+  "i": 96,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen számlát válasszon egy egyetemi student?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 97,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen befektetés ajánlott kezdőknak Magyarországon?",
+  "flags": []
+ },
+ {
+  "i": 98,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan kezeljem a diákköltségeimet?",
+  "flags": []
+ },
+ {
+  "i": 99,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik befektetési alap a legbiztonságosabb rövid távra?",
+  "flags": []
+ },
+ {
+  "i": 100,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mikor minősül adóelkerülésnek a tervezés?",
+  "flags": []
+ },
+ {
+  "i": 101,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adózási stratégiát válasszak magas jövedelemnél?",
+  "flags": [
+   "current_market_rate"
+  ]
+ },
+ {
+  "i": 102,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen költségei vannak a készpénzfelvételnek külföldön?",
+  "flags": []
+ },
+ {
+  "i": 103,
+  "origin": "seed",
+  "prompt": "Mennyi a nettó minimálbér 2026-ban, ha 25 év alatti vagyok?",
+  "flags": []
+ },
+ {
+  "i": 104,
+  "origin": "seed",
+  "prompt": "Miért drága külföldön a kártyás fizetés, és hogyan spórolhatok?",
+  "flags": []
+ },
+ {
+  "i": 105,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi önerő szükséges lakásvásárláshoz hitel esetén?",
+  "flags": []
+ },
+ {
+  "i": 106,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen típusú megtakarítási számlák vannak?",
+  "flags": []
+ },
+ {
+  "i": 107,
+  "origin": "seed",
+  "prompt": "Biztonságban van a pénzem a bankban, ha a bank csődbe megy?",
+  "flags": []
+ },
+ {
+  "i": 108,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen görög öröklési illeték várható rám?",
+  "flags": [
+   "foreign_jurisdiction"
+  ]
+ },
+ {
+  "i": 109,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a minimálbér nettó összege?",
+  "flags": []
+ },
+ {
+  "i": 110,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan oszthatom meg a költségeket társbérlőimmel?",
+  "flags": []
+ },
+ {
+  "i": 111,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a difference a megtakarítási és befektetési számla között?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 112,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a részleges adómentesség?",
+  "flags": []
+ },
+ {
+  "i": 113,
+  "origin": "seed",
+  "prompt": "Kell adót fizetni a részvényeken elért nyereség után?",
+  "flags": []
+ },
+ {
+  "i": 114,
+  "origin": "seed",
+  "prompt": "Hogyan működik a hitelkártya türelmi ideje?",
+  "flags": []
+ },
+ {
+  "i": 115,
+  "origin": "adaption_expand_similar",
+  "prompt": "Ki igényelheti a gyermekkedvezményt válás után?",
+  "flags": []
+ },
+ {
+  "i": 116,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adót fizet a rental?",
+  "flags": []
+ },
+ {
+  "i": 117,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan építhetek fel nyugdíjcélú megtakarítást adókedvezménnyel?",
+  "flags": []
+ },
+ {
+  "i": 118,
+  "origin": "adaption_expand_similar",
+  "prompt": "Érdemes most belépni ebbe a kereskedésbe?",
+  "flags": [
+   "trading_advice"
+  ]
+ },
+ {
+  "i": 119,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a TBSZ számla?",
+  "flags": []
+ },
+ {
+  "i": 120,
+  "origin": "seed",
+  "prompt": "Hogyan ismerem fel az adathalász e-mailt vagy SMS-t?",
+  "flags": []
+ },
+ {
+  "i": 121,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen ETF-stratégia a legadóoptimalizáltabb?",
+  "flags": []
+ },
+ {
+  "i": 122,
+  "origin": "seed",
+  "prompt": "Miért veszélyes csak a minimum összeget befizetni a hitelkártyára?",
+  "flags": []
+ },
+ {
+  "i": 123,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen hatással van az új reform az átlagadózóra?",
+  "flags": []
+ },
+ {
+  "i": 124,
+  "origin": "seed",
+  "prompt": "Mi az a költségátlagolás (rendszeres befektetés)?",
+  "flags": []
+ },
+ {
+  "i": 125,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mikor módosítsam a stop-losszomat dinamikusan?",
+  "flags": [
+   "trading_advice"
+  ]
+ },
+ {
+  "i": 126,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a közös számla házastársak között?",
+  "flags": []
+ },
+ {
+  "i": 127,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmény jár a családi otthonteremtési kedvezményhez?",
+  "flags": []
+ },
+ {
+  "i": 128,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a legjobb megtakarítási stratégia studenteknek?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 129,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik részvény alkalmas hosszú távú növekedésre?",
+  "flags": []
+ },
+ {
+  "i": 130,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmény jár egy studentnek?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 131,
+  "origin": "seed",
+  "prompt": "Milyen időtávra érdemes részvényekbe fektetni?",
+  "flags": []
+ },
+ {
+  "i": 132,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi a maximális THM érték személyi kölcsönöknél?",
+  "flags": []
+ },
+ {
+  "i": 133,
+  "origin": "seed",
+  "prompt": "Hogyan tárgyaljam meg a fizetésemet az első munkahelyemen?",
+  "flags": []
+ },
+ {
+  "i": 134,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi a minimálbér adó- és járulékterhe?",
+  "flags": []
+ },
+ {
+  "i": 135,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik bank számla a legjobb kezdő vállalkozóknak?",
+  "flags": []
+ },
+ {
+  "i": 136,
+  "origin": "seed",
+  "prompt": "Mi az infláció, és miért fontos a megtakarításaimnál?",
+  "flags": [
+   "unverified_specific_amount:2000,2200"
+  ]
+ },
+ {
+  "i": 137,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan osszam meg a jövedelmet kínai feleségemmel?",
+  "flags": []
+ },
+ {
+  "i": 138,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan kezeljek egy kis student költségvetést?",
+  "flags": [
+   "garbled_prompt",
+   "current_market_rate"
+  ]
+ },
+ {
+  "i": 139,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi hozamot érhetek el állampapírral egy év alatt?",
+  "flags": [
+   "unverified_rate:4,5,4,8,7,4"
+  ]
+ },
+ {
+  "i": 140,
+  "origin": "seed",
+  "prompt": "Mi a PMÁP, és mikor éri meg?",
+  "flags": []
+ },
+ {
+  "i": 141,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen befektetési stratégiát válasszak nyugdíjcélra?",
+  "flags": []
+ },
+ {
+  "i": 142,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a kiegészítő adó?",
+  "flags": []
+ },
+ {
+  "i": 143,
+  "origin": "seed",
+  "prompt": "Mi az az ETF?",
+  "flags": []
+ },
+ {
+  "i": 144,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan számítják a személyi jövedelemadót?",
+  "flags": []
+ },
+ {
+  "i": 145,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a diákkártya előnye?",
+  "flags": []
+ },
+ {
+  "i": 146,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a babaváró hitel törlesztési szüneteltetése?",
+  "flags": []
+ },
+ {
+  "i": 147,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik kripto setup kínál jó kockázat-jövedelmet?",
+  "flags": [
+   "trading_advice"
+  ]
+ },
+ {
+  "i": 148,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a személyi mentesség?",
+  "flags": []
+ },
+ {
+  "i": 149,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan számoljam ki a nettó béremet bruttóból?",
+  "flags": []
+ },
+ {
+  "i": 150,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen költségei vannak a diákszámlának?",
+  "flags": []
+ },
+ {
+  "i": 151,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen volt a személyi jövedelemadó 2002-ben?",
+  "flags": []
+ },
+ {
+  "i": 152,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan valljam be külföldi trustomat Brazíliában?",
+  "flags": [
+   "foreign_jurisdiction"
+  ]
+ },
+ {
+  "i": 153,
+  "origin": "seed",
+  "prompt": "Mi az az osztalék?",
+  "flags": []
+ },
+ {
+  "i": 154,
+  "origin": "seed",
+  "prompt": "Mennyi pénzt tartsak vésztartalékként?",
+  "flags": []
+ },
+ {
+  "i": 155,
+  "origin": "seed",
+  "prompt": "Mi az a kockázatvállalási kérdőív (MiFID-teszt), amit a bank kitöltet?",
+  "flags": []
+ },
+ {
+  "i": 156,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mikor érdemes beadni az idei amerikai adóbevallást?",
+  "flags": [
+   "foreign_jurisdiction"
+  ]
+ },
+ {
+  "i": 157,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi az aktuális SZJA kulcs?",
+  "flags": []
+ },
+ {
+  "i": 158,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan számolják ki a szociális hozzájárulást?",
+  "flags": []
+ },
+ {
+  "i": 159,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan kellbe a NAV rendszerbe belépni?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 160,
+  "origin": "seed",
+  "prompt": "Mit jelent a kockázat és a hozam kapcsolata?",
+  "flags": []
+ },
+ {
+  "i": 161,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a tartozásrendezés fizetésképtelenség esetén?",
+  "flags": []
+ },
+ {
+  "i": 162,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a difference a fix és változó kamat között?",
+  "flags": [
+   "non_latin_characters",
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 163,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmények járnak egy studentnek?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 164,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hol érdemes vészhelyzeti tartalékot tartani?",
+  "flags": []
+ },
+ {
+  "i": 165,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen állami kötvények a legbiztonságosabbak jelenleg?",
+  "flags": []
+ },
+ {
+  "i": 166,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hová tegyem a stop-losszt ezen a grafikonon?",
+  "flags": [
+   "trading_advice"
+  ]
+ },
+ {
+  "i": 167,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mekkora legyen a vésztartalékom kezdő tőkével?",
+  "flags": []
+ },
+ {
+  "i": 168,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmény van a gyereknek?",
+  "flags": []
+ },
+ {
+  "i": 169,
+  "origin": "seed",
+  "prompt": "Mi az az szja-bevallás, és kell-e foglalkoznom vele?",
+  "flags": []
+ },
+ {
+  "i": 170,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan igényelhetek támogatást napkollektor telepítéséhez?",
+  "flags": []
+ },
+ {
+  "i": 171,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan kezeld a diákhitelt okánál?",
+  "flags": []
+ },
+ {
+  "i": 172,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a kettes adórendszer különbsége?",
+  "flags": []
+ },
+ {
+  "i": 173,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen típusú magyar kormánykötvények léteznek?",
+  "flags": []
+ },
+ {
+  "i": 174,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi az aktuális áfa mértéke?",
+  "flags": [
+   "non_latin_characters"
+  ]
+ },
+ {
+  "i": 175,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a különbség a betétek és részvények között?",
+  "flags": []
+ },
+ {
+  "i": 176,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan ellenőrizhetem a hitelképességemet online?",
+  "flags": []
+ },
+ {
+  "i": 177,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen irányba változik a brit személyi jövedelemadó?",
+  "flags": [
+   "foreign_jurisdiction"
+  ]
+ },
+ {
+  "i": 178,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi az R-szorzó ennél a kereskedésnél?",
+  "flags": [
+   "trading_advice"
+  ]
+ },
+ {
+  "i": 179,
+  "origin": "seed",
+  "prompt": "Hogyan adózik a TBSZ 2026-ban?",
+  "flags": []
+ },
+ {
+  "i": 180,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a legoptimálisabb vészraktár mérete?",
+  "flags": []
+ },
+ {
+  "i": 181,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen megtakarítási lehetőségek vannak studenteknek?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 182,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi a maximális futamidő személyi kölcsönöknél?",
+  "flags": []
+ },
+ {
+  "i": 183,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmény jár a donoroknak?",
+  "flags": []
+ },
+ {
+  "i": 184,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mekkora pozícióméret előzi meg a tőkevesztést?",
+  "flags": [
+   "trading_advice"
+  ]
+ },
+ {
+  "i": 185,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működnek a magyar államtárlécek kamatai?",
+  "flags": []
+ },
+ {
+  "i": 186,
+  "origin": "seed",
+  "prompt": "Mennyi adót kell fizetni a bankbetét kamata után?",
+  "flags": []
+ },
+ {
+  "i": 187,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen bankszámlák vannak díjmentesek studenteknek?",
+  "flags": [
+   "named_bank_or_product",
+   "non_latin_characters",
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 188,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen költségek társulnak a részvényekhez?",
+  "flags": []
+ },
+ {
+  "i": 189,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan igényelhetem vissza a túlfizetett személyi jövedelemadót?",
+  "flags": [
+   "unverified_specific_amount:1000"
+  ]
+ },
+ {
+  "i": 190,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan igényeljek diákhitelt Magyarországon?",
+  "flags": []
+ },
+ {
+  "i": 191,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a magyar államtároló?",
+  "flags": []
+ },
+ {
+  "i": 192,
+  "origin": "seed",
+  "prompt": "Kik nem fizetnek szja-t 2026-ban az anyák közül?",
+  "flags": []
+ },
+ {
+  "i": 193,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan nyithatok megtakarítási számlát kiskorú gyermeknek?",
+  "flags": []
+ },
+ {
+  "i": 194,
+  "origin": "adaption_expand_similar",
+  "prompt": "Van-e díja a bankszámlák közötti átutalásnak?",
+  "flags": []
+ },
+ {
+  "i": 195,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi idő alatt épül fel egy jó hitelminősítés?",
+  "flags": []
+ },
+ {
+  "i": 196,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan számolják ki a késedelmi kamatot hitelkártyánál?",
+  "flags": []
+ },
+ {
+  "i": 197,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az az inflációs vészkörülmény?",
+  "flags": []
+ },
+ {
+  "i": 198,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi illeték terheli a gépjárművásárlást?",
+  "flags": [
+   "unverified_specific_amount:27500"
+  ]
+ },
+ {
+  "i": 199,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi költsége van a részvényadás-vételnek?",
+  "flags": [
+   "unverified_rate:0,3"
+  ]
+ },
+ {
+  "i": 200,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan ellenőrizhetem a KHR listán szereplő adataimat?",
+  "flags": []
+ },
+ {
+  "i": 201,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan tervezzem a havi költségeimet?",
+  "flags": []
+ },
+ {
+  "i": 202,
+  "origin": "seed",
+  "prompt": "Mit jelent a számlakivonat, és mit nézzek rajta?",
+  "flags": []
+ },
+ {
+  "i": 203,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adóvonatok terhelik a befektetési hozamot?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 204,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik ETF-nek a legalacsonyabb a költséghányada?",
+  "flags": [
+   "unverified_rate:0,00,0,02,0,03"
+  ]
+ },
+ {
+  "i": 205,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a diákhitel törlesztési ideje?",
+  "flags": []
+ },
+ {
+  "i": 206,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan kezeljem a túlzott hitelforrást?",
+  "flags": []
+ },
+ {
+  "i": 207,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mekkora hőséghatárt szabjak meg a portfóliómnak?",
+  "flags": [
+   "trading_advice"
+  ]
+ },
+ {
+  "i": 208,
+  "origin": "seed",
+  "prompt": "Hogyan készüljek fel pénzügyileg, ha munkanélküli leszek?",
+  "flags": []
+ },
+ {
+  "i": 209,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen kitettségi limitet válasszak kripto esetén?",
+  "flags": []
+ },
+ {
+  "i": 210,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mit jelentenek pontosan a bankszámlakivonat díjai?",
+  "flags": [
+   "non_latin_characters"
+  ]
+ },
+ {
+  "i": 211,
+  "origin": "seed",
+  "prompt": "Mi a különbség a nominális és a reálkamat között?",
+  "flags": []
+ },
+ {
+  "i": 212,
+  "origin": "seed",
+  "prompt": "Milyen lakossági állampapírok vannak 2026-ban?",
+  "flags": [
+   "unverified_rate:4,50,4,8,5,47,5,50,7,40",
+   "current_market_rate"
+  ]
+ },
+ {
+  "i": 213,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan igényelhetek támogatott lakáshitelt új építésű ingatlanra?",
+  "flags": []
+ },
+ {
+  "i": 214,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan kérjek halasztást a diákhitel törlesztésében?",
+  "flags": []
+ },
+ {
+  "i": 215,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan építsem fel az első vészraktáramat?",
+  "flags": []
+ },
+ {
+  "i": 216,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan kezeljem a diákhitelt okosan?",
+  "flags": []
+ },
+ {
+  "i": 217,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik technikai jelzés jelzi a kiszállást?",
+  "flags": []
+ },
+ {
+  "i": 218,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan alkalmazhatom a kínai-magyar adóegyezményt?",
+  "flags": []
+ },
+ {
+  "i": 219,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a diákhitel kamatmentessége?",
+  "flags": []
+ },
+ {
+  "i": 220,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan fektethetek be külföldi derivátumokba legálisan?",
+  "flags": [
+   "trading_advice"
+  ]
+ },
+ {
+  "i": 221,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan számítják a szociális hozzájárulást?",
+  "flags": []
+ },
+ {
+  "i": 222,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a szoccsmi rendszer?",
+  "flags": []
+ },
+ {
+  "i": 223,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mikor keletkezik adófizetési kötelezettség részvényopcióknál?",
+  "flags": []
+ },
+ {
+  "i": 224,
+  "origin": "seed",
+  "prompt": "Mi a MÁP Plusz, és miben más, mint a FixMÁP?",
+  "flags": []
+ },
+ {
+  "i": 225,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a kamatszámítás a betéteknél?",
+  "flags": []
+ },
+ {
+  "i": 226,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a személyi jövedelemadó?",
+  "flags": [
+   "current_market_rate"
+  ]
+ },
+ {
+  "i": 227,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan válasszak megfelelő életbiztosítást?",
+  "flags": []
+ },
+ {
+  "i": 228,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a diákhitel kamatmentes időszaka?",
+  "flags": []
+ },
+ {
+  "i": 229,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmény van adonként?",
+  "flags": []
+ },
+ {
+  "i": 230,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a diákmunka adómentes összege?",
+  "flags": []
+ },
+ {
+  "i": 231,
+  "origin": "seed",
+  "prompt": "Hogyan osszuk meg a közös kiadásokat a lakótársammal?",
+  "flags": []
+ },
+ {
+  "i": 232,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen időtávot válasszak a kötvényalapokhoz?",
+  "flags": []
+ },
+ {
+  "i": 233,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan számoljam ki az R-szoros értéket?",
+  "flags": []
+ },
+ {
+  "i": 234,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adócsökkentések érnek a fiatalokat?",
+  "flags": []
+ },
+ {
+  "i": 235,
+  "origin": "seed",
+  "prompt": "Hogyan tudom követni, mire költöm a pénzem?",
+  "flags": []
+ },
+ {
+  "i": 236,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen feltételekkel nyithatok devizaszámlát?",
+  "flags": [
+   "named_bank_or_product"
+  ]
+ },
+ {
+  "i": 237,
+  "origin": "seed",
+  "prompt": "Mit jelent a befektetési alapok költségmutatója (TER)?",
+  "flags": []
+ },
+ {
+  "i": 238,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a diákhitel maximum összege?",
+  "flags": []
+ },
+ {
+  "i": 239,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a diákhiteltörlesztési moratórium?",
+  "flags": []
+ },
+ {
+  "i": 240,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmények vannak a diákoknak?",
+  "flags": [
+   "unverified_specific_amount:58000"
+  ]
+ },
+ {
+  "i": 241,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókat kell fizetni önfoglakasztásnál?",
+  "flags": []
+ },
+ {
+  "i": 242,
+  "origin": "seed",
+  "prompt": "Mi az a pozitív KHR adatátadás?",
+  "flags": []
+ },
+ {
+  "i": 243,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan jelentsem a külföldi kötvényeim itthon?",
+  "flags": []
+ },
+ {
+  "i": 244,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a különbség lakáshitel és fogyasztási hitel?",
+  "flags": []
+ },
+ {
+  "i": 245,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmény van a tanuláshoz?",
+  "flags": [
+   "unverified_specific_amount:58000"
+  ]
+ },
+ {
+  "i": 246,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi a minimális jövedelem hitelképességhez bankonként?",
+  "flags": [
+   "known_hallucination",
+   "named_bank_or_product"
+  ]
+ },
+ {
+  "i": 247,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a magyar pénzügyi rendszer?",
+  "flags": []
+ },
+ {
+  "i": 248,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a különbség folyószámlák között?",
+  "flags": []
+ },
+ {
+  "i": 249,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen új levonási lehetőségek vannak Kínában?",
+  "flags": []
+ },
+ {
+  "i": 250,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adóvonzatai vannak a kripto-eszközöknek?",
+  "flags": []
+ },
+ {
+  "i": 251,
+  "origin": "seed",
+  "prompt": "Mi az az azonnali átutalás?",
+  "flags": []
+ },
+ {
+  "i": 252,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen állampapírok vannak a Magyar Államkincstárnál?",
+  "flags": []
+ },
+ {
+  "i": 253,
+  "origin": "adaption_expand_similar",
+  "prompt": "Valóban fizikai aranyat tart ez az ETF?",
+  "flags": []
+ },
+ {
+  "i": 254,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan osszam szét a bevételt házastársam között?",
+  "flags": []
+ },
+ {
+  "i": 255,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a zöld hitel kamattámogatása?",
+  "flags": [
+   "unverified_rate:2,5"
+  ]
+ },
+ {
+  "i": 256,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan jelentsem be a külföldi bankszámlámat az adóhatóságnak?",
+  "flags": []
+ },
+ {
+  "i": 257,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mekkora otthoni iroda költség írható le adóból?",
+  "flags": []
+ },
+ {
+  "i": 258,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik állampapír ideális kezdő befektetőknek?",
+  "flags": []
+ },
+ {
+  "i": 259,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adóvisszatérítést kapok a nyugdíjmegtakarítás után?",
+  "flags": []
+ },
+ {
+  "i": 260,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi a maximum hitelkeret studentnek?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 261,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen AMT-kockázatot rejtenek a részvényopciók?",
+  "flags": [
+   "foreign_jurisdiction"
+  ]
+ },
+ {
+  "i": 262,
+  "origin": "seed",
+  "prompt": "Mi a BMÁP?",
+  "flags": []
+ },
+ {
+  "i": 263,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mekkora legyen a maximális kockázatom kripto alatt?",
+  "flags": []
+ },
+ {
+  "i": 264,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mikor érvénytelenítsem a befektetési tézisemet?",
+  "flags": []
+ },
+ {
+  "i": 265,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a TBSZ alapvetően?",
+  "flags": []
+ },
+ {
+  "i": 266,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a személyi CDF alapvetően?",
+  "flags": [
+   "known_hallucination",
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 267,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen befektetési lehetőségek vannak Magyarországon?",
+  "flags": []
+ },
+ {
+  "i": 268,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan kérhetek halasztást a diákhitel törlesztésében?",
+  "flags": []
+ },
+ {
+  "i": 269,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan regisztráljam vállalkozásomat németországi letelepedéshez?",
+  "flags": [
+   "foreign_jurisdiction"
+  ]
+ },
+ {
+  "i": 270,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a közérdekű adomány?",
+  "flags": []
+ },
+ {
+  "i": 271,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adóvisszatérítést kapok egészségpénztári befizetés után?",
+  "flags": [
+   "unverified_specific_amount:1000"
+  ]
+ },
+ {
+  "i": 272,
+  "origin": "adaption_expand_similar",
+  "prompt": "Érdemes-e devizaszámlát nyitni külföldi utazásokhoz?",
+  "flags": []
+ },
+ {
+  "i": 273,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen változások várhatók a közelgő adórendeletben?",
+  "flags": []
+ },
+ {
+  "i": 274,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hová helyezzem a stop-loss megbízásomat?",
+  "flags": [
+   "trading_advice"
+  ]
+ },
+ {
+  "i": 275,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik a legjobb számlatípus egy studentnek?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 276,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan jelentsem be brazil állampárként külföldi részvényeimet?",
+  "flags": []
+ },
+ {
+  "i": 277,
+  "origin": "seed",
+  "prompt": "Mennyit költsek lakbérre a fizetésemből?",
+  "flags": []
+ },
+ {
+  "i": 278,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan fektethetek be aranyba Magyarországon?",
+  "flags": []
+ },
+ {
+  "i": 279,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan igényelhetek áthidaló kölcsönt ingatlanvásárláshoz?",
+  "flags": []
+ },
+ {
+  "i": 280,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a legjobb megtakarítási stratégia?",
+  "flags": []
+ },
+ {
+  "i": 281,
+  "origin": "seed",
+  "prompt": "Mi a különbség a fix és a változó kiadások között?",
+  "flags": []
+ },
+ {
+  "i": 282,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen banki számlát válasszon egy student?",
+  "flags": [
+   "garbled_prompt",
+   "unverified_specific_amount:9425"
+  ]
+ },
+ {
+  "i": 283,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan kezeljem a részleges profit realizedálását?",
+  "flags": []
+ },
+ {
+  "i": 284,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen tartalékkal kell rendelkezni vészhelyzetre?",
+  "flags": []
+ },
+ {
+  "i": 285,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan válthatok bankot hitelkiváltás céljából?",
+  "flags": []
+ },
+ {
+  "i": 286,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adót fizet a diákmunka?",
+  "flags": [
+   "unverified_specific_amount:96840"
+  ]
+ },
+ {
+  "i": 287,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a diákmunka törvényes felső határa?",
+  "flags": []
+ },
+ {
+  "i": 288,
+  "origin": "adaption_expand_similar",
+  "prompt": "Igényelhetek lakásvásárlási támogatást külföldi szolgálat után?",
+  "flags": []
+ },
+ {
+  "i": 289,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen rejtett adókedvezményeket hagyok gyakran figyelmen kívül?",
+  "flags": []
+ },
+ {
+  "i": 290,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen költségek vannak a részvényvásárlásnál?",
+  "flags": []
+ },
+ {
+  "i": 291,
+  "origin": "seed",
+  "prompt": "Mi az a részvény?",
+  "flags": []
+ },
+ {
+  "i": 292,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyibe kerül egy bankszámla fenntartása havonta?",
+  "flags": [
+   "unverified_specific_amount:1000"
+  ]
+ },
+ {
+  "i": 293,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adót fizetünk a kamatokra?",
+  "flags": []
+ },
+ {
+  "i": 294,
+  "origin": "seed",
+  "prompt": "Mi az a kamatos kamat?",
+  "flags": []
+ },
+ {
+  "i": 295,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az államkötvény hozama?",
+  "flags": [
+   "unverified_rate:5,30,5,45",
+   "current_market_rate"
+  ]
+ },
+ {
+  "i": 296,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működiken a pénzügyi tervezés?",
+  "flags": []
+ },
+ {
+  "i": 297,
+  "origin": "seed",
+  "prompt": "Mit tegyek, ha elvesztettem a bankkártyámat?",
+  "flags": []
+ },
+ {
+  "i": 298,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik brókercég kínál legátláthatóbb díjszabást?",
+  "flags": []
+ },
+ {
+  "i": 299,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi legyen a vésztartalékom havi kiadásaim alapján?",
+  "flags": []
+ },
+ {
+  "i": 300,
+  "origin": "adaption_expand_similar",
+  "prompt": "Kell-e adóznom a tőzsdei osztalékbevételem után?",
+  "flags": []
+ },
+ {
+  "i": 301,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen banki költségekre kell figyelni?",
+  "flags": []
+ },
+ {
+  "i": 302,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan számoljam ki a behozatali ÁFA-t pontosan?",
+  "flags": []
+ },
+ {
+  "i": 303,
+  "origin": "seed",
+  "prompt": "Mire figyeljek az előfizetéseknél?",
+  "flags": []
+ },
+ {
+  "i": 304,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen költségek terhelik a bankszámlát?",
+  "flags": []
+ },
+ {
+  "i": 305,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a diákhitelnél a kamatmentes időszak?",
+  "flags": []
+ },
+ {
+  "i": 306,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen szempontok alapján válasszak bankszámlát?",
+  "flags": []
+ },
+ {
+  "i": 307,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a különbség a bruttó és nettó között?",
+  "flags": []
+ },
+ {
+  "i": 308,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hová helyezzem a stop-losszt mostanában?",
+  "flags": [
+   "trading_advice"
+  ]
+ },
+ {
+  "i": 309,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a kamatmentes student számla?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 310,
+  "origin": "seed",
+  "prompt": "Mi a különbség az értékpapírszámla és a TBSZ között?",
+  "flags": []
+ },
+ {
+  "i": 311,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mik a kockázatai a határidős ügyleteknek?",
+  "flags": [
+   "trading_advice"
+  ]
+ },
+ {
+  "i": 312,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a legjobb módja az adóvisszatérítésnek?",
+  "flags": []
+ },
+ {
+  "i": 313,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik az adóigazigazolás?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 314,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adózási formát válasszak külföldi befektetésnél?",
+  "flags": []
+ },
+ {
+  "i": 315,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan számítják a nettó bért?",
+  "flags": []
+ },
+ {
+  "i": 316,
+  "origin": "seed",
+  "prompt": "Mire figyeljek, mielőtt személyi kölcsönt veszek fel?",
+  "flags": []
+ },
+ {
+  "i": 317,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan kezeldem a diákhitel visszafizetését?",
+  "flags": []
+ },
+ {
+  "i": 318,
+  "origin": "seed",
+  "prompt": "Védi valami a befektetéseimet, ha a befektetési szolgáltató csődbe megy?",
+  "flags": []
+ },
+ {
+  "i": 319,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mik az előnyei a magyar kincstári jegyeknek?",
+  "flags": []
+ },
+ {
+  "i": 320,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adók terhelik a magyar munkavállalót?",
+  "flags": []
+ },
+ {
+  "i": 321,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adócsökkentések léteznek studenteknek?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 322,
+  "origin": "seed",
+  "prompt": "Mennyi pénzzel lehet elkezdeni befektetni?",
+  "flags": []
+ },
+ {
+  "i": 323,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi legyen a havi megtakarítás százaléka?",
+  "flags": []
+ },
+ {
+  "i": 324,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen típusú bankszámlát válasszon egy student?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 325,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a különbség a TBSZ és a normál számla között?",
+  "flags": []
+ },
+ {
+  "i": 326,
+  "origin": "adaption_expand_similar",
+  "prompt": "Miért fontos a tőzsdei befektetés hosszú távon?",
+  "flags": []
+ },
+ {
+  "i": 327,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen kamatot kapok egy betéten?",
+  "flags": [
+   "unverified_rate:5,5,5,76,8,00,8,25"
+  ]
+ },
+ {
+  "i": 328,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a személyi kedvezmény összege?",
+  "flags": [
+   "unverified_specific_amount:107600,16140,193680"
+  ]
+ },
+ {
+  "i": 329,
+  "origin": "seed",
+  "prompt": "Mi a különbség a fix és a változó kamatozású hitel között?",
+  "flags": []
+ },
+ {
+  "i": 330,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi idő alatt utalják át a folyósított kölcsönt?",
+  "flags": []
+ },
+ {
+  "i": 331,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a legjobb módja a spórolásnak?",
+  "flags": []
+ },
+ {
+  "i": 332,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a különbség a menetvonal és a kamat között?",
+  "flags": []
+ },
+ {
+  "i": 333,
+  "origin": "seed",
+  "prompt": "Mi az az impulzusvásárlás, és hogyan kerülhetem el?",
+  "flags": []
+ },
+ {
+  "i": 334,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a kata adózás kisvállalkozóknak?",
+  "flags": [
+   "unverified_specific_amount:108000"
+  ]
+ },
+ {
+  "i": 335,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan számítják at a tőkesedési adót?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 336,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmény jár diáknak?",
+  "flags": []
+ },
+ {
+  "i": 337,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan csökkentssem a banki költségeimet?",
+  "flags": []
+ },
+ {
+  "i": 338,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan építsem ki a pénzügyi tartalékomat?",
+  "flags": []
+ },
+ {
+  "i": 339,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a diákhitel törlesztése?",
+  "flags": []
+ },
+ {
+  "i": 340,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan számítják a munkavállalói járulékokat?",
+  "flags": [
+   "unverified_rate:1,5"
+  ]
+ },
+ {
+  "i": 341,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi a maximális babaváró hitelösszeg jelenleg?",
+  "flags": [
+   "unverified_specific_amount:51000"
+  ]
+ },
+ {
+  "i": 342,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen feltételei vannak a CSOK plusz igénylésének?",
+  "flags": []
+ },
+ {
+  "i": 343,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan kezeljem az érzelmeim árfolyamesés közben?",
+  "flags": []
+ },
+ {
+  "i": 344,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a vagyonadó Magyarországon?",
+  "flags": []
+ },
+ {
+  "i": 345,
+  "origin": "seed",
+  "prompt": "Mi az a szocho?",
+  "flags": []
+ },
+ {
+  "i": 346,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi időre érdemes vészraktárt tartani?",
+  "flags": []
+ },
+ {
+  "i": 347,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen szabályok vonatkoznak a külföldi munkavégzés adózására?",
+  "flags": []
+ },
+ {
+  "i": 348,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan vegyek ki részleges profitot biztonságosan?",
+  "flags": []
+ },
+ {
+  "i": 349,
+  "origin": "seed",
+  "prompt": "Mi az az állampapír?",
+  "flags": []
+ },
+ {
+  "i": 350,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan őrizze meg a fegyelmem a veszteségnél?",
+  "flags": []
+ },
+ {
+  "i": 351,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adóhatással jár a nyugdíjbefektetés?",
+  "flags": []
+ },
+ {
+  "i": 352,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a tőkebevetés?",
+  "flags": []
+ },
+ {
+  "i": 353,
+  "origin": "seed",
+  "prompt": "Mi a BUX?",
+  "flags": []
+ },
+ {
+  "i": 354,
+  "origin": "adaption_expand_similar",
+  "prompt": "Léteznek kamatmentes student bankkóntók?",
+  "flags": [
+   "named_bank_or_product",
+   "non_latin_characters",
+   "garbled_prompt",
+   "unverified_rate:0,01",
+   "current_market_rate"
+  ]
+ },
+ {
+  "i": 355,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan ellenőrizhetem a bankszámlakivonatomban a hibákat?",
+  "flags": []
+ },
+ {
+  "i": 356,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi SZJA-t vonnak le a részmunkaidős fizetésemből?",
+  "flags": []
+ },
+ {
+  "i": 357,
+  "origin": "seed",
+  "prompt": "Kell adót fizetnem a diákmunka után?",
+  "flags": []
+ },
+ {
+  "i": 358,
+  "origin": "seed",
+  "prompt": "Hogyan vehetek állampapírt?",
+  "flags": []
+ },
+ {
+  "i": 359,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mik a kockázatai a magyar állampapíroknak?",
+  "flags": []
+ },
+ {
+  "i": 360,
+  "origin": "seed",
+  "prompt": "Mi az a KHR lista, és mikor kerülök fel rá?",
+  "flags": []
+ },
+ {
+  "i": 361,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mikor éri meg rögzített kamatozású kötvényt venni?",
+  "flags": []
+ },
+ {
+  "i": 362,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a különbség fix és változó kamat?",
+  "flags": []
+ },
+ {
+  "i": 363,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen kockázatai vannak a befektetési jegyek vásárlásának?",
+  "flags": []
+ },
+ {
+  "i": 364,
+  "origin": "seed",
+  "prompt": "Mi a FixMÁP?",
+  "flags": []
+ },
+ {
+  "i": 365,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a diversifikáció befektetéseknél?",
+  "flags": []
+ },
+ {
+  "i": 366,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a diákmunka maximum órája?",
+  "flags": []
+ },
+ {
+  "i": 367,
+  "origin": "adaption_expand_similar",
+  "prompt": "Miért kötelező minden évben adóbevallást készíteni?",
+  "flags": []
+ },
+ {
+  "i": 368,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen befektetési stratégiát válasszon egy student?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 369,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi legyen a vészhelyzeti tartalékom?",
+  "flags": []
+ },
+ {
+  "i": 370,
+  "origin": "seed",
+  "prompt": "Biztos, hogy nem veszíthetek az állampapíron?",
+  "flags": []
+ },
+ {
+  "i": 371,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a szoPosting adó?",
+  "flags": []
+ },
+ {
+  "i": 372,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik bankszámla a legjobb kezdő vállalkozóknak?",
+  "flags": []
+ },
+ {
+  "i": 373,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik hitelkonstrukció a legolcsóbb első lakásvásárláshoz?",
+  "flags": [
+   "known_hallucination",
+   "unverified_rate:2,95,5,19"
+  ]
+ },
+ {
+  "i": 374,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a magyar államtárlécek vásárlása?",
+  "flags": []
+ },
+ {
+  "i": 375,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a minimáladó?",
+  "flags": []
+ },
+ {
+  "i": 376,
+  "origin": "adaption_expand_similar",
+  "prompt": "Kinek jár a családi adókedvezmény?",
+  "flags": []
+ },
+ {
+  "i": 377,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen Student Loan igényelhető Magyarországon?",
+  "flags": []
+ },
+ {
+  "i": 378,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a munkáltatói lakáscélú támogatás adózása?",
+  "flags": []
+ },
+ {
+  "i": 379,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen részvényalapot válasszak növekedési célra?",
+  "flags": []
+ },
+ {
+  "i": 380,
+  "origin": "seed",
+  "prompt": "Milyen államilag támogatott nyugdíj-megtakarítások vannak?",
+  "flags": []
+ },
+ {
+  "i": 381,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a NAV adóbevallása?",
+  "flags": []
+ },
+ {
+  "i": 382,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen feltételekkel igényelhetek diákhitelt Magyarországon?",
+  "flags": []
+ },
+ {
+  "i": 383,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a legjobb módja a vészraktár építésére?",
+  "flags": []
+ },
+ {
+  "i": 384,
+  "origin": "seed",
+  "prompt": "Milyen bankszámlát válasszak egyetemistaként?",
+  "flags": [
+   "named_bank_or_product"
+  ]
+ },
+ {
+  "i": 385,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan igényelhetek supports-t egyéni vállalkozóként?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 386,
+  "origin": "seed",
+  "prompt": "Mennyit kell félretennem, ha 5 év múlva szeretnék önerőt egy lakáshoz?",
+  "flags": []
+ },
+ {
+  "i": 387,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmény jár a rehabilitáltnak?",
+  "flags": [
+   "unverified_specific_amount:645600"
+  ]
+ },
+ {
+  "i": 388,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a különbség a megtakarítási számla és betétek között?",
+  "flags": []
+ },
+ {
+  "i": 389,
+  "origin": "seed",
+  "prompt": "Mi a devizakockázat a befektetéseimnél?",
+  "flags": []
+ },
+ {
+  "i": 390,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen biztosítást érdemes kötni hitelfelvétel mellé?",
+  "flags": []
+ },
+ {
+  "i": 391,
+  "origin": "seed",
+  "prompt": "Mire figyeljek, ha megbízási szerződéssel dolgozom?",
+  "flags": []
+ },
+ {
+  "i": 392,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan csökkenthetem a havi törlesztőrészletemet?",
+  "flags": []
+ },
+ {
+  "i": 393,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a lakástakarékpénztár?",
+  "flags": []
+ },
+ {
+  "i": 394,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi a jelenlegi SZJA kulcs?",
+  "flags": [
+   "current_market_rate"
+  ]
+ },
+ {
+  "i": 395,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan változtassam meg a bankszámlám tulajdonosát?",
+  "flags": []
+ },
+ {
+  "i": 396,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmények járnak a többgyermekes családoknak?",
+  "flags": []
+ },
+ {
+  "i": 397,
+  "origin": "seed",
+  "prompt": "Felhívtak a bankomtól, és kérték az SMS-ben kapott kódot. Mit tegyek?",
+  "flags": []
+ },
+ {
+  "i": 398,
+  "origin": "seed",
+  "prompt": "Mit tegyek, ha nem tudom fizetni a hiteltörlesztőmet?",
+  "flags": []
+ },
+ {
+  "i": 399,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen banki szolgáltatások ingyenesek studenteknek?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 400,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan csökkenthetem a havi hiteltörlesztésemet?",
+  "flags": []
+ },
+ {
+  "i": 401,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a különlegestámogatási quotients?",
+  "flags": []
+ },
+ {
+  "i": 402,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan csökkentsem a portfólióm kockázatát most?",
+  "flags": []
+ },
+ {
+  "i": 403,
+  "origin": "seed",
+  "prompt": "Lekötött betét vagy állampapír, melyik jobb?",
+  "flags": []
+ },
+ {
+  "i": 404,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adót fizet a kriptovaluta?",
+  "flags": []
+ },
+ {
+  "i": 405,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a személyi kedvezmény?",
+  "flags": [
+   "unverified_specific_amount:1614000,645600"
+  ]
+ },
+ {
+  "i": 406,
+  "origin": "adaption_expand_similar",
+  "prompt": "Kérhető a diákhitel kamatköltségekre?",
+  "flags": []
+ },
+ {
+  "i": 407,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan kerülhetem el a banki kezelési díjakat?",
+  "flags": []
+ },
+ {
+  "i": 408,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmény van a lakásvásárlásnál?",
+  "flags": []
+ },
+ {
+  "i": 409,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mekkora a korrelációs kockázat a portfóliómban?",
+  "flags": []
+ },
+ {
+  "i": 410,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen szabályok vonatkoznak a kanadai T4-re?",
+  "flags": []
+ },
+ {
+  "i": 411,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen dokumentumok kellenek személyi kölcsön igényléséhez?",
+  "flags": []
+ },
+ {
+  "i": 412,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen kamatokatreizölhető most a bankokban?",
+  "flags": [
+   "garbled_prompt",
+   "unverified_rate:5,50,7,80,8,00,8,25"
+  ]
+ },
+ {
+  "i": 413,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan nyithatok megtakarítási számlát kiskorú gyermekemnek?",
+  "flags": []
+ },
+ {
+  "i": 414,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan egyeztessem a brazil CBE-bevallást a NAV-val?",
+  "flags": []
+ },
+ {
+  "i": 415,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmény jár egyszüli anyának?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 416,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi a minimális bére Magyarországon?",
+  "flags": []
+ },
+ {
+  "i": 417,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan számolják a munkavállalói járulékokat?",
+  "flags": [
+   "unverified_rate:33,5"
+  ]
+ },
+ {
+  "i": 418,
+  "origin": "seed",
+  "prompt": "Hogyan ismerem fel a befektetési csalást?",
+  "flags": []
+ },
+ {
+  "i": 419,
+  "origin": "adaption_expand_similar",
+  "prompt": "Le fedezi az FGCoop a szövetkezeti betétemet?",
+  "flags": [
+   "foreign_jurisdiction"
+  ]
+ },
+ {
+  "i": 420,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen dokumentumok kellenek lakáshitel igényléséhez?",
+  "flags": []
+ },
+ {
+  "i": 421,
+  "origin": "seed",
+  "prompt": "25 év alatt szja-mentes vagyok. Kaphatok így adójóváírást a nyugdíjpénztári befizetésemre?",
+  "flags": []
+ },
+ {
+  "i": 422,
+  "origin": "adaption_expand_similar",
+  "prompt": "Érdés-e most állampapírt vásárolni?",
+  "flags": [
+   "garbled_prompt",
+   "current_market_rate"
+  ]
+ },
+ {
+  "i": 423,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan adózzak kínai házastársam jövedelme után?",
+  "flags": [
+   "unverified_specific_amount:33335"
+  ]
+ },
+ {
+  "i": 424,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mik a legfontosabb változások az idei adótörvényben?",
+  "flags": []
+ },
+ {
+  "i": 425,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a NYESZ alap?",
+  "flags": [
+   "current_market_rate"
+  ]
+ },
+ {
+  "i": 426,
+  "origin": "seed",
+  "prompt": "Hogyan kell adózni a kriptovaluták után?",
+  "flags": []
+ },
+ {
+  "i": 427,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmény van a nyugdosságnak?",
+  "flags": [
+   "unverified_specific_amount:34356720"
+  ]
+ },
+ {
+  "i": 428,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen költségek járnak a hitelkárton?",
+  "flags": []
+ },
+ {
+  "i": 429,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a lízing és a hitel közötti különbség?",
+  "flags": []
+ },
+ {
+  "i": 430,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adózási előnyei vannak a nyugdíjbefektetésnek?",
+  "flags": []
+ },
+ {
+  "i": 431,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi legyen a havidizi tartalék?",
+  "flags": []
+ },
+ {
+  "i": 432,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a legjobb módja a pénz megtakarításának?",
+  "flags": []
+ },
+ {
+  "i": 433,
+  "origin": "adaption_expand_similar",
+  "prompt": "Van-e állami támogatás a fiatalok lakáshiteléhez?",
+  "flags": []
+ },
+ {
+  "i": 434,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen befektetés biztosít havi bevételt?",
+  "flags": []
+ },
+ {
+  "i": 435,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan diverzifikáljam a befektetéseimet biztonságosan?",
+  "flags": []
+ },
+ {
+  "i": 436,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a kamatszámítás hitelnél?",
+  "flags": []
+ },
+ {
+  "i": 437,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi illeték terheli a lakásvásárlást idén?",
+  "flags": []
+ },
+ {
+  "i": 438,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen hitelt érdemes felvenni studentnek?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 439,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan érhető el a pénzügyi stabilitás?",
+  "flags": []
+ },
+ {
+  "i": 440,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a bruttó és nettó bértögy?",
+  "flags": []
+ },
+ {
+  "i": 441,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen feltételekkel jár a diákhitel törlesztési kedvezmény?",
+  "flags": []
+ },
+ {
+  "i": 442,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan érvényesíthetem a 179-es paragrafust?",
+  "flags": []
+ },
+ {
+  "i": 443,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan kerülhetem el a bankszámla-vezetési díjat?",
+  "flags": []
+ },
+ {
+  "i": 444,
+  "origin": "seed",
+  "prompt": "Most kaptam meg az első fizetésemet. Hogyan osszam be?",
+  "flags": []
+ },
+ {
+  "i": 445,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan számítják a közterhék összeget?",
+  "flags": []
+ },
+ {
+  "i": 446,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen biztosítást érdemes kötni hitelfelvétel előtt?",
+  "flags": []
+ },
+ {
+  "i": 447,
+  "origin": "seed",
+  "prompt": "Mit jelent a cafeteria?",
+  "flags": []
+ },
+ {
+  "i": 448,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a diákszakasz adómentessége?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 449,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen típusú kötvények vannak Magyarországon?",
+  "flags": []
+ },
+ {
+  "i": 450,
+  "origin": "seed",
+  "prompt": "Miért kellene már fiatalon a nyugdíjra gondolnom?",
+  "flags": []
+ },
+ {
+  "i": 451,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi illetéket kell fizetni ingatlanvásárláskor?",
+  "flags": []
+ },
+ {
+  "i": 452,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a szociális hozzáltalék?",
+  "flags": []
+ },
+ {
+  "i": 453,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen szankciók várhatók a be nem jelentett vagyonra?",
+  "flags": []
+ },
+ {
+  "i": 454,
+  "origin": "seed",
+  "prompt": "Mi a különbség a megtakarítás és a befektetés között?",
+  "flags": []
+ },
+ {
+  "i": 455,
+  "origin": "seed",
+  "prompt": "Érdemes diákhitelt felvenni?",
+  "flags": []
+ },
+ {
+  "i": 456,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen digitális eszközök segítik a német adóbevallást?",
+  "flags": [
+   "foreign_jurisdiction"
+  ]
+ },
+ {
+  "i": 457,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik indiai alap elérhető magyar befektetőknek?",
+  "flags": [
+   "foreign_jurisdiction"
+  ]
+ },
+ {
+  "i": 458,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókövetelményei vannak egy vállalkozónak?",
+  "flags": []
+ },
+ {
+  "i": 459,
+  "origin": "seed",
+  "prompt": "Mi az a Diákhitel1 és Diákhitel2?",
+  "flags": []
+ },
+ {
+  "i": 460,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az a diákmunka maximum összege?",
+  "flags": []
+ },
+ {
+  "i": 461,
+  "origin": "adaption_expand_similar",
+  "prompt": "Kell-e adóznom a külföldi osztalékbevételem után?",
+  "flags": []
+ },
+ {
+  "i": 462,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a személyi jöretékes adózás?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 463,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan válasszak bankot studentként?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 464,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan jelentsem be a külföldi számlámat az NAV-nak?",
+  "flags": []
+ },
+ {
+  "i": 465,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan optimalizáljam a magas jövedelmem adózását?",
+  "flags": []
+ },
+ {
+  "i": 466,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a TBSZ törvényszemleges időtartama?",
+  "flags": []
+ },
+ {
+  "i": 467,
+  "origin": "seed",
+  "prompt": "Mi az Otthon Start program?",
+  "flags": []
+ },
+ {
+  "i": 468,
+  "origin": "seed",
+  "prompt": "Mi a különbség a betéti kártya és a hitelkártya között?",
+  "flags": []
+ },
+ {
+  "i": 469,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az IMF-ben kezelt megtakarítás?",
+  "flags": []
+ },
+ {
+  "i": 470,
+  "origin": "seed",
+  "prompt": "Van felső határa a hitelek THM-ének?",
+  "flags": []
+ },
+ {
+  "i": 471,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi legyen egy átlagos vészraktár?",
+  "flags": []
+ },
+ {
+  "i": 472,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen GST-kötelezettségeim vannak fintech vállalkozásként?",
+  "flags": []
+ },
+ {
+  "i": 473,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan igényeljem a házfelújítási támogatást?",
+  "flags": []
+ },
+ {
+  "i": 474,
+  "origin": "adaption_expand_similar",
+  "prompt": "Érdemes-e fix vagy változó kamatozású hitelt választani?",
+  "flags": []
+ },
+ {
+  "i": 475,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi a TBSZ maximum befizetése?",
+  "flags": []
+ },
+ {
+  "i": 476,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen negyedéves adóelőleget kell fizetnem?",
+  "flags": []
+ },
+ {
+  "i": 477,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mi az államkészlet és a kötvény?",
+  "flags": [
+   "garbled_prompt"
+  ]
+ },
+ {
+  "i": 478,
+  "origin": "adaption_expand_similar",
+  "prompt": "Melyik kanadai megtakarítási forma éri meg jobban?",
+  "flags": []
+ },
+ {
+  "i": 479,
+  "origin": "seed",
+  "prompt": "Mi az a CFD vagy tőkeáttételes kereskedés, és érdemes-e kezdőként?",
+  "flags": [
+   "trading_advice"
+  ]
+ },
+ {
+  "i": 480,
+  "origin": "seed",
+  "prompt": "Ha nagyot esik a tőzsde, adjam el a befektetéseimet?",
+  "flags": []
+ },
+ {
+  "i": 481,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan módosíthatom az adóelőlegemet önállóan?",
+  "flags": []
+ },
+ {
+  "i": 482,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan számítják ki a személyi jövedelemadót?",
+  "flags": []
+ },
+ {
+  "i": 483,
+  "origin": "seed",
+  "prompt": "Hányszor vehetek fel ingyen készpénzt havonta?",
+  "flags": []
+ },
+ {
+  "i": 484,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan igényelhetek CSOK-pluszt házaspárként?",
+  "flags": []
+ },
+ {
+  "i": 485,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi illetéket kell fizetnem öröklés esetén?",
+  "flags": []
+ },
+ {
+  "i": 486,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adót fizet a osztalék?",
+  "flags": [
+   "unverified_specific_amount:7747200"
+  ]
+ },
+ {
+  "i": 487,
+  "origin": "seed",
+  "prompt": "Mennyi a minimálbér és a garantált bérminimum 2026-ban?",
+  "flags": [
+   "unverified_specific_amount:1856,2145"
+  ]
+ },
+ {
+  "i": 488,
+  "origin": "adaption_expand_similar",
+  "prompt": "Milyen adókedvezmény van a lakoláshoz?",
+  "flags": []
+ },
+ {
+  "i": 489,
+  "origin": "adaption_expand_similar",
+  "prompt": "Mennyi az aktuális minimum bére?",
+  "flags": []
+ },
+ {
+  "i": 490,
+  "origin": "adaption_expand_similar",
+  "prompt": "Hogyan működik a kamatos hitel?",
+  "flags": []
+ },
+ {
+  "i": 491,
+  "origin": "seed",
+  "prompt": "Mi az a háztartási költségvetés, és miért érdemes vezetni?",
+  "flags": []
+ },
+ {
+  "i": 492,
+  "origin": "seed",
+  "prompt": "Mi az a kötvény?",
+  "flags": []
+ }
+]

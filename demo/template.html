@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pénziránytű – magyar pénzügyi asszisztens fiataloknak</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#E9EFEA;      /* cool banknote paper */
+    --sheet:#F7FAF7;      /* answer surface */
+    --ink:#17282C;        /* intaglio ink */
+    --muted:#55686B;
+    --note:#24524A;       /* forint green */
+    --violet:#4F3A86;     /* security-ink violet */
+    --after:#2B7A57;      /* improved */
+    --line:#C9D6CF;
+    --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+    --read:"Literata", Georgia, "Times New Roman", serif;
+  }
+  *{box-sizing:border-box}
+  html{background:var(--paper);color:var(--ink)}
+  body{margin:0;font-family:var(--display);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  a{color:var(--violet)}
+  :focus-visible{outline:3px solid var(--violet);outline-offset:2px;border-radius:4px}
+
+  header.note{position:relative;overflow:hidden;background:var(--note);color:#EAF3EE;padding:44px 0 40px}
+  header.note .wrap{padding:0 20px}
+  header.note svg.guilloche{position:absolute;inset:0;width:100%;height:100%;opacity:.28;pointer-events:none}
+  .wrap{max-width:780px;margin:0 auto;position:relative}
+  h1{font-weight:800;font-size:clamp(40px,7vw,68px);line-height:.95;letter-spacing:-.02em;margin:0 0 14px}
+  h1 .ft{font-weight:400;font-size:.42em;letter-spacing:0;vertical-align:.95em;margin-left:.2em;opacity:.8}
+  header p{margin:0;max-width:58ch;font-size:18px;color:#D3E5DC}
+  .judges{margin-top:18px;font-size:14px;color:#BBD3C7;max-width:62ch}
+  .judges b{color:#fff;font-weight:600}
+
+  main{padding:28px 20px 64px}
+  form.ask{display:flex;gap:10px;margin:0 0 14px}
+  form.ask input{flex:1;min-width:0;font:inherit;font-size:18px;padding:14px 16px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink)}
+  form.ask button{font:inherit;font-weight:600;font-size:17px;padding:0 20px;border:0;border-radius:10px;background:var(--ink);color:#fff;cursor:pointer}
+  form.ask button:hover{background:var(--violet)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+  .chips button{font:inherit;font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+  .chips button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+  .answer{background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:26px 26px 22px}
+  .answer .matched{font-size:14px;color:var(--muted);margin:0 0 6px}
+  .answer h2{font-weight:600;font-size:24px;line-height:1.2;margin:0 0 16px}
+  .toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;margin:0 0 16px;background:#fff}
+  .toggle button{font:inherit;font-size:14px;border:0;background:transparent;padding:6px 14px;border-radius:999px;color:var(--muted);cursor:pointer}
+  .toggle button[aria-pressed="true"]{background:var(--after);color:#fff}
+  .toggle button[data-v="before"][aria-pressed="true"]{background:var(--muted)}
+  .body{font-family:var(--read);font-size:18px;line-height:1.65;max-width:66ch}
+  .body p{margin:0 0 .8em}
+  .body ul,.body ol{margin:0 0 .8em;padding-left:1.3em}
+  .sources{margin:18px 0 0;padding-top:14px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}
+  .sources a{word-break:break-all}
+  .disclaimer{font-size:13px;color:var(--muted);margin:14px 0 0}
+  .related{margin:26px 0 0}
+  .related h3{font-size:16px;font-weight:600;margin:0 0 8px}
+  .related button{display:block;width:100%;text-align:left;font:inherit;font-size:16px;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 2px;color:var(--ink);cursor:pointer}
+  .related button:hover{color:var(--violet)}
+  .empty{font-family:var(--read);font-size:18px}
+
+  section.about{margin-top:44px;padding-top:22px;border-top:2px solid var(--ink)}
+  section.about h2{font-size:20px;margin:0 0 10px}
+  .scores{display:flex;flex-wrap:wrap;gap:28px;margin:6px 0 14px}
+  .scores div{min-width:120px}
+  .scores strong{display:block;font-size:36px;line-height:1;font-weight:800}
+  .scores span{font-size:14px;color:var(--muted)}
+  section.about p{max-width:66ch;color:var(--muted);margin:0 0 8px}
+  footer{padding:0 20px 40px;font-size:13px;color:var(--muted)}
+  @media (max-width:560px){.answer{padding:20px 16px}form.ask button{padding:0 14px}}
+  @media (prefers-reduced-motion:no-preference){.answer{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<header class="note">
+  <svg class="guilloche" viewBox="0 0 800 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true" id="g"></svg>
+  <div class="wrap">
+    <h1>Pénziránytű<span class="ft">Ft</span></h1>
+    <p>Kérdezz a pénzügyeidről magyarul: költségvetés, bankszámla, állampapír, TBSZ, adók, hitelek. Fiataloknak, a 2026-os magyar szabályok szerint.</p>
+    <p class="judges"><b>For judges:</b> a Hungarian personal-finance assistant for 18–25-year-olds, built on a dataset improved with Adaption. Type a question (e.g. “Hogyan adózik a TBSZ?”) and switch between the original and the Adaption-improved answer. Full write-up in the repository README.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <form class="ask" id="ask" role="search">
+    <label for="q" class="sr" style="position:absolute;left:-9999px">Kérdésed</label>
+    <input id="q" name="q" autocomplete="off" placeholder="Például: Mennyi vésztartalék kell?">
+    <button type="submit">Kérdezek</button>
+  </form>
+  <ul class="chips" id="chips" aria-label="Témák"></ul>
+  <div id="out" aria-live="polite"></div>
+
+  <section class="about" id="about"></section>
+</main>
+<footer class="wrap">Tájékoztató jellegű tartalom, nem személyre szabott pénzügyi vagy adótanácsadás. A szabályok változhatnak, döntés előtt ellenőrizd a hivatalos forrásokat (NAV, MNB, ÁKK).</footer>
+
+<script>
+const DATA = /*__DATA__*/null;
+const META = /*__META__*/null;
+
+// --- decorative guilloche (banknote line pattern) ---
+(function(){
+  const svg=document.getElementById('g'); const NS='http://www.w3.org/2000/svg';
+  for(let k=0;k<14;k++){
+    let d=''; const R=150+k*9, r=37+k*2.3, o=55;
+    for(let t=0;t<=Math.PI*2*7+0.01;t+=0.02){
+      const x=(R-r)*Math.cos(t)+o*Math.cos((R-r)/r*t);
+      const y=(R-r)*Math.sin(t)-o*Math.sin((R-r)/r*t);
+      d+=(d?'L':'M')+(620+x*0.95).toFixed(1)+','+(130+y*0.55).toFixed(1);
+    }
+    const p=document.createElementNS(NS,'path'); p.setAttribute('d',d);
+    p.setAttribute('fill','none'); p.setAttribute('stroke','#CFE6DA'); p.setAttribute('stroke-width','0.5');
+    svg.appendChild(p);
+  }
+})();
+
+// --- retrieval ---
+const CATS={koltsegvetes:'Költségvetés',bank:'Bank és kártya',megtakaritas:'Megtakarítás',allampapir:'Állampapír',befektetes:'Befektetés',ado:'Adók',nyugdij:'Nyugdíj',hitel:'Hitel',munka:'Munka és fizetés'};
+const STOP=new Set('a az es is hogy mi mit mire mint meg nem van vagy ha de egy ez azt akkor kell lehet nekem en mennyi mennyit hogyan milyen miert mikor melyik erdemes kell e ki igaz tegyek tudok tudom szeretnek akarok vagyok legyen kellene csinaljak'.split(' '));
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const toks=s=>norm(s).split(/[^a-z0-9]+/).filter(w=>w.length>1&&!STOP.has(w));
+// Hungarian is agglutinative: a query word matches a document word when one is a prefix of the other
+// (at least 3 letters), so "ado" matches "adozni", "adot", and "vesztartalek" matches "vesztartalekkent".
+const pm=(w,t)=>{const a=w.length<=t.length?w:t,b=a===w?t:w;return a.length>=3&&b.startsWith(a.length>6?a.slice(0,Math.max(6,a.length-2)):a)};
+const docs=DATA.map(r=>({r,q:toks(r.q),a:toks(r.after||r.before)}));
+const N=docs.length, avgQ=docs.reduce((s,d)=>s+d.q.length,0)/N, avgA=docs.reduce((s,d)=>s+d.a.length,0)/N;
+const bm=(f,len,avg)=>f*2.2/(f+1.2*(.25+.75*len/avg));
+function search(q,cat){
+  const qt=[...new Set(toks(q))];
+  const idf=qt.map(w=>{const n=docs.filter(d=>d.q.some(t=>pm(w,t))||d.a.some(t=>pm(w,t))).length;return Math.log(1+(N-n+.5)/(n+.5))});
+  return docs.filter(d=>!cat||d.r.cat===cat).map(d=>{let s=0;qt.forEach((w,i)=>{
+      const fq=d.q.filter(t=>pm(w,t)).length, fa=d.a.filter(t=>pm(w,t)).length;
+      s+=idf[i]*(3*bm(fq,d.q.length,avgQ)+bm(fa,d.a.length,avgA));});
+    return {d,s}}).filter(x=>x.s>0).sort((a,b)=>b.s-a.s);
+}
+
+// --- render ---
+const out=document.getElementById('out'); let view=META.has_after?'after':'before'; let cat=null;
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function md(t){ // light markdown: paragraphs, bullet/numbered lists, bold
+  const lines=esc(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').split(/\n/);
+  let h='',list=null;
+  for(const l of lines){const b=l.match(/^\s*[-*•]\s+(.*)/), n=l.match(/^\s*\d+[.)]\s+(.*)/);
+    if(b||n){const t=b?'ul':'ol';if(list!==t){if(list)h+=`</${list}>`;h+=`<${t}>`;list=t}h+=`<li>${(b||n)[1]}</li>`;continue}
+    if(list){h+=`</${list}>`;list=null}
+    if(l.trim())h+=`<p>${l}</p>`;}
+  if(list)h+=`</${list}>`; return h;
+}
+function show(r,asked,rest){
+  const both=!!(r.after&&r.before);
+  const txt=(view==='after'&&r.after)?r.after:(r.before||r.after);
+  const src=(r.sources||'').split(' ; ').filter(Boolean);
+  out.innerHTML=`<article class="answer">
+    ${asked&&norm(asked)!==norm(r.q)?`<p class="matched">Legközelebbi kérdés a „${esc(asked)}” kérdésedhez:</p>`:''}
+    <h2>${esc(r.q)}</h2>
+    ${both?`<div class="toggle" role="group" aria-label="Válasz változata"><button data-v="after" aria-pressed="${view==='after'}">Adaption után</button><button data-v="before" aria-pressed="${view==='before'}">Eredeti</button></div>`:''}
+    <div class="body">${md(txt)}</div>
+    ${src.length?`<div class="sources">Ellenőrzéshez használt forrás: ${src.map(s=>`<a href="${esc(s)}" target="_blank" rel="noopener">${esc(s.replace(/^https?:\/\//,'').split('/')[0])}</a>`).join(', ')}</div>`:''}
+    <p class="disclaimer">Tájékoztató jellegű válasz, nem személyre szabott tanácsadás.</p>
+  </article>
+  ${rest&&rest.length?`<div class="related"><h3>Kapcsolódó kérdések</h3>${rest.map(x=>`<button data-id="${x.r.id}">${esc(x.r.q)}</button>`).join('')}</div>`:''}`;
+  out.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>{view=b.dataset.v;show(r,asked,rest)});
+  out.querySelectorAll('.related button').forEach(b=>b.onclick=()=>{const x=DATA.find(d=>d.id===b.dataset.id);const more=search(x.q,null).filter(y=>y.d.r.id!==x.id).slice(0,3).map(y=>y.d);show(x,null,more);window.scrollTo({top:out.offsetTop-20})});
+}
+function ask(q){
+  const res=search(q,cat);
+  if(!res.length){out.innerHTML=`<p class="empty">Erre nem találtam választ az adatkészletben. Próbáld másképp megfogalmazni, vagy válassz egy témát fent.</p>`;return}
+  show(res[0].d.r,q,res.slice(1,4).map(x=>x.d));
+}
+document.getElementById('ask').onsubmit=e=>{e.preventDefault();const q=document.getElementById('q').value.trim();if(q)ask(q)};
+const chips=document.getElementById('chips');
+Object.entries(CATS).forEach(([k,v])=>{const li=document.createElement('li');const b=document.createElement('button');b.type='button';b.textContent=v;b.setAttribute('aria-pressed','false');
+  b.onclick=()=>{cat=cat===k?null:k;chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b&&cat===k)));
+    const list=DATA.filter(r=>!cat||r.cat===cat);const q=document.getElementById('q').value.trim();
+    if(q)ask(q);else show(list[0],null,list.slice(1,6).map(r=>({r})));};
+  li.appendChild(b);chips.appendChild(li)});
+
+// --- about / results ---
+const a=document.getElementById('about');
+a.innerHTML=`<h2>Az adatkészlet</h2>
+  <div class="scores">
+    <div><strong>${META.rows_before}</strong><span>kézzel írt kiinduló kérdés–válasz pár</span></div>
+    ${META.has_after?`<div><strong>${META.rows_after}</strong><span>sor az Adaption után</span></div>`:''}
+    ${META.score_before!=null?`<div><strong>${META.score_before} → ${META.score_after}</strong><span>Adaption minőségpontszám (0–10)</span></div>`:''}
+    ${META.pct_before!=null?`<div><strong>${META.pct_before} → ${META.pct_after}</strong><span>percentilis a pénzügyi adatkészletek között</span></div>`:''}
+  </div>
+  <p>${esc(META.note)}</p>`;
+
+ask('Hogyan adózik a TBSZ?');
+</script>
+</body>
+</html>

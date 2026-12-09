@@ -1,0 +1,321 @@
+{
+ "dropped": [
+  {
+   "id": "penziranytu-0004",
+   "source_prompt": "Igényelhetek lakásvásárlási támogatást külföldi szolgálat után?",
+   "reason": "unclear question"
+  },
+  {
+   "id": "penziranytu-0013",
+   "source_prompt": "Hogyan vegyek ki részleges profitot biztonságosan?",
+   "reason": "trading signal"
+  },
+  {
+   "id": "penziranytu-0014",
+   "source_prompt": "Hogyan érvényesíthetem a 179-es paragrafust?",
+   "reason": "foreign (US tax code section 179)"
+  },
+  {
+   "id": "penziranytu-0019",
+   "source_prompt": "Hogyan kezeljem a túlzott hitelforrást?",
+   "reason": "unclear question"
+  },
+  {
+   "id": "penziranytu-0026",
+   "source_prompt": "Hogyan őrizze meg a fegyelmem a veszteségnél?",
+   "reason": "trading psychology, garbled"
+  },
+  {
+   "id": "penziranytu-0033",
+   "source_prompt": "Melyik technikai elemzés segít a belépésben?",
+   "reason": "trading signal"
+  },
+  {
+   "id": "penziranytu-0041",
+   "source_prompt": "Mikor érvénytelenítsem a befektetési tézisemet?",
+   "reason": "trading"
+  },
+  {
+   "id": "penziranytu-0054",
+   "source_prompt": "Mi a különbség a PMK és a PMS között?",
+   "reason": "off-topic (project management)"
+  },
+  {
+   "id": "penziranytu-0059",
+   "source_prompt": "Melyik kanadai megtakarítási forma éri meg jobban?",
+   "reason": "foreign (Canada)"
+  },
+  {
+   "id": "penziranytu-0076",
+   "source_prompt": "Hogyan működnek a magyar államtárlécek kamatai?",
+   "reason": "garbled term"
+  },
+  {
+   "id": "penziranytu-0097",
+   "source_prompt": "Milyen szankciók várhatók a be nem jelentett vagyonra?",
+   "reason": "unverifiable legal detail"
+  },
+  {
+   "id": "penziranytu-0107",
+   "source_prompt": "Hogyan osszam meg a jövedelmet kínai feleségemmel?",
+   "reason": "off-topic"
+  },
+  {
+   "id": "penziranytu-0112",
+   "source_prompt": "Mi az államkészlet és a kötvény?",
+   "reason": "garbled term"
+  },
+  {
+   "id": "penziranytu-0113",
+   "source_prompt": "Melyik részvény alkalmas hosszú távú növekedésre?",
+   "reason": "stock-picking advice"
+  },
+  {
+   "id": "penziranytu-0143",
+   "source_prompt": "Milyen változások várhatók a közelgő adórendeletben?",
+   "reason": "speculative, unverified future tax changes"
+  },
+  {
+   "id": "penziranytu-0167",
+   "source_prompt": "Hogyan csökkentsem a portfólióm kockázatát most?",
+   "reason": "trading timing"
+  },
+  {
+   "id": "penziranytu-0169",
+   "source_prompt": "Mi a kettes adórendszer különbsége?",
+   "reason": "unclear question"
+  },
+  {
+   "id": "penziranytu-0170",
+   "source_prompt": "Mi az a kiegészítő adó?",
+   "reason": "unclear question"
+  },
+  {
+   "id": "penziranytu-0190",
+   "source_prompt": "Mennyi legyen egy átlagos vészraktár?",
+   "reason": "answered as a physical emergency stockpile, not money"
+  },
+  {
+   "id": "penziranytu-0199",
+   "source_prompt": "Hogyan építsem fel az első vészraktáramat?",
+   "reason": "answered as a physical emergency stockpile, not money"
+  },
+  {
+   "id": "penziranytu-0212",
+   "source_prompt": "Hogyan számoljam ki a nettó béremet bruttóból?",
+   "reason": "wrong worked example (SZJA base)"
+  },
+  {
+   "id": "penziranytu-0213",
+   "source_prompt": "Milyen szabályok vonatkoznak a kanadai T4-re?",
+   "reason": "foreign (Canada)"
+  },
+  {
+   "id": "penziranytu-0218",
+   "source_prompt": "Milyen adókedvezmény jár kínai kisvállalkozásoknak?",
+   "reason": "foreign (China)"
+  },
+  {
+   "id": "penziranytu-0223",
+   "source_prompt": "Hogyan működik a tőkebevetés?",
+   "reason": "unclear term"
+  },
+  {
+   "id": "penziranytu-0235",
+   "source_prompt": "Mi a TBSZ törvényszemleges időtartama?",
+   "reason": "garbled term"
+  },
+  {
+   "id": "penziranytu-0242",
+   "source_prompt": "Milyen új levonási lehetőségek vannak Kínában?",
+   "reason": "foreign (China)"
+  },
+  {
+   "id": "penziranytu-0262",
+   "source_prompt": "Mi az a személyi mentesség?",
+   "reason": "foreign concept (US personal exemption)"
+  },
+  {
+   "id": "penziranytu-0270",
+   "source_prompt": "Mennyi a törvényes kamat késedelmes fizetés esetén?",
+   "reason": "unverified central-bank rate figures"
+  },
+  {
+   "id": "penziranytu-0299",
+   "source_prompt": "Mi a diákszakasz adómentessége?",
+   "reason": "garbled term"
+  },
+  {
+   "id": "penziranytu-0314",
+   "source_prompt": "Hogyan számítják a nettó bért?",
+   "reason": "wrong worked example (SZJA base)"
+  },
+  {
+   "id": "penziranytu-0322",
+   "source_prompt": "Hogyan számoljam ki az R-szoros értéket?",
+   "reason": "trading"
+  }
+ ],
+ "fixed": [
+  {
+   "id": "penziranytu-0002",
+   "field": "completion",
+   "pattern": "a current year mérleg"
+  },
+  {
+   "id": "penziranytu-0028",
+   "field": "completion",
+   "pattern": "a current hatályos"
+  },
+  {
+   "id": "penziranytu-0028",
+   "field": "prompt",
+   "pattern": "meg公平 módon"
+  },
+  {
+   "id": "penziranytu-0035",
+   "field": "prompt",
+   "pattern": "válaszkod"
+  },
+  {
+   "id": "penziranytu-0045",
+   "field": "prompt",
+   "pattern": "аспекtusokra"
+  },
+  {
+   "id": "penziranytu-0058",
+   "field": "prompt",
+   "pattern": "Mely形式k"
+  },
+  {
+   "id": "penziranytu-0067",
+   "field": "prompt",
+   "pattern": "\\(pl\\. cost averaging\\)"
+  },
+  {
+   "id": "penziranytu-0073",
+   "field": "prompt",
+   "pattern": "az átlagolás \\(cost averaging\\)"
+  },
+  {
+   "id": "penziranytu-0078",
+   "field": "completion",
+   "pattern": "Felkerülsz a listára, ha hitelszerződést kötsz, vagy ha tartozásod 90 napot megh"
+  },
+  {
+   "id": "penziranytu-0089",
+   "field": "completion",
+   "pattern": "a current (szabályokat|feltételeket)"
+  },
+  {
+   "id": "penziranytu-0091",
+   "field": "completion",
+   "pattern": "a current (szabályokat|feltételeket)"
+  },
+  {
+   "id": "penziranytu-0099",
+   "field": "prompt",
+   "pattern": "bullet pointok segítségével"
+  },
+  {
+   "id": "penziranytu-0109",
+   "field": "prompt",
+   "pattern": "válaszkod"
+  },
+  {
+   "id": "penziranytu-0109",
+   "field": "prompt",
+   "pattern": "Mention any fees, transaction costs, and tax implications associated with buying"
+  },
+  {
+   "id": "penziranytu-0131",
+   "field": "prompt",
+   "pattern": "válaszkod"
+  },
+  {
+   "id": "penziranytu-0132",
+   "field": "prompt",
+   "pattern": "válaszkod"
+  },
+  {
+   "id": "penziranytu-0165",
+   "field": "prompt",
+   "pattern": "válaszkod"
+  },
+  {
+   "id": "penziranytu-0166",
+   "field": "prompt",
+   "pattern": "\\(pl\\. diverzifikáció, hedgelés, dollar-cost averaging\\)"
+  },
+  {
+   "id": "penziranytu-0193",
+   "field": "prompt",
+   "pattern": "bullet pointok"
+  },
+  {
+   "id": "penziranytu-0211",
+   "field": "completion",
+   "pattern": "a current (szabályokat|feltételeket)"
+  },
+  {
+   "id": "penziranytu-0215",
+   "field": "prompt",
+   "pattern": "válaszkod"
+  },
+  {
+   "id": "penziranytu-0233",
+   "field": "completion",
+   "pattern": "Létezik egy kisösszegű kedvezmény is, amely 2026-ban ügyletenként legfeljebb 32 "
+  },
+  {
+   "id": "penziranytu-0244",
+   "field": "completion",
+   "pattern": "20 001 Ft, 39 999 Ft"
+  },
+  {
+   "id": "penziranytu-0245",
+   "field": "completion",
+   "pattern": "A 20–120 ezer forint közötti nyitási bónuszok vonzók"
+  },
+  {
+   "id": "penziranytu-0287",
+   "field": "prompt",
+   "pattern": "\\(cost averaging\\)"
+  },
+  {
+   "id": "penziranytu-0308",
+   "field": "completion",
+   "pattern": "mert ez megszakítja a lekötést és visszamenőlegesen a legmagasabb adókulcsot von"
+  },
+  {
+   "id": "penziranytu-0308",
+   "field": "completion",
+   "pattern": "hozzáférhez a pénzhez, a hozam után 28% adót \\(15% SZJA és 13% szocho\\) kell fiz"
+  },
+  {
+   "id": "penziranytu-0309",
+   "field": "prompt",
+   "pattern": "a clarity érdekében"
+  },
+  {
+   "id": "penziranytu-0311",
+   "field": "completion",
+   "pattern": "szereplő current "
+  },
+  {
+   "id": "penziranytu-0316",
+   "field": "prompt",
+   "pattern": "a clarity érdekében"
+  },
+  {
+   "id": "penziranytu-0316",
+   "field": "prompt",
+   "pattern": "válaszkod"
+  },
+  {
+   "id": "penziranytu-0326",
+   "field": "completion",
+   "pattern": " A kiadások csökkentésére azonnal alkalmazható módszer a banki tranzakciós illet"
+  }
+ ]
+}
