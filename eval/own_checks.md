@@ -2,7 +2,7 @@
 
 Automatic checks run by `scripts/own_checks.py` (no LLM involved).
 
-| Check | Before (seed) | After (Adaption) |
+| Check | Before (seed) | After (final dataset) |
 |---|---|---|
 | Rows | 99 | 264 |
 | Avg. prompt length (words) | 6.8 | 8.1 |

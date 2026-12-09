@@ -10,19 +10,19 @@
 | Run 3 output (not adopted) | 300 | 5.9 | C | 13.8 | 68 / 182 |
 | Same 300-row file, second upload (variance test) | 300 | 6 | C | 7.9 | – |
 | Same 300-row file, third upload (variance test) | 300 | 5 | C | 7.8 | – |
-| Final 264 rows after alignment and fact review (run-4 input) | 264 | RUN4_BEFORE | RUN4_GRADE_BEFORE | RUN4_PCT_BEFORE | 8.4 / 124.3 |
-| Run 4 output (not adopted) | 264 | RUN4_AFTER | RUN4_GRADE_AFTER | RUN4_PCT_AFTER | RUN4_LEN |
+| Final 264 rows after alignment and fact review (run-4 input) | 264 | 5.0 | C | 7.2 | 8.4 / 124.3 |
+| Run 4 output (not adopted) | 264 | 4.6 | D | 6.9 | 8 / 160 |
 
 \* Adaption's quick evaluation of the curated file before run 2; it rates the same 6.0 as the original seed.
 
-Relative improvement reported by Adaption: run 1 **+6.7%**, run 2 **+13.3%**, run 3 **+18.0%** (not adopted), run 4 **RUN4_GAIN** (not adopted). From the original seed to the last adopted run: **6.0 → 6.8 (+13.3%)**, percentile **7.5 → 15.6**.
+Relative improvement reported by Adaption: run 1 **+6.7%**, run 2 **+13.3%**, run 3 **+18.0%** (not adopted), run 4 **−8.0%** (not adopted). From the original seed to the last adopted run: **6.0 → 6.8 (+13.3%)**, percentile **7.5 → 15.6**.
 
 ## Runs 3 and 4
 
 Both used the same recipes: Reasoning traces, Hallucination mitigation, Checklist verification, House Special, Deduplication; no Prompt Rephrase; length *Detailed*; 3 credits each.
 
 - **Run 3** took the 300 rows as they were after the first review of the run-2 output (long rephrased prompts, blueprint `adaption/blueprint_run3.md`). Adaption scored the uploaded file 5.0, although all of it had come out of run 2, which it had scored 6.8 (in between we had dropped 31 rows and edited 34). Result: 5.0 → 5.9 (+18.0%).
-- **Run 4** took the final 264 rows after the prompt–answer alignment and the row-by-row fact review (short prompts, blueprint `adaption/blueprint_run4.md` with a "fact fidelity" rule and corrected reference facts). Result: RUN4_BEFORE → RUN4_AFTER (RUN4_GAIN).
+- **Run 4** took the final 264 rows after the prompt–answer alignment and the row-by-row fact review (short prompts, blueprint `adaption/blueprint_run4.md` with a "fact fidelity" rule and corrected reference facts). Result: 5.0 → 4.6 (**−8.0%**), grade C → D, percentile 7.2 → 6.9. In the first 100 output rows (View tab) Adaption's per-row checklist averaged 23.8 of 25 points (95%), and in 77 rows the rewritten answer contained at least one number of two or more digits that was neither in the reviewed answer nor in the reference list (mostly new worked examples, some new claims).
 
 Neither output was adopted: each run rewrites every answer, and the rewritten answers would need a new row-by-row fact check.
 
@@ -42,4 +42,4 @@ The evaluation shows different average prompt and answer lengths for each upload
 
 Adaption also reports for run 2 (Measure page): easy / medium / hard requirement pass rates 94.9% / 94.1% / 80.6%; nearly half of the pairs pass 95–100% of their quality checks and about one in ten passes less than 80%. The most frequently failed check is "factual accuracy; no fabricated details".
 
-Screenshots: `adaption_eval_before.jpg` (seed), `adaption_quality_run1.jpg`, `adaption_eval_run2_input.jpg`, `adaption_quality_run2.jpg`, `adaption_quality_run3.jpg`, `adaption_variance_test_a.jpg`, `adaption_variance_test_b.jpg`, `adaption_eval_run4_input.jpg`, `adaption_quality_run4.jpg`.
+Screenshots: `adaption_eval_before.jpg` (seed), `adaption_quality_run1.jpg`, `adaption_eval_run2_input.jpg`, `adaption_quality_run2.jpg`, `adaption_quality_run3.jpg`, `adaption_variance_test_a.jpg`, `adaption_variance_test_b.jpg`, `adaption_eval_run4_input.jpg`, `adaption_quality_run4.jpg`, `adaption_quality_run4_grade.jpg`.

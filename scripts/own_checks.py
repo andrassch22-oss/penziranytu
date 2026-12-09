@@ -101,7 +101,7 @@ def main():
     json.dump({"before": sb, "after": sa}, open("eval/own_checks.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     lines = ["# Our own checks – before vs after", "",
              "Automatic checks run by `scripts/own_checks.py` (no LLM involved).", "",
-             "| Check | Before (seed) | After (Adaption) |", "|---|---|---|"]
+             "| Check | Before (seed) | After (final dataset) |", "|---|---|---|"]
     labels = [("rows", "Rows"), ("avg_prompt_words", "Avg. prompt length (words)"),
               ("avg_completion_words", "Avg. completion length (words)"),
               ("exact_duplicate_prompts", "Exact duplicate prompts"),
