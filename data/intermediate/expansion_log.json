@@ -1040,7 +1040,256 @@
     "completions_rewritten": 0,
     "targeted_edits": 51
    }
+  },
+  "run6": {
+   "dropped": [],
+   "rows": {
+    "penziranytu-0501": {
+     "prompt_changed": false,
+     "rewritten": false,
+     "ops": 4,
+     "deleted_sentences": []
+    },
+    "penziranytu-0502": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0503": {
+     "prompt_changed": false,
+     "rewritten": false,
+     "ops": 2,
+     "deleted_sentences": []
+    },
+    "penziranytu-0504": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0505": {
+     "prompt_changed": false,
+     "rewritten": false,
+     "ops": 3,
+     "deleted_sentences": []
+    },
+    "penziranytu-0506": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0507": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0508": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0509": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0510": {
+     "prompt_changed": false,
+     "rewritten": false,
+     "ops": 3,
+     "deleted_sentences": [
+      "Mire figyeljek, ha pénzt kölcsönzök egy barátomnak?"
+     ]
+    },
+    "penziranytu-0511": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0512": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0513": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0514": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0515": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0516": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0517": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0518": {
+     "prompt_changed": false,
+     "rewritten": false,
+     "ops": 5,
+     "deleted_sentences": []
+    },
+    "penziranytu-0519": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0520": {
+     "prompt_changed": false,
+     "rewritten": false,
+     "ops": 5,
+     "deleted_sentences": []
+    },
+    "penziranytu-0521": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0522": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0523": {
+     "prompt_changed": false,
+     "rewritten": false,
+     "ops": 4,
+     "deleted_sentences": [
+      "Mit tegyek, ha rossz számlaszámra utaltam pénzt?"
+     ]
+    },
+    "penziranytu-0524": {
+     "prompt_changed": false,
+     "rewritten": false,
+     "ops": 3,
+     "deleted_sentences": []
+    },
+    "penziranytu-0525": {
+     "prompt_changed": false,
+     "rewritten": false,
+     "ops": 3,
+     "deleted_sentences": [
+      "Hogyan osszuk el igazságosan a rezsit, ha többen lakunk egy albérletben?"
+     ]
+    },
+    "penziranytu-0526": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0527": {
+     "prompt_changed": false,
+     "rewritten": false,
+     "ops": 5,
+     "deleted_sentences": [
+      "Fontos tudni, hogy az Európai Unió Bírósága kimondta: ezt az támogatást a szülők adóalap-kedvezményének meghatározásakor sem lehet figyelembe venni hátrányosan, tehát nem csökkenti a család által igénybe vehető kedvezményeket."
+     ]
+    },
+    "penziranytu-0528": {
+     "prompt_changed": false,
+     "rewritten": false,
+     "ops": 3,
+     "deleted_sentences": []
+    },
+    "penziranytu-0529": {
+     "prompt_changed": false,
+     "rewritten": false,
+     "ops": 3,
+     "deleted_sentences": [
+      "Megéri albérlőként saját ingóságbiztosítást kötni?",
+      "A magyar szabályozás szerint a biztosítási szerződések tartalmát egyénileg kell egyeztetni, és a feltételek eltérőek lehetnek."
+     ]
+    },
+    "penziranytu-0530": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0531": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0532": {
+     "prompt_changed": false,
+     "rewritten": false,
+     "ops": 3,
+     "deleted_sentences": [
+      "Hogyan kezeljem a pénzemet egy Erasmus-félév alatt?"
+     ]
+    },
+    "penziranytu-0533": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0534": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    },
+    "penziranytu-0535": {
+     "prompt_changed": false,
+     "rewritten": false,
+     "ops": 4,
+     "deleted_sentences": []
+    },
+    "penziranytu-0536": {
+     "prompt_changed": false,
+     "rewritten": false,
+     "ops": 3,
+     "deleted_sentences": []
+    },
+    "penziranytu-0537": {
+     "prompt_changed": false,
+     "rewritten": true,
+     "ops": 0,
+     "deleted_sentences": []
+    }
+   },
+   "summary": {
+    "generated_rows": 37,
+    "kept": 37,
+    "dropped": 0,
+    "prompts_changed": 0,
+    "completions_edited": 37,
+    "completions_rewritten": 22,
+    "targeted_edits": 53
+   }
   }
  },
- "final_rows": 283
+ "final_rows": 320
 }

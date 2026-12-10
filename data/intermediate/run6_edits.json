@@ -1,0 +1,395 @@
+{
+ "_comment": "Run-6 review: 37 questions written for this project, answers written by Adaption (read from the app's View tab). Every answer was checked against official sources (December 2026); all 37 are kept, rewritten where the answer had wrong or unverifiable facts, otherwise edited. Applied by scripts/add_expansion.py.",
+ "prompts": {},
+ "drops": {},
+ "keep": [
+  "0501",
+  "0502",
+  "0503",
+  "0504",
+  "0505",
+  "0506",
+  "0507",
+  "0508",
+  "0509",
+  "0510",
+  "0511",
+  "0512",
+  "0513",
+  "0514",
+  "0515",
+  "0516",
+  "0517",
+  "0518",
+  "0519",
+  "0520",
+  "0521",
+  "0522",
+  "0523",
+  "0524",
+  "0525",
+  "0526",
+  "0527",
+  "0528",
+  "0529",
+  "0530",
+  "0531",
+  "0532",
+  "0533",
+  "0534",
+  "0535",
+  "0536",
+  "0537"
+ ],
+ "rewrites": {
+  "0502": "Aláírás előtt nézd meg, hogy minden lényeges feltétel benne van-e az írott szerződésben, mert lakást csak írásba foglalt szerződéssel lehet érvényesen bérbe adni.\n\nÉrdemes rögzíteni:\n- a bérleti díjat, az esedékességét és azt, hogy emelhető-e;\n- a rezsi körét: mit fizetsz külön, és milyen mérőóra-állás alapján;\n- a kaució összegét és a visszafizetés feltételeit;\n- a szerződés időtartamát és a felmondási időt;\n- hogy a bérbeadó a tulajdonos-e, vagy meghatalmazással ad bérbe.\n\nA beköltözéskor készítsetek átadás-átvételi jegyzőkönyvet fotókkal és mérőóra-állásokkal, mert kiköltözéskor ez dönti el, mit vonhat le a bérbeadó a kaucióból. A kauciót és a lakbért lehetőleg utald, vagy kérj róla aláírt átvételi elismervényt. A bérleti jövedelem után a bérbeadó adózik, ezzel magánszemély bérlőként nincs teendőd; a bérbeadó kötelezettségeiről a NAV tájékoztat. Ha egy pont nem egyértelmű, kérj tanácsot jogásztól, mielőtt aláírod.\n\nKérd el előre a szerződés tervezetét, és nézd át otthon nyugodtan, mielőtt aláírod.",
+  "0504": "Felső összeghatár nincs, de ha 10 000 eurót elérő vagy azt meghaladó készpénzzel lépsz ki az Európai Unióból (vagy lépsz be oda), írásban be kell jelentened a vámhatóságnál.\n\nA határt a nálad lévő összes készpénzre kell számolni, más devizánál az euróértékével, és a bejelentés nemcsak a bankjegyekre, hanem például a bemutatóra szóló értékpapírokra és a nagy tisztaságú tömbaranyra is vonatkozik. A nyilatkozatot annál a vámhatóságnál kell megtenned, ahol elhagyod az Uniót; Magyarországon ez a NAV. Ha elmulasztod, a NAV közigazgatási bírságot szabhat ki, és visszatarthatja a készpénzt. A célország saját szabályai ettől eltérhetnek, ezért azokat külön is nézd meg. A szabályok változhatnak, az aktuális tudnivalókat a NAV utastájékoztatójában találod.\n\nIndulás előtt számold össze, mennyi készpénz lesz nálad euróban, és ha eléri a 10 000 eurót, töltsd ki a készpénzbejelentő nyilatkozatot.",
+  "0506": "Az alkalmi munka az egyszerűsített foglalkoztatás egyik formája: rövid, határozott idejű munkaviszony, amelyet a munkáltatónak a munka megkezdése előtt be kell jelentenie a NAV-nál.\n\nUgyanannál a munkáltatónál legfeljebb 5 egymást követő napig, egy hónapban legfeljebb 15, egy évben legfeljebb 90 napig dolgozhatsz így. 2026-tól ezen felül egy munkavállalónkénti éves korlát is van: egyszerűsített foglalkoztatásban összesen legfeljebb 120 napot dolgozhatsz egy évben, akárhány munkáltatónál (mezőgazdasági idénymunkában ennél többet).\n\nA közterhet a munkáltató fizeti: alkalmi munkánál 2026-ban naponta 4 800 forintot, ami a minimálbér 1,5%-a. Járulékot ezért a béredből nem vonnak le. Szja-t fizetned és bevallást beadnod csak akkor kell, ha az ebből származó jövedelmed meghaladja a NAV tájékoztatójában szereplő adómentes határt. A közteher a minimálbérhez kötött, ezért évente változik; a részleteket a NAV egyszerűsített foglalkoztatásról szóló tájékoztatójában ellenőrizheted.\n\nMielőtt elkezdesz dolgozni, kérdezd meg a munkáltatót, bejelentett-e a NAV-nál.",
+  "0507": "A legbiztosabb jel, ha pénzt kérnek tőled, vagy a bankszámládat akarják használni: valódi munkáltató nem kér díjat azért, hogy felvegyen.\n\nGyanús, ha:\n- a fizetés irreálisan magas ahhoz képest, amilyen kevés munkát kérnek;\n- regisztrációs, képzési vagy egyéb díjat kell előre fizetned;\n- az a feladat, hogy a számládra érkező pénzt továbbutald vagy készpénzben felvedd: ez pénzöszvér-toborzás, amellyel bűncselekményben vehetsz részt;\n- sürgetnek, és csak csevegőalkalmazáson érhetők el, cégnév és cím nélkül;\n- a szerződés előtt elkérik a bankkártyaadataidat, a netbanki belépésedet vagy a személyi igazolványod fényképét.\n\nValódi munkaviszonynál a munkáltató a munka kezdete előtt bejelent a NAV-nál. Ha már fizettél vagy adatot adtál meg, azonnal szólj a bankodnak, és tegyél feljelentést a rendőrségen. A pénzügyi csalások jeleiről az MNB is közöl tájékoztatót.\n\nJelentkezés előtt keresd meg a céget a hivatalos cégjegyzékben (e-cegjegyzek.hu), és nézd meg, létezik-e, és valóban ezzel foglalkozik-e.",
+  "0508": "A SZÉP-kártya (Széchenyi Pihenő Kártya) béren kívüli juttatás: a munkáltató utal rá pénzt, amelyet belföldi szállásra, vendéglátásra és szabadidős szolgáltatásokra költhetsz.\n\n2023 óta a kártyán a régi három zseb (szálláshely, vendéglátás, szabadidő) helyett egyetlen fő alszámla van, ezért ugyanabból a keretből fizethetsz szállást, éttermet vagy például fürdőbelépőt. 2025 óta van egy külön, sportra és mozgásra költhető alszámla is. A pénzt nem veheted fel készpénzben, és nem utalhatod át másnak; csak az elfogadóhelyeken fizethetsz vele.\n\nA munkáltató 2026-ban évente legfeljebb 450 000 forintot utalhat kedvezményes adózással a fő alszámlára, és további 120 000 forintot a sport alszámlára. A keretösszegek és a felhasználási kör időnként változnak, ezért a szabályokat a NAV tájékoztatójában, az elfogadóhelyeket pedig a kártyádat kibocsátó pénzintézet oldalán ellenőrizd.\n\nNézd meg a kártyakibocsátó alkalmazásában az egyenlegedet, és azt, meddig használhatod fel.",
+  "0509": "Az Ügyfélkapu+ az állami online ügyintézés kétlépcsős azonosítása: a felhasználónév és a jelszó mellé egy hitelesítő alkalmazás által generált, egyszer használatos kódot is meg kell adnod.\n\n2025. január 16-án megszűnt a régi, csak jelszavas Ügyfélkapu, ezért azóta a NAV online felületeire (például az e-SZJA-ba és az Ügyfélportálra) is csak Ügyfélkapu+-szal vagy a Digitális Állampolgár (DÁP) mobilalkalmazással léphetsz be. Ha volt régi Ügyfélkapud, az Ügyfélkapu+-t online magad kapcsolhatod be; ha még sosem regisztráltál, a regisztrációt személyesen, például kormányablakban kezdheted el, vagy a DÁP alkalmazást választhatod. Ezzel nézheted meg és fogadhatod el például az szja-bevallási tervezetedet, és intézheted papír nélkül a NAV-os ügyeidet. A belépési módok szabályai változhatnak, az aktuális lépéseket a kormányablakok és a NAV oldalán ellenőrizd.\n\nTelepíts egy hitelesítő alkalmazást a telefonodra, és kapcsold be az Ügyfélkapu+-t, mielőtt legközelebb a NAV-hoz kell belépned.",
+  "0511": "A pénzöszvér az, aki a saját bankszámláját – akár tudtán kívül – bűnözők rendelkezésére bocsátja, hogy azon keresztül csalásból vagy más bűncselekményből származó pénzt mozgassanak.\n\nGyakran álláshirdetéssel vagy könnyű pénzt ígérő ajánlattal toboroznak: azt kérik, hogy a számládra érkező összeget utald tovább, vedd fel készpénzben, vagy add át a bankkártyádat és a netbanki belépésedet. Ez pénzmosásban való részvételnek minősülhet, ezért büntetőeljárás indulhat ellened akkor is, ha azt ígérik, hogy nincs semmi kockázat. A károsultak a pénzüket tőled is követelhetik, a bank pedig megszüntetheti a számládat.\n\nA banki adataidat és a kártyádat soha ne add át másnak, és ne fogadj idegen pénzt azért, hogy továbbutald. A pénzügyi csalásokról szóló aktuális figyelmeztetéseket az MNB honlapján találod.\n\nHa már átadtad a számládat vagy az adataidat, azonnal hívd a bankodat, tiltasd le a hozzáféréseket, és tegyél bejelentést a rendőrségen.",
+  "0512": "Az egészségpénztár önkéntes kölcsönös pénztár: a befizetéseidből fizetheted például a gyógyszereket, a szemüveget, a fogászati és más egészségügyi szolgáltatásokat, a befizetéseid után pedig adó-visszatérítést kérhetsz.\n\nA befizetéseid 20%-át igényelheted vissza az szja-bevallásodban tett rendelkező nyilatkozattal, de legfeljebb évi 150 000 forintot, és ez a keret közös az önkéntes nyugdíjpénztári visszatérítéssel. A visszatérítést a NAV nem neked fizeti ki, hanem a pénztári számládra utalja. Csak annyit kaphatsz vissza, amennyi szja-d az adott évben keletkezett: ha 25 év alatti vagy, és a jövedelmed a kedvezmény miatt adómentes, nincs miből visszatéríteni. A keretek 2026-os értékek, és változhatnak.\n\nA pontos szabályokat a NAV tájékoztatójában és a pénztárad oldalán ellenőrizd.\n\nMielőtt belépsz, nézd meg a pénztár díjait, és számold ki, mennyit kapnál vissza a saját szja-dból.",
+  "0513": "Ha magyar állampolgár vagy, a TAJ-számot már születésedkor megkaptad, akkor is, ha a kártyát nem találod; ilyenkor elég a kártyát pótolnod.\n\nA TAJ-kártyát bármelyik kormányablakban vagy kormányhivatalban igényelheted, és elektronikusan is intézheted. Ha még soha nem volt TAJ-kártyád, az első kiállítás ingyenes; elvesztés vagy rongálódás miatti pótlásért általában díjat kell fizetni. Az igényléshez vidd magaddal a személyi igazolványodat vagy az útleveledet és a lakcímkártyádat.\n\nHa nem vagy magyar állampolgár, és például itteni munkaviszony vagy tanulmányok miatt leszel jogosult egészségügyi ellátásra, a TAJ-számot a kormányhivatalnál kérheted; a szükséges igazolások a jogviszonyodtól függnek. Az ügyintézés részletei változhatnak, ezért a NEAK és a kormányablakok tájékoztatóját nézd meg.\n\nNézd meg, megvan-e a TAJ-kártyád, és ha nincs, foglalj időpontot egy kormányablakba a pótláshoz.",
+  "0514": "Nincs egyetlen jó összeg: az induláshoz általában az első havi lakbérre, a kaucióra, a költözés és az alapvető berendezés költségére, valamint néhány havi tartalékra van szükség, a havi kiadásaidat pedig a jövedelmednek tartósan fedeznie kell.\n\nSzámold össze külön az egyszeri és a havi tételeket:\n- egyszeri: kaució, első havi lakbér, költözés, ágynemű, konyhai alapok, esetleg ingóságbiztosítás;\n- havi: lakbér, rezsi, közös költség (ha te fizeted), internet, élelmiszer, közlekedés.\n\nA tervezéshez a nettó jövedelmedből indulj ki. Ha 25 év alatti vagy, a kedvezmény miatt havi bruttó 715 765 forintig nem vonnak le szja-t, így többet viszel haza; ez 2026-os érték, és változhat, a részleteiről a NAV tájékoztat. Úgy tervezz, hogy a lakhatás mellett is maradjon pénz megtakarításra, és legyen tartalékod arra az esetre, ha kiesik egy havi bevétel.\n\nÍrd össze a választott környék valós albérletárai alapján a havi költségvetésedet, mielőtt lakást kezdesz keresni.",
+  "0515": "A bérjegyzéket a bruttó bértől a nettó felé olvasd: előbb azt nézd meg, mi adja a bruttót, aztán azt, mit vontak le belőle.\n\n1. Bruttó elemek: alapbér, pótlékok (például éjszakai munka vagy túlóra után), prémium, valamint hogy hány ledolgozott és hány szabadnapért kaptál fizetést.\n2. Levonások: 15% személyi jövedelemadó és 18,5% társadalombiztosítási járulék. Ha 25 év alatti vagy, havi bruttó 715 765 forintig nem vonnak le szja-t, a járulékot viszont igen.\n3. Kedvezmények: például a családi kedvezmény vagy az első házasok kedvezménye csökkentheti a levont adót.\n4. Nettó: ennyit utalnak a számládra. A teljes munkaidős minimálbér nettója 2026-ban 214 662 forint, 25 év alatt 263 082 forint.\n\nA munkáltató által fizetett szociális hozzájárulási adó is szerepelhet a bérjegyzéken, de az nem a te béredből megy le. A százalékok és a határok 2026-os értékek, és változhatnak; a szabályokat a NAV tájékoztatóiban ellenőrizheted.\n\nVedd elő a legutóbbi bérjegyzékedet, és ellenőrizd, hogy a nettó összeg egyezik-e a számládra érkezett összeggel.",
+  "0516": "Azonnal tiltasd le a kártyát a bankod alkalmazásában vagy telefonos ügyfélszolgálatán, és jelentsd be, hogy a fizetést nem te indítottad.\n\nA bejelentés előtt történt jogosulatlan fizetésekből jogszabály szerint legfeljebb 45 000 forint kár terhelhet téged; ennél többet csak akkor, ha szándékosan vagy súlyosan gondatlanul jártál el, például egy csalónak megadtad a kártyaadataidat vagy a jóváhagyó kódot. A bejelentés után történt jogosulatlan terhelésekért már a bank felel. A banknak a panaszodra általában 15 munkanapon belül kell válaszolnia, kivételesen 35 munkanapon belül.\n\n- Tiltsd le a kártyát, és kérj újat.\n- Tegyél írásos panaszt a banknál, és őrizd meg a bejelentés számát.\n- Ha csalás történt, tegyél feljelentést a rendőrségen.\n- Ha a bank elutasítja a panaszt, a Pénzügyi Békéltető Testülethez fordulhatsz; a jogaidról az MNB oldalán olvashatsz.\n\nAz összegek és a határidők változhatnak, ezért a bankod és az MNB tájékoztatóját is nézd meg.\n\nMentsd el most a bankod kártyatiltási telefonszámát a telefonodba, hogy baj esetén azonnal hívhasd.",
+  "0517": "A diákigazolványra való jogosultságod lejárta után még 45 napig ingyen jár az egészségügyi ellátás; utána, ha addig nem helyezkedsz el, nem tanulsz tovább, és más jogcímen sem vagy jogosult, egészségügyi szolgáltatási járulékot kell fizetned.\n\nA diákigazolvány a tanulmányaid befejezése után még egy ideig érvényes (nyári befejezésnél általában október 31-ig), és a 45 nap ettől számít. A járulék 2026-ban havi 12 300 forint (napi 410 forint), és a tárgyhónapot követő hónap 12-éig kell befizetni a NAV-nak. Nem kell fizetned, ha közben munkaviszonyba lépsz, továbbtanulsz, vagy más jogcímen jogosult vagy az ellátásra. Ha nem fizetsz, tartozás halmozódik fel, amelyet a NAV behajthat. Az összeg évente változik.\n\nAz aktuális szabályokat a NAV „Orvosi ellátás és diákigazolvány\" című tájékoztatójában találod.\n\nA 45 nap lejárta előtt nézd meg az EgészségAblak alkalmazásban a TB-lámpádat, és ha piros lesz, rendezd a jogviszonyodat, vagy kezdd el fizetni a járulékot.",
+  "0519": "Nem kötelező: egy félévre a magyar számlád és bankkártyád is elég lehet, egy helyi számla inkább kényelmi kérdés.\n\nHa a magyar számlád forintos, minden külföldi kártyás fizetésnél és utalásnál devizaváltás történik, aminek költsége lehet; ezt csökkentheted egy devizaszámlával vagy devizakártyával. Helyi számla akkor jöhet jól, ha a szállásod vagy a helyi szolgáltatók helyi számlát kérnek, vagy ha ott kapsz fizetést. Számlanyitáskor a bank elkérheti a lakcímed és az adóügyi illetőséged igazolását.\n\nHa a külföldi számládon kamatot kapsz, azt Magyarországon is be kell vallanod; a külföldi kamat adózásáról a NAV tájékoztat. A díjak és a szabályok változhatnak, ezért a fogadó bank díjjegyzékét és a NAV tájékoztatóját is nézd meg.\n\nHasonlítsd össze, mennyibe kerülne egy hónap tipikus kiadása a magyar kártyáddal és egy helyi számlával, és ez alapján dönts.",
+  "0521": "Az átalányadózás az egyéni vállalkozók egyszerűsített adózási módja: a költségeidet nem kell számlákkal igazolnod, hanem a bevételedből egy törvényben rögzített költséghányadot vonsz le, és a maradék a jövedelmed.\n\n2026-ban az általános költséghányad 45%, egyes tevékenységeknél 80% vagy 90%. A jövedelemből az éves minimálbér felének megfelelő rész (2026-ban 1 936 800 forint) szja-mentes, e fölött 15% szja-t fizetsz. Emellett 18,5% társadalombiztosítási járulékot és 13% szociális hozzájárulási adót is fizetned kell; ezeknek főállású vállalkozóként minimális alapjuk is van. Átalányadózó csak akkor lehetsz, ha az éves bevételed nem lépi túl a 2026-os 38 736 000 forintos határt.\n\nAkkor érheti meg, ha a valós költségeid kisebbek a költséghányadnál, például szellemi munkánál vagy mellékállású vállalkozásnál, és egyszerű adminisztrációt szeretnél. A számok 2026-os értékek, és változhatnak; a részleteket a NAV átalányadózásról szóló információs füzetében találod. Egyedi helyzetben kérj tanácsot könyvelőtől.\n\nSzámold ki a várható éves bevételeddel, mennyi adó és járulék jönne ki átalányadózással, és vesd össze más adózási módokkal.",
+  "0522": "Az alapszámla olyan forint fizetési számla, amelyet a bank kedvezményes díjért köteles megnyitni annak, akinek nincs más forint fizetési számlája Magyarországon.\n\nA számlához tartoznak az alapvető szolgáltatások: befizetés, készpénzfelvétel, átutalás, beszedés és bankkártyás fizetés. A havi díja 2026-ban legfeljebb 1 454 forint lehet (az előző év végi minimálbér 0,5%-a), és ez a keret évente változik. A havi két, összesen 300 000 forintig díjmentes készpénzfelvétel alapszámlánál külön nyilatkozat nélkül is jár. Ha már van forint fizetési számlád valamelyik banknál, alapszámlára nem vagy jogosult, de a meglévő számládon is érdemes ellenőrizni, mennyit fizetsz.\n\nAz alapszámla szabályairól és a fogyasztói jogaidról az MNB oldalán tájékozódhatsz.\n\nHa még nincs bankszámlád, kérj alapszámla-ajánlatot két-három banktól, és vesd össze a díjakat.",
+  "0526": "A kaució összegét magánbérlésnél jellemzően a bérbeadó és a bérlő állapodnak meg, ezért a szerződésben rögzítsétek az összeget, azt, hogy mire használható fel, és mikor kapod vissza.\n\nA kaució biztosíték: a bérbeadó a szerződés megszűnésekor levonhatja belőle az elmaradt lakbért, a ki nem fizetett rezsit és a rendeltetésszerű használatot meghaladó károk javítási költségét, a fennmaradó részt pedig vissza kell adnia. A szokásos elhasználódás, például a falak kisebb kopása, nem kár. A kauciót lehetőleg utald, vagy kérj róla aláírt átvételi elismervényt.\n\nHa a bérbeadó indokolatlanul nem fizeti vissza, előbb írásban szólítsd fel; ha ez nem segít, közjegyzőnél fizetési meghagyást kezdeményezhetsz, vagy bírósághoz fordulhatsz. Ha bizonytalan vagy, kérj tanácsot jogásztól.\n\nBeköltözéskor készítsetek fotókkal és mérőóra-állásokkal kiegészített átadás-átvételi jegyzőkönyvet, mert kiköltözéskor ez dönti el, mit lehet levonni.",
+  "0530": "Nem: a szüleidtől kapott pénzajándék után sem ajándékozási illetéket, sem szja-t nem kell fizetned, akármekkora az összeg.\n\nAz egyenes ági rokonok (szülők, nagyszülők, gyerekek) közötti ajándékozás illetékmentes, és a magánszemélytől kapott ajándék nem számít szja-köteles jövedelemnek. Ugyanez a mentesség jár a testvérek és a házastársak között is. Ha viszont nem rokontól, például egy baráttól kapsz 150 000 forintot meghaladó pénzajándékot, az már illetékköteles lehet, és be kell jelenteni a NAV-nál.\n\nNagyobb összegnél érdemes egy rövid ajándékozási szerződést írni, vagy legalább banki utalással, egyértelmű közleménnyel kapni a pénzt, mert később, például lakásvásárlásnál vagy hitelfelvételnél, igazolnod kellhet, honnan van. Az illetékszabályok változhatnak, az aktuális részleteket a NAV illetékekről szóló tájékoztatójában ellenőrizd.\n\nHa nagyobb összeget kapsz, kérd, hogy a szüleid utalással küldjék, a közleményben az „ajándék\" szóval.",
+  "0531": "Egy használt autónál évente legalább a kötelező gépjármű-felelősségbiztosítással és a gépjárműadóval, időszakonként a műszaki vizsgával kell számolnod, mellettük pedig az üzemanyaggal, a szervizzel és a javításokkal.\n\n- Kötelező biztosítás: a díjat a biztosító határozza meg, többek között a lakóhelyed, az életkorod, a bonus-malus besorolásod és az autó teljesítménye alapján; kezdő, fiatal sofőrként jellemzően drágább.\n- Gépjárműadó: a NAV állapítja meg és határozatban írja elő; az autó kilowattban mért teljesítményétől és korától függ. 2026-ban például a gyártási évet követő 8–11. évben 250 Ft/kW, a 16. évtől 150 Ft/kW.\n- Műszaki vizsga: idősebb személyautónál általában kétévente kell.\n- Üzemanyag, olajcsere, gumik, alkatrészek: egy idősebb autónál a javításokra érdemes havonta félretenni.\n\nVásárláskor egyszeri költség az átírás és a vagyonszerzési illeték, amely szintén a teljesítménytől és a kortól függ. Az adómértékek évente változnak, az aktuálisakat a NAV gépjárműadó-tájékoztatójában és -kalkulátorában találod.\n\nVásárlás előtt számold ki a kiszemelt autó gépjárműadóját a NAV kalkulátorával, és kérj ajánlatot a kötelező biztosításra.",
+  "0533": "A szavatosság minden vásárlásnál törvény alapján jár, a jótállás pedig egyes termékeknél kötelező, máskor az eladó vagy a gyártó önként vállalja; a fő különbség a határidőben és abban van, kinek kell bizonyítania.\n\nKellékszavatosság: vállalkozástól vett terméknél 2 évig érvényesítheted a hibát az eladóval szemben. Az első évben a vállalkozásnak kell bizonyítania, hogy a hiba vásárláskor még nem volt meg; utána neked kell bizonyítanod, hogy már megvolt.\n\nJótállás: a jogszabályban felsorolt tartós fogyasztási cikkeknél (például háztartási gépeknél, műszaki cikkeknél) kötelező; 10 000 és 250 000 forint közötti ár esetén 2 év, 250 000 forint felett 3 év. A jótállás ideje alatt a vállalkozásnak kell bizonyítania, hogy a hibát te okoztad. 2026 márciusától jótállási jegyet csak 100 000 forint feletti termékhez kötelező adni.\n\nA határidők változhatnak; a részleteket a fogyasztóvédelmi hatóság és a békéltető testületek tájékoztatóiban találod.\n\nFotózd le vagy mentsd el minden nagyobb vásárlás számláját, mert a jogaidat ezzel tudod igazolni.",
+  "0534": "Nem kötelező, de érdemes: egy rövid, aláírt kölcsönszerződés később sok vitát megelőz, és igazolja, honnan van a pénzed.\n\nAdózási oka nincs: ha a szüleid ajándékba adnák a pénzt, az is illeték- és adómentes lenne, a kamatmentes családi kölcsön pedig általában nem jár adóteendővel. A papír azért hasznos, mert\n- egyértelművé teszi, hogy kölcsönről és nem ajándékról van szó, ami a családon belül, például testvérek között vagy egy későbbi öröklésnél, számíthat;\n- lakásvásárlásnál vagy hitelfelvételnél a bank kérheti, hogy igazold a saját erő eredetét.\n\nRögzítsétek benne az összeget, az átadás módját és idejét, a visszafizetés ütemezését, és azt, hogy kamatmentes-e. A pénzt lehetőleg utalással kapd, a közleményben „kölcsön\" megjelöléssel. A családi pénzmozgások adózásáról a NAV tájékoztat.\n\nÍrjatok egy egyoldalas szerződést dátummal és mindkét fél aláírásával, mielőtt a pénz átkerül hozzád.",
+  "0537": "A legegyszerűbben az EgészségAblak mobilalkalmazásban nézheted meg: a TB-lámpa zölden vagy pirosan mutatja, hogy a nyilvántartás szerint jogosult vagy-e egészségügyi szolgáltatásra.\n\nAz orvosi rendelőkben és a kórházakban is ezt az online nyilvántartást látják, amikor a TAJ-számod alapján ellenőrzik a jogosultságodat. Ha a lámpa piros, az általában azt jelzi, hogy nincs olyan jogcímed, például munkaviszony, hallgatói jogviszony vagy egészségügyi szolgáltatási járulék fizetése, amely alapján az ellátás jár. Sürgős esetben ilyenkor is ellátnak, de érdemes minél előbb rendezni a helyzetet, mert a rendezetlen időszakra tartozásod keletkezhet.\n\nHa szerinted tévesen piros, kérdezd meg a munkáltatódat vagy az egyetemedet, bejelentettek-e, és kérj tájékoztatást a kormányablakban vagy a NEAK-nál.\n\nNyisd meg most az EgészségAblak alkalmazást, és nézd meg, milyen színű a TB-lámpád."
+ },
+ "ops": [
+  [
+   "sub",
+   "0501",
+   "Az Európai Egészségbiztosítási Kártya igazolja a magyar állampolgárok jogosultságát az állami egészségügyi ellátásra más uniós tagállamokban ideiglenes tartózkodás esetén.",
+   "Az Európai Egészségbiztosítási Kártya azt igazolja, hogy magyarországi biztosítottként jogosult vagy a szükségessé váló állami egészségügyi ellátásra, ha ideiglenesen egy másik uniós tagállamban, Izlandon, Liechtensteinben, Norvégiában vagy Svájcban tartózkodsz."
+  ],
+  [
+   "sub",
+   "0501",
+   "ugyanazokért az ingyenes vagy kedvezményes orvosi szolgáltatásokért jársz, mint a helyi lakosok,",
+   "ugyanolyan feltételekkel kapsz ellátást, mint az adott ország biztosítottjai,"
+  ],
+  [
+   "sub",
+   "0501",
+   "legegyszerűbben online intézheted a Nemzeti Egészségbiztosítási Alapkezelő (NEAK) hivatalos felületén, de személyesen is benyújthatod a kérelmet bármelyik kormányablakban.",
+   "a kártyát a kormányhivatal, a kormányablak és a Nemzeti Egészségbiztosítási Alapkezelő (NEAK) adja ki; az igénylőlapot személyesen vagy elektronikusan is benyújthatod."
+  ],
+  [
+   "sub",
+   "0501",
+   "Látogass el a NEAK weboldalára még ma, és indítsd el az online igénylést a jövőbeli utazásod előtt.",
+   "Nézd meg, megvan-e és érvényes-e a kártyád, és ha nincs, igényeld meg jóval az utazásod előtt."
+  ],
+  [
+   "sub",
+   "0503",
+   "A kötelező biztosítás minden magyar rendszámú járműre törvényileg előírt,",
+   "A kötelező biztosítást minden forgalomban lévő, magyar rendszámú gépjárműre meg kell kötni,"
+  ],
+  [
+   "sub",
+   "0503",
+   "A pontos szabályozást és a biztosítókra vonatkozó fogyasztóvédelmi tudnivalókat a Pénzügyi Békéltető Testület honlapján vagy a Felügyeleti Hatóság kiadványaiban ellenőrizheted részletesen.",
+   "A biztosítókat a Magyar Nemzeti Bank felügyeli; a biztosítási alapfogalmakról és a panaszkezelésről az MNB fogyasztóvédelmi oldalain tájékozódhatsz."
+  ],
+  [
+   "sub",
+   "0505",
+   "hanem az adott egyetem vagy főiskola saját szabályzata alapján határozzák meg,",
+   "hanem az adott egyetem vagy főiskola saját szabályzata (jellemzően a térítési és juttatási szabályzat) alapján, a jogszabályi keretek között határozzák meg,"
+  ],
+  [
+   "sub",
+   "0505",
+   "a fogyasztói jogaid védelmében a Fogyasztóvédelmi Hatósághoz fordulhatsz panasszal.",
+   "először a kollégium vezetőségéhez vagy a hallgatói önkormányzathoz fordulj, ezután az egyetem hallgatói jogorvoslati eljárását veheted igénybe."
+  ],
+  [
+   "sub",
+   "0505",
+   "megtudd a rádb vonatkozó",
+   "megtudd a rád vonatkozó"
+  ],
+  [
+   "del",
+   "0510",
+   "Mire figyeljek, ha pénzt kölcsönzök egy barátomnak?"
+  ],
+  [
+   "sub",
+   "0510",
+   "A magyar jog szerint a kölcsönszerződésben rögzíteni kell a visszafizetés határidejét, módját és az esetleges részletfizetés ütemezését.",
+   "A szerződésben érdemes rögzíteni az összeget, a visszafizetés határidejét, módját és az esetleges részletek ütemezését."
+  ],
+  [
+   "sub",
+   "0510",
+   "Ha kamatot számolsz fel, az jövedelemnek minősül, így a kamatbevétel után SZJA fizetési kötelezettséged merülhet fel. Kamatmentes kölcsön esetén nincs adófizetési kötelezettség.",
+   "Ha kamatot kérsz, az a te adóköteles jövedelmed lehet; a kamatmentes baráti kölcsön általában nem jár adóteendővel. Csak akkora összeget adj kölcsön, amelynek az elvesztését el tudod viselni."
+  ],
+  [
+   "sub",
+   "0518",
+   "Magyar állampolgárként az Európai Egészségbiztosítási Kártyád (EEK) jogosulttá tesz",
+   "Magyarországi biztosítottként az Európai Egészségbiztosítási Kártyád jogosulttá tesz"
+  ],
+  [
+   "sub",
+   "0518",
+   "A kártya csak az adott ország lakóinak járó, szükségszerű ellátásokat biztosítja, így az esetleges hazaszállítás, a poggyászkárok vagy a balesetből eredő extra kiadások nem tartoznak a hatáskörébe.",
+   "A kártya csak a szükségessé váló állami ellátást fedezi, az adott ország biztosítottjaival azonos feltételekkel, így a magánellátás, a mentés (például a hegyi mentés), a hazaszállítás és a poggyászkár nem tartozik bele."
+  ],
+  [
+   "sub",
+   "0518",
+   "Emellett egyes országokban az állami ellátásért helyben fizetendő térítési díjat is neked kell megfizetned, amit később nehéz lehet visszaigényelni.",
+   "Ahol a helyiek is fizetnek önrészt az állami ellátásért, ott neked is ki kell fizetned."
+  ],
+  [
+   "sub",
+   "0518",
+   "a NEAK ügyfélszolgálatán vagy online felületén,",
+   "a kormányablakban, a kormányhivatalnál vagy a NEAK-nál,"
+  ],
+  [
+   "sub",
+   "0520",
+   "Igen, kaphatsz lakhatási támogatást albérlethez, ha",
+   "Kaphatsz lakhatási támogatást albérlethez, ha"
+  ],
+  [
+   "sub",
+   "0520",
+   "ne kapjál kollégiumi férőhelyet",
+   "ne kapj kollégiumi férőhelyet"
+  ],
+  [
+   "sub",
+   "0520",
+   "valamint bizonyos tanulmányi átlag elérése is.",
+   "egyes helyeken pedig bizonyos tanulmányi átlag is."
+  ],
+  [
+   "sub",
+   "0520",
+   "A havi összeg és a támogatás időtartama változó, de létezik olyan konstrukció, amely tíz hónapon át nyújt segítséget a bérleti díj fizetésében.",
+   "A havi összeg és a támogatás időtartama intézményenként és pályázatonként eltér."
+  ],
+  [
+   "sub",
+   "0520",
+   "az adott felsőoktatási intézmény Hallgatói Szolgáltatási Központjának vagy az Egyetemi Hallgatói Önkormányzatának honlapján ellenőrizd.",
+   "az egyetemed hallgatói ügyekkel foglalkozó irodájánál vagy a hallgatói önkormányzatnál (HÖK) ellenőrizd; az önkormányzati támogatásokról a lakóhelyed önkormányzata tájékoztat."
+  ],
+  [
+   "del",
+   "0523",
+   "Mit tegyek, ha rossz számlaszámra utaltam pénzt?"
+  ],
+  [
+   "sub",
+   "0523",
+   "Ha a megadott számlaszám egyáltalán nem létezik, a rendszer automatikusan visszautalja a pénzt.",
+   "Ha a megadott számlaszám nem létezik, az utalás általában nem teljesül, vagy a pénz visszaérkezik."
+  ],
+  [
+   "sub",
+   "0523",
+   "Kerüld az ismeretlen ígéretekkel közeledőket, akik csalásként segítséget ajánlanak.",
+   "Ha valaki pénzért ajánlja, hogy visszaszerzi az összeget, az gyakran újabb csalás."
+  ],
+  [
+   "sub",
+   "0523",
+   "Az eljárás pontos határidejéről és díjáról a saját bankszerződésedben tájékozódhatsz.",
+   "A visszahívási kérelem díjáról a bankod hirdetménye tájékoztat."
+  ],
+  [
+   "sub",
+   "0524",
+   "telefonszámra, e-mailre vagy adószámra utalj",
+   "telefonszámra, e-mail-címre vagy adóazonosító jelre (cégeknél adószámra) utalj"
+  ],
+  [
+   "sub",
+   "0524",
+   "így a pénz napközben, akár hétvégén is azonnal megérkezik a címzetthez, feltéve hogy mindkét fél bankja részt vesz a rendszerben.",
+   "így a pénz a nap bármely szakában, hétvégén is másodpercek alatt megérkezik a címzetthez."
+  ],
+  [
+   "ins",
+   "0524",
+   "ezért ezeket a részleteket mindig a saját pénzintézetednél kell ellenőrizned.",
+   "Az azonnali fizetési rendszerről az MNB oldalán is olvashatsz."
+  ],
+  [
+   "del",
+   "0525",
+   "Hogyan osszuk el igazságosan a rezsit, ha többen lakunk egy albérletben?"
+  ],
+  [
+   "sub",
+   "0525",
+   "Ha valaki nem fizet, az közös kockázatot jelent a tulajdonos felé.",
+   "Ha valaki nem fizeti a részét, a bérbeadó felé a többieknek kell pótolniuk, ezért erre is legyen közös szabály."
+  ],
+  [
+   "sub",
+   "0525",
+   "A bérlői jogokról és a vitás számlázásról a Fogyasztóvédelmi Hatóság, az adózási szabályokról pedig a NAV ad hivatalos tájékoztatást.",
+   "Ha a szolgáltató számlájával van gond, előbb a szolgáltatónál tegyetek panaszt; az adózási kérdésekről a NAV tájékoztat."
+  ],
+  [
+   "sub",
+   "0527",
+   "A magyar szabályok szerint az iskolai tanulmányok folytatásához kapott ösztöndíjak nem képezik az adóalap részét, így ezek után nem kell szja-t fizetned, és bevallani sem szükséges őket.",
+   "A NAV tájékoztatása szerint a nappali, részidős vagy távoktatásos képzésben tanuló hallgató ösztöndíja adómentes, így utána nem kell szja-t fizetned, és bevallanod sem kell."
+  ],
+  [
+   "del",
+   "0527",
+   "Unió Bírósága kimondta"
+  ],
+  [
+   "sub",
+   "0527",
+   "Ugyanakkor érdemes megkülönböztetni a tiszta mobilitási támogatást a szakmai gyakorlatért kapott külön juttatásoktól, mivel az utóbbiak már adó- és járulékkötelezettséget keletkeztethetnek.",
+   "Más a helyzet, ha szakmai gyakorlat alatt a fogadó cégtől munkabért vagy más díjazást kapsz: az már adóköteles lehet, akár a fogadó országban is."
+  ],
+  [
+   "sub",
+   "0527",
+   "Mivel a fogadó ország szabályai eltérhetnek, külföldön is utánajárás szükséges a helyi előírásoknak.",
+   "A szabályok változhatnak, és a fogadó ország előírásairól is érdemes tájékozódnod."
+  ],
+  [
+   "sub",
+   "0527",
+   "vagy a kormányablak ügyintézőit keresd fel.",
+   "vagy ügyfélszolgálatát keresd."
+  ],
+  [
+   "ins",
+   "0528",
+   "és nem kell megindokolnod, miért kéred a visszaküldést.",
+   "Kivétel például a személyre szabott termék, a gyorsan romló áru, valamint a lezárt csomagolású higiéniai termék vagy szoftver, ha felbontottad."
+  ],
+  [
+   "sub",
+   "0528",
+   "A kereskedőnek visszafizetnie a vételárat, bár a közvetlen visszaküldési költséget gyakran neked kell állnod, ha ezt előre jelezték.",
+   "A kereskedőnek az elállásod közlésétől számított 14 napon belül vissza kell fizetnie a kifizetett összeget, a szokásos szállítási díjjal együtt; a visszaküldés közvetlen költsége viszont téged terhel, ha erről előre tájékoztattak."
+  ],
+  [
+   "sub",
+   "0528",
+   "akkor a Fogyasztóvédelmi Hatóságot keresheted fel panasszal vagy információért.",
+   "a fogyasztóvédelmi hatósághoz vagy a békéltető testülethez fordulhatsz."
+  ],
+  [
+   "del",
+   "0529",
+   "Megéri albérlőként saját ingóságbiztosítást kötni?"
+  ],
+  [
+   "del",
+   "0529",
+   "A magyar szabályozás szerint a biztosítási szerződések tartalmát egyénileg kell egyeztetni"
+  ],
+  [
+   "sub",
+   "0529",
+   "Emellett a felelősségbiztosítási elem beépítése is hasznos,",
+   "Hasznos a felelősségbiztosítási elem is,"
+  ],
+  [
+   "del",
+   "0532",
+   "Hogyan kezeljem a pénzemet egy Erasmus-félév alatt?"
+  ],
+  [
+   "sub",
+   "0532",
+   "Magyar lakosként, ha ideiglenesen mész külföldre tanulni, általában megőrzöd az itteni adórezidenciát, így a NAV felé kell kezelni a státuszodat.",
+   "Egy félév alatt általában Magyarországon maradsz adóügyi illetőségű, így a magyar adószabályok vonatkoznak rád."
+  ],
+  [
+   "sub",
+   "0532",
+   "A magyar betétbiztosítás továbbra is védi az itthoni megtakarításaidat.",
+   "Az itthoni betéteidet továbbra is védi az OBA betétbiztosítása, bankonként és személyenként 100 000 euróig."
+  ],
+  [
+   "sub",
+   "0535",
+   "Ha legalább 45 napig voltál biztosítva,",
+   "Ha a megszűnt jogosultságod megszakítás nélkül legalább 45 napig fennállt,"
+  ],
+  [
+   "ins",
+   "0535",
+   "a biztosításban töltött napok számával egyezik meg.",
+   "Diákoknál a 45 nap a diákigazolványra való jogosultság lejártától számít."
+  ],
+  [
+   "sub",
+   "0535",
+   "tört hónapra pedig napi 410 forint.",
+   "tört hónapra pedig napi 410 forint; az összeg évente változik."
+  ],
+  [
+   "sub",
+   "0535",
+   "biztosítási idődtól",
+   "biztosítási idődtől"
+  ],
+  [
+   "sub",
+   "0518",
+   "A magánutasbiztosítások ezeket",
+   "Az utasbiztosítások ezeket"
+  ],
+  [
+   "sub",
+   "0536",
+   "Az ilyen hívások szinte mindig csalók,",
+   "Az ilyen hívások mögött szinte mindig csalók állnak,"
+  ],
+  [
+   "sub",
+   "0536",
+   "A Pénzügyi Békéltető Testület és a Fogyasztóvédelmi Hatóság is folyamatosan figyelmeztet ezekre a módszerekre, és segít a panaszkezelésben, ha már áldozattá váltál.",
+   "Az MNB és a bankok rendszeresen figyelmeztetnek ezekre a módszerekre; ha már áldozattá váltál, a bankod és a rendőrség tud segíteni."
+  ],
+  [
+   "sub",
+   "0536",
+   "Ne dőlj be a sürgetésnek vagy a fenyegetésnek, a hivatalos ügyintézés mindig írásban vagy személyes megjelenéssel történik.",
+   "Ne dőlj be a sürgetésnek vagy a fenyegetésnek: a csalók szándékosan siettetnek, hogy ne legyen időd ellenőrizni."
+  ]
+ ],
+ "sources": {
+  "0501": "https://kormanyhivatalok.hu/sites/default/files/2024-04/europai-egeszsegbiztositasi-kartya_tajekoztatas_0.pdf",
+  "0502": "https://net.jogtar.hu/lakas-tv",
+  "0504": "https://nav.gov.hu/ugyfeliranytu/valaszol-a-nav/utastajekoztato/keszpenz-bejelentese",
+  "0506": "https://nav.gov.hu/Elethelyzetek-adozasa/munka/Az-egyszerusitett-foglalkoztatas ; https://nav.gov.hu/print/ado/egyebkot/Az_egyszerusitett_foglalkoztatas_2026-os_valtozasai ; https://adozona.hu/munkajog/Ev_kozben_is_megszakadhat_az_egyszerusitett_ANY4WW",
+  "0508": "https://www.otpbank.hu/portal/hu/Hirek/SZEP-kartya-egy-zseb ; https://infostart.hu/belfold/2024/12/05/ujabb-lehetoseg-nyilik-a-szep-kartyan",
+  "0509": "https://kormanyhivatalok.hu/hirek/az-ugyfelkapu-bejelentkezesi-mod-2025-januar-16-tol-megszunik ; https://telex.hu/g7/kozelet/2025/01/08/zarul-az-ugyfelkapu-kitor-a-kaosz",
+  "0513": "https://njt.jog.gov.hu/jogszabaly/1996-20-00-00 ; https://www.penzcentrum.hu/egeszseg/20251204/igy-tortenik-a-taj-kartya-potlasa-itt-a-taj-kartya-igenylolap-szukseges-nyomtatvany-1189799",
+  "0517": "https://nav.gov.hu/Elethelyzetek-adozasa/diakevek/Orvosi-ellatas-es-diakigazolvany",
+  "0518": "https://kormanyhivatalok.hu/sites/default/files/2024-04/europai-egeszsegbiztositasi-kartya_tajekoztatas_0.pdf",
+  "0531": "https://nav.gov.hu/ado/gepjarmuado/az-ado-szamitasa",
+  "0533": "https://europa.eu/youreurope/citizens/consumers/shopping/guarantees-returns/indexamp_hu.htm",
+  "0535": "https://nav.gov.hu/Elethelyzetek-adozasa/diakevek/Orvosi-ellatas-es-diakigazolvany ; https://adozona.hu/tb_jarulekok_nyugdij/Egeszsegugyi_szolgaltatasi_jarulek_fizetese_ZQLI2M"
+ }
+}

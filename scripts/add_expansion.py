@@ -10,6 +10,9 @@ Usage:
   python3 scripts/add_expansion.py --extract run6 <adaption_export.jsonl>
       keep only the rows Adaption generated (no original response) and write
       data/intermediate/<batch>_new_rows.jsonl, numbered from the batch's first id in export order
+  python3 scripts/add_expansion.py --from-view run6 data/intermediate/run6_view_dump.txt
+      the same for a batch read from the app's View tab instead of an export file: the dump holds
+      every row as "@@ROW n | score/max", "Q: prompt", "A:" and the answer text (run 6: all 37 rows)
   python3 scripts/add_expansion.py
       reads data/intermediate/final_after_alignment.jsonl   (264 reviewed rows, from align_review.py)
             data/intermediate/<batch>_new_rows.jsonl        (raw generated rows)
@@ -48,6 +51,24 @@ if len(sys.argv) == 4 and sys.argv[1] == "--extract":
                 "checklist_max": r.get("checklist_max_score"),
             }, ensure_ascii=False) + "\n")
     print("export rows:", len(raw), "| generated rows written:", len(gen))
+    sys.exit(0)
+
+if len(sys.argv) == 4 and sys.argv[1] == "--from-view":
+    import re
+    name, dump = sys.argv[2], sys.argv[3]
+    text = open(dump, encoding="utf-8").read()
+    blocks = re.split(r"^@@ROW (\d+) \| (\d+)/(\d+)\n", text, flags=re.M)[1:]
+    rows = []
+    for i in range(0, len(blocks), 4):
+        n, score, mx, body = int(blocks[i]), int(blocks[i + 1]), int(blocks[i + 2]), blocks[i + 3]
+        q, a = re.match(r"Q: (.*)\nA:\n(.*)", body, flags=re.S).groups()
+        assert n == len(rows) + 1, n
+        rows.append({"id": f"penziranytu-{BATCHES[name]['first_id'] + n - 1:04d}", "prompt": q.strip(),
+                     "completion": a.strip(), "checklist_score": score, "checklist_max": mx})
+    with open(INTER / f"{name}_new_rows.jsonl", "w", encoding="utf-8") as f:
+        for r in rows:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    print("rows written:", len(rows))
     sys.exit(0)
 
 base = [json.loads(l) for l in open(INTER / "final_after_alignment.jsonl", encoding="utf-8")]

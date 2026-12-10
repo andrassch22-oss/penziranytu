@@ -14,10 +14,12 @@
 | Run 4 output (not adopted) | 264 | 4.6 | D | 6.9 | 8 / 160 |
 | Same 264-row file, uploaded again (run-5 input) | 264 | 5 | C | 6.9 | – |
 | Run 5 output (expansion; 19 of 199 new rows kept) | 463 | 4.1 | D | 6.8 | – |
+| 37 new questions without answers (run-6 input) | 37 | 5.0 | C | 12.2 | – |
+| Run 6 output (answers written by Adaption) | 37 | 4.2 | D | 6.8 | 9 / 137 |
 
 \* Adaption's quick evaluation of the curated file before run 2; it rates the same 6.0 as the original seed.
 
-Relative improvement reported by Adaption: run 1 **+6.7%**, run 2 **+13.3%**, run 3 **+18.0%** (not adopted), run 4 **−8.0%** (not adopted), run 5 **−18.0%** (only 19 of its new rows adopted, after review). From the original seed to the last adopted run: **6.0 → 6.8 (+13.3%)**, percentile **7.5 → 15.6**.
+Relative improvement reported by Adaption: run 1 **+6.7%**, run 2 **+13.3%**, run 3 **+18.0%** (not adopted), run 4 **−8.0%** (not adopted), run 5 **−18.0%** (only 19 of its new rows adopted, after review), run 6 **−16.0%** (its "before" value rates questions without answers). From the original seed to the last adopted run: **6.0 → 6.8 (+13.3%)**, percentile **7.5 → 15.6**.
 
 ## Runs 3 and 4
 
@@ -36,6 +38,14 @@ Most frequently failed quality checks (Measure page): "warns that financial or l
 
 We reviewed all 199 new rows and kept 19 (see `data/intermediate/expansion_edits.json` for each decision); the rewritten versions of the 264 existing rows were not adopted.
 
+## Run 6 (answers to targeted questions)
+
+Input: 37 questions written for this project on topics the dataset lacked, uploaded without answers ("I don't have completion"), so Adaption wrote the answers. Recipes: Deduplication, House Special, Hallucination mitigation, Checklist verification; blueprint `adaption/blueprint_run6.md`; length *Detailed*; 1 credit. Result: 37 rows, 5.0 → 4.2 (**−16.0%**), grade C → D, percentile 12.2 → 6.8 (`adaption_quality_run6.jpg`). The "before" score rates the questions alone.
+
+Most frequently failed quality checks (Measure page): "warns that financial or legal rules can change yearly" 15 of 23 applicable assessments; "keeps facts accurate and avoids invented claims" 2 of 12; "prefers factual precision over plausible detail" 4 of 37; "provides enough context" 3 of 35; everything else 1–2. Per-row checklist (View tab): 21 of the 37 answers reached the maximum of their checklist; the lowest were 15 of 20 (rental deposit) and 16 of 20 (Ügyfélkapu+), both answers that our review found wrong.
+
+All 37 rows were kept after review; 22 answers were rewritten and 15 corrected (`data/intermediate/run6_edits.json`).
+
 ## Variance test
 
 The identical 300-row file (the run-3 input) was uploaded three times and evaluated without running any recipe:
@@ -52,4 +62,4 @@ The evaluation shows different average prompt and answer lengths for each upload
 
 Adaption also reports for run 2 (Measure page): easy / medium / hard requirement pass rates 94.9% / 94.1% / 80.6%; nearly half of the pairs pass 95–100% of their quality checks and about one in ten passes less than 80%. The most frequently failed check is "factual accuracy; no fabricated details".
 
-Screenshots: `adaption_eval_before.jpg` (seed), `adaption_quality_run1.jpg`, `adaption_eval_run2_input.jpg`, `adaption_quality_run2.jpg`, `adaption_quality_run3.jpg`, `adaption_variance_test_a.jpg`, `adaption_variance_test_b.jpg`, `adaption_eval_run4_input.jpg`, `adaption_quality_run4.jpg`, `adaption_quality_run4_grade.jpg`, `adaption_eval_run5_input.jpg`, `adaption_quality_run5.jpg`.
+Screenshots: `adaption_eval_before.jpg` (seed), `adaption_quality_run1.jpg`, `adaption_eval_run2_input.jpg`, `adaption_quality_run2.jpg`, `adaption_quality_run3.jpg`, `adaption_variance_test_a.jpg`, `adaption_variance_test_b.jpg`, `adaption_eval_run4_input.jpg`, `adaption_quality_run4.jpg`, `adaption_quality_run4_grade.jpg`, `adaption_eval_run5_input.jpg`, `adaption_quality_run5.jpg`, `adaption_quality_run6.jpg`.
