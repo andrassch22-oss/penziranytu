@@ -16,6 +16,9 @@
 | Run 5 output (expansion; 19 of 199 new rows kept) | 463 | 4.1 | D | 6.8 | – |
 | 37 new questions without answers (run-6 input) | 37 | 5.0 | C | 12.2 | – |
 | Run 6 output (answers written by Adaption) | 37 | 4.2 | D | 6.8 | 9 / 137 |
+| Published file after step 10 (yearly-change notes, country/year in prompts), upload 1 | 320 | 6 | C | 7.5 | 7.6 / 162.6 |
+| Same file, upload 2 | 320 | 6 | C | 8.2 | 9.6 / 161.1 |
+| Same file, upload 3 | 320 | 6 | C | 7.2 | 8.1 / 168.2 |
 
 \* Adaption's quick evaluation of the curated file before run 2; it rates the same 6.0 as the original seed.
 
@@ -46,6 +49,10 @@ Most frequently failed quality checks (Measure page): "warns that financial or l
 
 All 37 rows were kept after review; 22 answers were rewritten and 15 corrected (`data/intermediate/run6_edits.json`).
 
+## Step 10 (no Adaption run)
+
+The published file was evaluated three times after the targeted pass in `scripts/context_pass.py` (yearly-change notes in 313 of 320 answers, Hungary/2026 context in 122 prompts). All three quick evaluations gave **6** (percentile 7.5, 8.2, 7.2). The reviewed files before this pass had scored 5, 6, 5 (300 rows) and 5, 5 (264 rows) in their quick evaluations. The evaluations again report different average prompt and answer lengths for the same file, which confirms that they score a sample of rows.
+
 ## Variance test
 
 The identical 300-row file (the run-3 input) was uploaded three times and evaluated without running any recipe:
@@ -62,4 +69,4 @@ The evaluation shows different average prompt and answer lengths for each upload
 
 Adaption also reports for run 2 (Measure page): easy / medium / hard requirement pass rates 94.9% / 94.1% / 80.6%; nearly half of the pairs pass 95–100% of their quality checks and about one in ten passes less than 80%. The most frequently failed check is "factual accuracy; no fabricated details".
 
-Screenshots: `adaption_eval_before.jpg` (seed), `adaption_quality_run1.jpg`, `adaption_eval_run2_input.jpg`, `adaption_quality_run2.jpg`, `adaption_quality_run3.jpg`, `adaption_variance_test_a.jpg`, `adaption_variance_test_b.jpg`, `adaption_eval_run4_input.jpg`, `adaption_quality_run4.jpg`, `adaption_quality_run4_grade.jpg`, `adaption_eval_run5_input.jpg`, `adaption_quality_run5.jpg`, `adaption_quality_run6.jpg`.
+Screenshots: `adaption_eval_before.jpg` (seed), `adaption_quality_run1.jpg`, `adaption_eval_run2_input.jpg`, `adaption_quality_run2.jpg`, `adaption_quality_run3.jpg`, `adaption_variance_test_a.jpg`, `adaption_variance_test_b.jpg`, `adaption_eval_run4_input.jpg`, `adaption_quality_run4.jpg`, `adaption_quality_run4_grade.jpg`, `adaption_eval_run5_input.jpg`, `adaption_quality_run5.jpg`, `adaption_quality_run6.jpg`, `adaption_eval_v7_a.jpg`, `adaption_eval_v7_b.jpg`, `adaption_eval_v7_c.jpg`.

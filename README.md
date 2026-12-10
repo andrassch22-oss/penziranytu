@@ -11,9 +11,9 @@ Pénziránytű ("money compass") answers everyday money questions **in Hungarian
 | | Original seed | Final dataset |
 |---|---|---|
 | Rows | 99 | 320 |
-| **Adaption quality score (0–10)** | **6.0** | **6.8** after run 2, the last Adaption run we adopted |
+| **Adaption quality score (0–10)** | **6.0** | **6.8** after run 2, the last Adaption run we adopted; the published file: **6, 6, 6** in three separate evaluations |
 | Adaption grade | C | C |
-| Percentile among personal-finance datasets | 7.5 | 15.6 (run 2) |
+| Percentile among personal-finance datasets | 7.5 | 15.6 (run 2); published file 7.2–8.2 |
 | Rows re-read against official sources in the last review | – | 320 (all) |
 | Avg. answer length (words) | 46.7 | 161 |
 | Answers pointing to an official source (NAV, MNB, ÁKK…) | 10% | 80% (83% counting NEAK, government offices and consumer-protection bodies) |
@@ -22,7 +22,7 @@ Pénziránytű ("money compass") answers everyday money questions **in Hungarian
 
 Adaption scores come from Adaption's own data evaluation (screenshots in `eval/`); the last five rows come from our row-by-row review and our own automatic checks (`scripts/own_checks.py`).
 
-**Read the Adaption score with care.** The published file is the run-2 output after two further review passes outside Adaption (rows dropped, prompts shortened, facts corrected), plus the rows of two later runs that passed the same review. Adaption's quick evaluation rates the reviewed file **5 to 6**, and it gave three different results (5, 6, 5) for three uploads of one identical file. Details are under [How stable is Adaption's score?](#how-stable-is-adaptions-score).
+**Read the Adaption score with care.** The published file is the run-2 output after two further review passes outside Adaption (rows dropped, prompts shortened, facts corrected), plus the rows of two later runs that passed the same review. Before step 10, Adaption's quick evaluation rated the reviewed file **5 to 6**, and it gave three different results (5, 6, 5) for three uploads of one identical file. After step 10 (yearly-change notes and country/year context in the prompts) the published file scored **6 in all three of three uploads** (percentile 7.5, 8.2, 7.2). Details are under [How stable is Adaption's score?](#how-stable-is-adaptions-score).
 
 ## The problem and who it is for
 
@@ -132,6 +132,7 @@ No fact was changed in this pass. The standard sentence contains "ellenőrizd", 
 | After run 5 (expansion; 19 of 199 new rows kept) | 463 | 4.1 (−18.0%) | D | 6.8 |
 | 37 new questions without answers (run-6 input) | 37 | 5.0 | C | 12.2 |
 | After run 6 (answers written by Adaption; all reviewed) | 37 | 4.2 (−16.0%) | D | 6.8 |
+| **Published file after step 10, evaluated three times** | 320 | **6 / 6 / 6** | C | 7.5 / 8.2 / 7.2 |
 
 On the run-2 output Adaption reports easy / medium / hard requirement pass rates of 94.9% / 94.1% / 80.6%, and about half of the pairs pass 95–100% of their per-row quality checks. Its most frequently failed check is "factual accuracy; no fabricated details", which matches what we saw when reading the data and is why we added the review passes.
 
@@ -158,7 +159,9 @@ We read this as follows: once the data has been cleaned row by row, another auto
 
 **What improved, in plain terms:** the seed gave short, correct but bare answers. The final answers explain the rule, give a worked example where it helps, say that the figures are 2026 values that can change, name the official place to check, and end with one practical next step. The dataset grew from 99 to 320 questions, covering topics the seed did not (e.g. family tax allowance, CSOK Plusz, home-office allowance, property-purchase duty, the szocho cap on capital income, selling or renting out a flat, switching bank accounts, health insurance after graduation, payslips, renting, consumer rights and common scams), and every row has now been read against official sources.
 
-**What did not reach our target:** we aimed for an Adaption score of 7.5 (grade B). No run got there; the best was 6.8. Adaption's most frequent failed check was factual accuracy, and we chose to fix or remove such rows outside Adaption rather than keep a larger, riskier dataset, even though the score does not reward this.
+**Step 10 helped a little and consistently:** the same file scored 6 in three of three evaluations, where the reviewed files before it (300 and 264 rows) had scored 5 in four of five evaluations (`eval/adaption_eval_v7_a.jpg`, `_b.jpg`, `_c.jpg`). The quick evaluation reports whole numbers only, and a one-point step is the size of its noise, so we read this as a small real gain, not a proof.
+
+**What did not reach our target:** we aimed for an Adaption score of 7.5 (grade B). No run got there; the best was 6.8 (run 2), and the published file scores 6. Adaption's most frequent failed check was factual accuracy, and we chose to fix or remove such rows outside Adaption rather than keep a larger, riskier dataset, even though the score does not reward this.
 
 ## Seed errata
 
