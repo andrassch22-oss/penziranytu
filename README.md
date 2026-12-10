@@ -112,6 +112,9 @@ We checked every answer against official sources and **kept all 37 questions**, 
 
 No fact was changed in this pass. The standard sentence contains "ellenőrizd", so `scripts/own_checks.py` removes it before looking for a closing next step; otherwise it would count as one.
 
+**11. Adaption run 7 on the published file – a 7.3 we did not adopt.** To make the published file trainable with AutoScientist (which only accepts datasets that have been through a run), we ran it through Adaption once more with only *Checklist verification* switched on, no blueprint and no expansion (4 credits). Adaption still rewrote every answer, and its rewrite scored **7.3, grade B, +21.7%** over the published text (6.0), percentile 7.2 → 10.8 (`eval/adaption_quality_final320.jpg`). This is the only time an Adaption output crossed 7.0. We did not adopt it: in the first 100 rows (View tab) the rewritten answers average 459 words against 157, 84 rows contain at least one number of two or more digits that is not in our reviewed answer (473 such numbers in total), and the ones we spot-checked include errors, for example a table giving bank-deposit interest tax as "15% SZJA (2026-tól 28%)" (it is 28% = 15% + 13% szocho, not a 2026 change) and mixing up the Diszkont Kincstárjegy with the Kincstári Takarékjegy. Checking 320 answers of this length again was not possible before the deadline, so the published dataset stays the reviewed text.
+
+
 ## Results
 
 **Adaption's evaluation** (full table in `eval/adaption_scores.md`):
@@ -133,6 +136,7 @@ No fact was changed in this pass. The standard sentence contains "ellenőrizd", 
 | 37 new questions without answers (run-6 input) | 37 | 5.0 | C | 12.2 |
 | After run 6 (answers written by Adaption; all reviewed) | 37 | 4.2 (−16.0%) | D | 6.8 |
 | **Published file after step 10, evaluated three times** | 320 | **6 / 6 / 6** | C | 7.5 / 8.2 / 7.2 |
+| After run 7 (Adaption's rewrite of the published file; not adopted) | 320 | 7.3 (+21.7%) | B | 10.8 |
 
 On the run-2 output Adaption reports easy / medium / hard requirement pass rates of 94.9% / 94.1% / 80.6%, and about half of the pairs pass 95–100% of their per-row quality checks. Its most frequently failed check is "factual accuracy; no fabricated details", which matches what we saw when reading the data and is why we added the review passes.
 
@@ -153,7 +157,7 @@ We read this as follows: once the data has been cleaned row by row, another auto
 
 **Run 6** scored 4.2. Its "before" value (5.0) rates the questions alone, without answers, so the −16.0% says little. The most often failed check was again the warning that rules can change yearly (15 of 23 applicable assessments); 12 of Adaption's 37 answers contained such a warning, 21 do after our review.
 
-**What the Adaption score shows and what it does not.** Within a run, the adapted text scored above its input three times (+6.7%, +13.3%, +18.0%) and below it three times (−8.0%, −18.0%, −16.0%). Across uploads the score moves by about a point for one and the same file, so it cannot tell our review passes apart from noise. For those we rely on the row-by-row reading and on deterministic checks.
+**What the Adaption score shows and what it does not.** Within a run, the adapted text scored above its input four times (+6.7%, +13.3%, +18.0%, +21.7%) and below it three times (−8.0%, −18.0%, −16.0%). The best results came from runs that rewrote and lengthened answers we had not yet fact-checked (run 2) or had fact-checked but would have to check again (runs 3 and 7). Across uploads the score moves by about a point for one and the same file, so it cannot tell our review passes apart from noise. For those we rely on the row-by-row reading and on deterministic checks.
 
 **Our own checks** (`eval/own_checks.md`, seed → final): 99 → 320 rows; average answer 47 → 161 words; answers pointing to NAV/MNB/ÁKK/Kincstár 10% → 80% (83% with the wider list that also counts NEAK, government offices and consumer-protection bodies, which the run-6 topics point to); answers ending with a concrete next step 33% → 88% (the check looks for a fixed list of phrases, and several run-6 answers end with steps it does not recognise, such as "Kérd el…" or "Hívd fel…"); 100% of rows Hungarian; 0 duplicate or near-duplicate prompts; 0 rows contradicting the checked 2026 figures for the minimum wage, under-25 exemption, interest tax, TBSZ, pension credit or deposit insurance (the answers mention these figures 200 times, against 29 in the seed).
 
@@ -161,7 +165,7 @@ We read this as follows: once the data has been cleaned row by row, another auto
 
 **Step 10 helped a little and consistently:** the same file scored 6 in three of three evaluations, where the reviewed files before it (300 and 264 rows) had scored 5 in four of five evaluations (`eval/adaption_eval_v7_a.jpg`, `_b.jpg`, `_c.jpg`). The quick evaluation reports whole numbers only, and a one-point step is the size of its noise, so we read this as a small real gain, not a proof.
 
-**What did not reach our target:** we aimed for an Adaption score of 7.5 (grade B). No run got there; the best was 6.8 (run 2), and the published file scores 6. Adaption's most frequent failed check was factual accuracy, and we chose to fix or remove such rows outside Adaption rather than keep a larger, riskier dataset, even though the score does not reward this.
+**What did not reach our target:** we aimed for an Adaption score of 7.5 (grade B). Among the outputs we could stand behind, none got there: the best adopted run scored 6.8 (run 2), and the published file scores 6. Adaption's unreviewed rewrite of the published file reached 7.3 (step 11), which shows the target was reachable on this metric, but only by publishing text we had not checked. Adaption's most frequent failed check was factual accuracy, and we chose to fix or remove such rows outside Adaption rather than keep a larger, riskier dataset, even though the score does not reward this.
 
 ## Seed errata
 
@@ -177,7 +181,8 @@ The seed file is kept unchanged as the "before" state. The last review found thr
 - **Adaption's checklist scores are stale for edited rows.** `checklist_score` describes Adaption's text before our review; 261 answers were edited afterwards (`edited_in_review`).
 - **Coverage.** Topics are the common questions of students and young employees; complex cases (self-employment in depth, inheritance, cross-border taxation) are thin or excluded.
 - **Not advice.** The assistant gives general information, not personalised financial, tax or legal advice.
-- **Demo is retrieval-based.** The demo finds the closest question in the dataset and shows its answer; it does not generate new text. No model was trained with AutoScientist.
+- **Demo is retrieval-based.** The demo finds the closest question in the dataset and shows its answer; it does not generate new text.
+- **No model was trained.** AutoScientist requires at least 1,000 training rows; with 320 rows it would have to add 680 Adaption-generated rows (7 credits), which we have not reviewed. In run 5, 180 of 199 generated rows failed our review.
 
 ## Team
 
