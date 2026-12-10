@@ -10,19 +10,19 @@ Pénziránytű ("money compass") answers everyday money questions **in Hungarian
 
 | | Original seed | Final dataset |
 |---|---|---|
-| Rows | 99 | 264 |
+| Rows | 99 | 283 |
 | **Adaption quality score (0–10)** | **6.0** | **6.8** after run 2, the last Adaption run we adopted |
 | Adaption grade | C | C |
 | Percentile among personal-finance datasets | 7.5 | 15.6 (run 2) |
-| Rows re-read against official sources in the last review | – | 264 (all) |
+| Rows re-read against official sources in the last review | – | 283 (all) |
 | Avg. answer length (words) | 46.7 | 162 |
-| Answers pointing to an official source (NAV, MNB, ÁKK…) | 10% | 81% |
-| Answers ending with a concrete next step | 33% | 94% |
+| Answers pointing to an official source (NAV, MNB, ÁKK…) | 10% | 82% |
+| Answers ending with a concrete next step | 33% | 92% |
 | Contradictions with verified 2026 key figures | 0 | 0 |
 
 Adaption scores come from Adaption's own data evaluation (screenshots in `eval/`); the last five rows come from our row-by-row review and our own automatic checks (`scripts/own_checks.py`).
 
-**Read the Adaption score with care.** The published file is the run-2 output after two further review passes outside Adaption (rows dropped, prompts shortened, facts corrected). Adaption's quick evaluation rates that reviewed file **5 to 6**, and it gave three different results (5, 6, 5) for three uploads of one identical file. Details are under [How stable is Adaption's score?](#how-stable-is-adaptions-score).
+**Read the Adaption score with care.** The published file is the run-2 output after two further review passes outside Adaption (rows dropped, prompts shortened, facts corrected), plus the rows of a later expansion run that passed the same review. Adaption's quick evaluation rates the reviewed file **5 to 6**, and it gave three different results (5, 6, 5) for three uploads of one identical file. Details are under [How stable is Adaption's score?](#how-stable-is-adaptions-score).
 
 ## The problem and who it is for
 
@@ -37,14 +37,14 @@ Hungarian is a mid-resource language with about 13 million speakers, and Hungari
 | Path | What it is |
 |---|---|
 | `data/seed_hu_finance.jsonl` / `.csv` | **Original dataset**: 99 Hungarian instruction/response pairs in 9 categories written for this project, with the source used to check each time-sensitive fact |
-| `data/final_hu_finance.jsonl` / `.csv` | **Improved dataset** (264 rows) after two Adaption passes and the review passes described below |
-| `data/intermediate/` | Run-1 and run-2 exports, the curated input of run 2, and the log of every review decision (`curation_dropped.json`, `final_review_log.json`, `alignment_edits.json`, `alignment_log.json`) |
+| `data/final_hu_finance.jsonl` / `.csv` | **Improved dataset** (283 rows): the reviewed output of Adaption runs 2 and 5, see below |
+| `data/intermediate/` | Adaption exports and inputs, and the log of every review decision (`curation_dropped.json`, `final_review_log.json`, `alignment_edits.json`, `alignment_log.json`, `expansion_edits.json`, `expansion_log.json`) |
 | `eval/` | Before/after evaluation: Adaption screenshots, score table and our own checks |
-| `adaption/` | The blueprints (rule sets) used in the four Adaption runs (runs 3 and 4 were not adopted) |
+| `adaption/` | The blueprints (rule sets) used in the Adaption runs |
 | `demo/index.html` | The assistant demo (single self-contained page, served via GitHub Pages) |
 | `scripts/` | Scripts that build the seed, apply each review pass, run our checks and build the demo |
 
-**Fields of the final dataset:** `id`, `prompt`, `completion`, `source_prompt` (the short question before Adaption's Prompt Rephrase), `adaption_prompt` (the long prompt Prompt Rephrase produced), `origin` (`seed` or `adaption_expand_similar`), `seed_id` and `seed_response` (seed rows only), `sources`, `category`, `persona_injection`, `checklist_score` / `checklist_max` (Adaption's run-2 checklist; it describes the run-2 text, before our last review), `edited_in_review` (the answer was changed in the last review pass). Ids keep the numbering from before the last pass, so the gaps mark dropped rows.
+**Fields of the final dataset:** `id`, `prompt`, `completion`, `source_prompt` (the short question before Adaption's Prompt Rephrase), `adaption_prompt` (the long prompt Prompt Rephrase produced), `origin` (`seed`, `adaption_expand_similar` for rows Adaption generated in run 1, `adaption_expand_run5` for rows from the expansion run), `seed_id` and `seed_response` (seed rows only), `sources`, `category`, `persona_injection`, `checklist_score` / `checklist_max` (Adaption's per-row checklist from the run the row comes from; it describes Adaption's text, before our review), `edited_in_review` (the answer was changed in our review). Ids 0001–0300 keep the numbering from before step 6 and ids from 0301 on number the run-5 output in export order, so the gaps mark dropped rows.
 
 ## Data source, license and how the work was done
 
@@ -88,9 +88,19 @@ In this pass every prompt was cut back to the question its answer really answers
 
 One error came from **our own blueprint**: the reference list we gave Adaption in runs 2 and 3 said that customers pay a 0.45% transaction levy on transfers above 50,000 Ft. The levy is paid by the banks; every answer repeating the claim was corrected. Three more errors were in the seed itself (see [Seed errata](#seed-errata)).
 
-The pass is reproducible: `scripts/align_review.py` applies `data/intermediate/alignment_edits.json` (every prompt, drop reason, rewrite and edit) to the 300-row snapshot and writes the final files and `alignment_log.json`. Final dataset: **264 rows** (99 from the seed, 165 generated by Adaption).
+The pass is reproducible: `scripts/align_review.py` applies `data/intermediate/alignment_edits.json` (every prompt, drop reason, rewrite and edit) to the 300-row snapshot and writes `alignment_log.json` and the result (`data/intermediate/final_after_alignment.jsonl`). Dataset after this step: **264 rows** (99 from the seed, 165 generated by Adaption).
 
 **7. Adaption runs 3 and 4 – tried, not adopted.** Run 3 (before step 6) and run 4 (after step 6) used the same recipes without Prompt Rephrase: Reasoning traces, Hallucination mitigation, Checklist verification, House Special and Deduplication, 3 credits each. For run 4 we added a "fact fidelity" rule and corrected reference facts to the blueprint (`adaption/blueprint_run4.md`). Run 3 raised Adaption's score, run 4 lowered it (table below). We adopted neither output: each run rewrites every answer, and the rewritten answers would need a new row-by-row fact check. In the run-3 output, for example, the answer on free cash withdrawals had lost the statutory rule (two withdrawals, 300,000 Ft a month) and said that each bank sets the number.
+
+**8. Adaption run 5 – expansion, mostly rejected.** To widen coverage we uploaded the final 264 rows again with *expand* switched on (about 200 new rows of the same task, no other domains) and a blueprint that listed topics the dataset still lacked (insurance, health-insurance status after graduation, payslips, renting, Erasmus, scams; `adaption/blueprint_run5.md`). Adaption generated 199 new rows. We reviewed every one and **kept 19**; the reason for each of the 180 drops is in `data/intermediate/expansion_edits.json`:
+- about 65 repeated a topic already in the dataset;
+- about 50 were built on a term or premise that does not exist in Hungarian finance (for example "kamutörvény", "NKF számla", "DIF");
+- about 30 were about trading or about foreign systems (Brazilian Pix, US 401k and Roth accounts, Indian SEBI rules), which the dataset excludes;
+- the rest were outside the 18–25 target group (company liquidation, pensioners' allowances), asked for named brands, personal advice or current market rates, or were vague.
+
+The topic list in the blueprint was almost entirely ignored.
+
+The 19 kept rows (for example renting out or selling a flat, switching bank accounts, overdrafts, the MNB debt-brake rules, tax for freelancers and in the first job, reporting fraud) were edited like the rest: 18 of them got targeted corrections, such as the TBSZ tax schedule, the investor-protection fund (BEVA, not BISZ) and the KHR listing rule. `scripts/add_expansion.py` applies the decisions and adds the rows (ids 0301–0499). Dataset: **283 rows** (99 seed, 184 generated by Adaption).
 
 ## Results
 
@@ -108,6 +118,8 @@ The pass is reproducible: `scripts/align_review.py` applies `data/intermediate/a
 | Same 300-row file, third upload | 300 | 5 | C | 7.8 |
 | Final 264 rows after step 6 (run-4 input) | 264 | 5.0 | C | 7.2 |
 | After run 4 (not adopted) | 264 | 4.6 (−8.0%) | D | 6.9 |
+| Same 264-row file, uploaded again (run-5 input) | 264 | 5 | C | 6.9 |
+| After run 5 (expansion; 19 of 199 new rows kept) | 463 | 4.1 (−18.0%) | D | 6.8 |
 
 On the run-2 output Adaption reports easy / medium / hard requirement pass rates of 94.9% / 94.1% / 80.6%, and about half of the pairs pass 95–100% of their per-row quality checks. Its most frequently failed check is "factual accuracy; no fabricated details", which matches what we saw when reading the data and is why we added the review passes.
 
@@ -124,11 +136,13 @@ After run 3 scored below run 2, we tested the measurement itself: we uploaded th
 
 We read this as follows: once the data has been cleaned row by row, another automated pass adds nothing that this metric can see, and it re-opens the fact-checking work. A change of 0.4 points is also inside the noise band found above.
 
-**What the Adaption score shows and what it does not.** Within a run, the adapted text scored above its input three times (+6.7%, +13.3%, +18.0%) and below it once (−8.0%). Across uploads the score moves by about a point for one and the same file, so it cannot tell our review passes apart from noise. For those we rely on the row-by-row reading and on deterministic checks.
+**Run 5 lowered it further** (5.0 → 4.1; `eval/adaption_quality_run5.jpg`). Its own diagnosis explains much of the drop: the most often failed quality check was "warns that financial or legal figures may change yearly", failed in 272 of 379 assessments (72%). Adaption's rewrites had removed most of these warnings: of the 264 input answers, 230 said that a figure or rule can change ("változhat", "változik", "módosulhat"); of Adaption's rewritten versions only 47 did, and 48 of its 199 new rows. Our final answers keep them (235 of 283).
 
-**Our own checks** (`eval/own_checks.md`, seed → final): 99 → 264 rows; average answer 47 → 162 words; answers pointing to NAV/MNB/ÁKK/Kincstár 10% → 81%; answers ending with a concrete next step 33% → 94%; 100% of rows Hungarian; 0 duplicate or near-duplicate prompts; 0 rows contradicting the checked 2026 figures for the minimum wage, under-25 exemption, interest tax, TBSZ, pension credit or deposit insurance (the answers mention these figures 183 times, against 29 in the seed).
+**What the Adaption score shows and what it does not.** Within a run, the adapted text scored above its input three times (+6.7%, +13.3%, +18.0%) and below it twice (−8.0%, −18.0%). Across uploads the score moves by about a point for one and the same file, so it cannot tell our review passes apart from noise. For those we rely on the row-by-row reading and on deterministic checks.
 
-**What improved, in plain terms:** the seed gave short, correct but bare answers. The final answers explain the rule, give a worked example where it helps, say that the figures are 2026 values that can change, name the official place to check, and end with one practical next step. The dataset grew from 99 to 264 questions, covering topics the seed did not (e.g. family tax allowance, CSOK Plusz, home-office allowance, property-purchase duty, the szocho cap on capital income), and every row has now been read against official sources.
+**Our own checks** (`eval/own_checks.md`, seed → final): 99 → 283 rows; average answer 47 → 162 words; answers pointing to NAV/MNB/ÁKK/Kincstár 10% → 82%; answers ending with a concrete next step 33% → 92%; 100% of rows Hungarian; 0 duplicate or near-duplicate prompts; 0 rows contradicting the checked 2026 figures for the minimum wage, under-25 exemption, interest tax, TBSZ, pension credit or deposit insurance (the answers mention these figures 190 times, against 29 in the seed).
+
+**What improved, in plain terms:** the seed gave short, correct but bare answers. The final answers explain the rule, give a worked example where it helps, say that the figures are 2026 values that can change, name the official place to check, and end with one practical next step. The dataset grew from 99 to 283 questions, covering topics the seed did not (e.g. family tax allowance, CSOK Plusz, home-office allowance, property-purchase duty, the szocho cap on capital income, selling or renting out a flat, switching bank accounts), and every row has now been read against official sources.
 
 **What did not reach our target:** we aimed for an Adaption score of 7.5 (grade B). No run got there; the best was 6.8. Adaption's most frequent failed check was factual accuracy, and we chose to fix or remove such rows outside Adaption rather than keep a larger, riskier dataset, even though the score does not reward this.
 
@@ -143,7 +157,7 @@ The seed file is kept unchanged as the "before" state. The last review found thr
 
 - **Rules change.** The answers reflect the rules as of **December 2026**. Several figures change every half-year (bond coupons, loan APR cap, student-loan rate) and some 2027 changes were already adopted in late 2026 (e.g. a higher minimum wage from January 2027); these are not in the dataset. Answers tell the user to check NAV, MNB or ÁKK.
 - **The review is not an expert audit.** Every row was read against official sources, but the review was AI-assisted and was not done by a tax adviser or lawyer. Errors can remain, especially in less common topics.
-- **Adaption's checklist scores are stale for edited rows.** `checklist_score` describes the run-2 text; 206 answers were edited afterwards (`edited_in_review`).
+- **Adaption's checklist scores are stale for edited rows.** `checklist_score` describes Adaption's text before our review; 224 answers were edited afterwards (`edited_in_review`).
 - **Coverage.** Topics are the common questions of students and young employees; complex cases (self-employment in depth, inheritance, cross-border taxation) are thin or excluded.
 - **Not advice.** The assistant gives general information, not personalised financial, tax or legal advice.
 - **Demo is retrieval-based.** The demo finds the closest question in the dataset and shows its answer; it does not generate new text. No model was trained with AutoScientist.

@@ -1,0 +1,1046 @@
+{
+ "batches": {
+  "run5": {
+   "dropped": [
+    {
+     "id": "penziranytu-0301",
+     "prompt": "Mi a DIF adózási szabályzata a magyar befektetők számára?",
+     "reason": "question built on a non-existent term or premise ('DIF' is not a Hungarian tax term)"
+    },
+    {
+     "id": "penziranytu-0302",
+     "prompt": "Hogyan számoljam az R-szorzót magyar befektetéseknél?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule (R-multiple)"
+    },
+    {
+     "id": "penziranytu-0303",
+     "prompt": "Milyen tőkevédelmi protokoll szükséges magas volatilitásnál?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule"
+    },
+    {
+     "id": "penziranytu-0304",
+     "prompt": "Milyen jogorvoslat illeti meg téves Pix utalásnál?",
+     "reason": "question about a foreign system or product, outside the dataset's Hungarian scope (Brazilian Pix payments)"
+    },
+    {
+     "id": "penziranytu-0305",
+     "prompt": "Hová kerül a blokkolt pénz utalásnál 2026-ban?",
+     "reason": "vague mix of transfer blocking and card holds with an unverified time limit"
+    },
+    {
+     "id": "penziranytu-0306",
+     "prompt": "Milyen típusú államjegyek érhetőek el magyar lakosok számára?",
+     "reason": "near-duplicate of 0286 (retail government bonds); 'államjegyek' is not a product"
+    },
+    {
+     "id": "penziranytu-0307",
+     "prompt": "Mi a TBSZ alapvető működési elve és előnyei?",
+     "reason": "near-duplicate of the TBSZ rows (0279 and others)"
+    },
+    {
+     "id": "penziranytu-0308",
+     "prompt": "Milyen szabályok vonatkoznak a kriptovaluta adózására Magyarországon?",
+     "reason": "near-duplicate of the crypto tax rows"
+    },
+    {
+     "id": "penziranytu-0309",
+     "prompt": "Milyen dokumentumok kellenek a külföldi osztalék adózásához?",
+     "reason": "near-duplicate of 0129 (foreign dividend tax)"
+    },
+    {
+     "id": "penziranytu-0310",
+     "prompt": "Mik a TBSZ számla adózási szabályai Magyarországon?",
+     "reason": "near-duplicate of the TBSZ rows (0279 and others)"
+    },
+    {
+     "id": "penziranytu-0311",
+     "prompt": "Mi a különbség a fix és a változó kamatú lakáshitel között?",
+     "reason": "near-duplicate of 0030 (fixed vs variable interest)"
+    },
+    {
+     "id": "penziranytu-0313",
+     "prompt": "Hogyan véd a határidős megbízás extrém árfolyam-ingadozástól?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule"
+    },
+    {
+     "id": "penziranytu-0314",
+     "prompt": "Milyen kockázatai vannak a rövid eladásnak magyar szabályok szerint?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule (short selling)"
+    },
+    {
+     "id": "penziranytu-0315",
+     "prompt": "Ki minősül minősített befektetőnek Magyarországon 2026-ban?",
+     "reason": "outside the 18-25 personal-finance scope (qualified investors)"
+    },
+    {
+     "id": "penziranytu-0316",
+     "prompt": "Milyen rendszeres exit stratégia javasolt magyar blue chipeknél?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule"
+    },
+    {
+     "id": "penziranytu-0317",
+     "prompt": "Hogyan alakul a kamutörvény szerinti kamutörzsizom?",
+     "reason": "question built on a non-existent term or premise"
+    },
+    {
+     "id": "penziranytu-0318",
+     "prompt": "Milyen adatvédelmi előírások vonatkoznak pénzügyi appokra 2026-ban?",
+     "reason": "outside the 18-25 personal-finance scope (data protection rules for apps)"
+    },
+    {
+     "id": "penziranytu-0319",
+     "prompt": "Mi a különbség eszköz és forrás között 2026-os adózásban?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0320",
+     "prompt": "Hogyan javítható a BAR lista státusza 2026-ra?",
+     "reason": "near-duplicate of the KHR rows ('BAR lista' is the registry's old name)"
+    },
+    {
+     "id": "penziranytu-0321",
+     "prompt": "Hogyan értelmezzem a Sharpe-rátát magyar befektetési alapoknál?",
+     "reason": "near-duplicate of 0162 (Sharpe ratio)"
+    },
+    {
+     "id": "penziranytu-0322",
+     "prompt": "Milyen szabályok irányítják a vállalkozói kifizetések adózását?",
+     "reason": "vague question (business payouts) outside the target group"
+    },
+    {
+     "id": "penziranytu-0323",
+     "prompt": "Mi a különbség a nettó és bruttó béresítés között?",
+     "reason": "near-duplicate of 0069 (gross vs net pay)"
+    },
+    {
+     "id": "penziranytu-0325",
+     "prompt": "Hogyan építsek fel kockázatkerülő portfóliót kisbefektetőként?",
+     "reason": "near-duplicate of the beginner-portfolio rows"
+    },
+    {
+     "id": "penziranytu-0326",
+     "prompt": "Meddig függőben maradhat egy Pix tranzakció?",
+     "reason": "question about a foreign system or product, outside the dataset's Hungarian scope (Brazilian Pix payments)"
+    },
+    {
+     "id": "penziranytu-0327",
+     "prompt": "Hogyan működik a magyarországit TBSZ kivezetési szabályzata?",
+     "reason": "garbled or non-Hungarian question; near-duplicate of the TBSZ rows"
+    },
+    {
+     "id": "penziranytu-0328",
+     "prompt": "Milyen törvényi korlátok vannak a magyar lakossági betétekre?",
+     "reason": "near-duplicate of 0299 (deposit insurance)"
+    },
+    {
+     "id": "penziranytu-0329",
+     "prompt": "Hogyan kell számolni a osztalék utáni SZJA-t?",
+     "reason": "near-duplicate of 0124 and 0129 (dividend tax)"
+    },
+    {
+     "id": "penziranytu-0330",
+     "prompt": "Mi a tőkeátruházási adó jelenlegi mértéke Magyarországon?",
+     "reason": "question built on a non-existent term or premise (there is no capital transfer tax)"
+    },
+    {
+     "id": "penziranytu-0331",
+     "prompt": "Melyik bankszámla a legköltséghatékonyabb 2026-ban?",
+     "reason": "asks for the cheapest named bank account (brand comparison)"
+    },
+    {
+     "id": "penziranytu-0332",
+     "prompt": "Mi a különbség a KC és a KC befektetések között?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0333",
+     "prompt": "Hogyan hat a kamatláb változása a CSOK támogatásos hitelekre?",
+     "reason": "misleading for borrowers (the CSOK Plusz rate is fixed for the borrower) and unverifiable claims about the subsidy formula paid to banks"
+    },
+    {
+     "id": "penziranytu-0334",
+     "prompt": "Milyen algoritmus alapú stratégia működik a BÉT-en?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule (algorithmic trading)"
+    },
+    {
+     "id": "penziranytu-0336",
+     "prompt": "Mikor esedékes a társasági adóbevallás határideje 2026-ban?",
+     "reason": "outside the 18-25 personal-finance scope (corporate tax return)"
+    },
+    {
+     "id": "penziranytu-0337",
+     "prompt": "Hogyan hat a Clearing ház változás a magyar kereskedésre?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0338",
+     "prompt": "Milyen szempontok alapján érdemes megtakarítási tervet választani?",
+     "reason": "generic question already covered by the savings-plan rows"
+    },
+    {
+     "id": "penziranytu-0340",
+     "prompt": "Hogyan adózhatok törvényesen külföldi részvények után?",
+     "reason": "near-duplicate of 0129 and the foreign-broker rows"
+    },
+    {
+     "id": "penziranytu-0341",
+     "prompt": "Milyen feltételek mellett igényelhető a családi kedvezmény?",
+     "reason": "near-duplicate of the family tax allowance rows"
+    },
+    {
+     "id": "penziranytu-0343",
+     "prompt": "Mi az az IMF-szabályozás a magyar banki termékekre?",
+     "reason": "question built on a non-existent term or premise (IMF rules for Hungarian bank products)"
+    },
+    {
+     "id": "penziranytu-0344",
+     "prompt": "Hogyan egyeztetik a magyar-amerikai osztalékadókat 2026-ban?",
+     "reason": "question about a foreign system or product, outside the dataset's Hungarian scope (US dividend tax)"
+    },
+    {
+     "id": "penziranytu-0345",
+     "prompt": "Hogyan működik a jövedelemadó és a szociális hozzájárulás?",
+     "reason": "generic duplicate of the SZJA and szocho rows"
+    },
+    {
+     "id": "penziranytu-0346",
+     "prompt": "Hogyan határozzam meg a tőkevédelmi szintet volatilis piacokon?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule"
+    },
+    {
+     "id": "penziranytu-0347",
+     "prompt": "Hogyan hat értekékesítési időszak a tőkepi nyereségre?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0348",
+     "prompt": "Hogyan működik a magyarországi bankszámlák negatív kamatfogalma?",
+     "reason": "question built on a non-existent term or premise (negative interest on Hungarian current accounts)"
+    },
+    {
+     "id": "penziranytu-0349",
+     "prompt": "Hogyan kellbe egyszerűsítni a kriptovaluta értékesítés utáni adót?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0350",
+     "prompt": "Hogyan optimalizálható a 401k-hoz hasonló nyugdíjmegtakarítás adózása?",
+     "reason": "question about a foreign system or product, outside the dataset's Hungarian scope (US 401k)"
+    },
+    {
+     "id": "penziranytu-0352",
+     "prompt": "Milyen adókedvezmény jár a nyugdíjasoknak Magyarországon?",
+     "reason": "outside the 18-25 personal-finance scope (tax allowances for pensioners)"
+    },
+    {
+     "id": "penziranytu-0353",
+     "prompt": "Hogyan működik a browserSync-es lakástakarék állami támogatása?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0354",
+     "prompt": "Melyik magyar adóbevalló szoftver a legpontosabb automatikus számításra?",
+     "reason": "asks for the best named tax software (brand comparison)"
+    },
+    {
+     "id": "penziranytu-0355",
+     "prompt": "Milyen adók terhelik a Magyarországon realizált kriptovaluta nyereséget?",
+     "reason": "near-duplicate of the crypto tax rows"
+    },
+    {
+     "id": "penziranytu-0356",
+     "prompt": "Mik a konszignált hitelek szabályai 2026-ban Magyarországon?",
+     "reason": "question built on a non-existent term or premise"
+    },
+    {
+     "id": "penziranytu-0357",
+     "prompt": "Milyen korrelációs kockázatok merülnek fel magyar állampapíroknál?",
+     "reason": "outside the 18-25 personal-finance scope (correlation risk of government bonds)"
+    },
+    {
+     "id": "penziranytu-0358",
+     "prompt": "Milyen fedezet szükséges személyi kölcsönhöz 2026-ban?",
+     "reason": "near-duplicate of 0161 and 0171 (personal loans)"
+    },
+    {
+     "id": "penziranytu-0360",
+     "prompt": "Hogyan változik a progresszív SZJA-kulcs 2026-ra?",
+     "reason": "question built on a non-existent term or premise (Hungary has a flat 15% SZJA); topic covered by the SZJA rows"
+    },
+    {
+     "id": "penziranytu-0361",
+     "prompt": "Melyik futamidő a legelőnyösebb konszorciumnál 2026-ban?",
+     "reason": "question about a foreign system or product, outside the dataset's Hungarian scope (Brazilian consórcio)"
+    },
+    {
+     "id": "penziranytu-0362",
+     "prompt": "Hogyan működnek a magyarországi ingatlanbefektetések adói?",
+     "reason": "overlaps 0312 and 0335 (rental and property-sale tax)"
+    },
+    {
+     "id": "penziranytu-0363",
+     "prompt": "Leírható-e az értékcsökkenés magánszemélyként használt teleknél?",
+     "reason": "outside the 18-25 personal-finance scope (depreciation of land)"
+    },
+    {
+     "id": "penziranytu-0364",
+     "prompt": "Mi történik a számlámmal brókeri entity váltás esetén?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0365",
+     "prompt": "Hogyan kezelhető a cégfelszámolásból eredő magánadósság?",
+     "reason": "outside the 18-25 personal-finance scope (company liquidation)"
+    },
+    {
+     "id": "penziranytu-0366",
+     "prompt": "Mi a pontos meghatározása a banki garanciának a magyar pénzügyi rendszerben?",
+     "reason": "outside the 18-25 personal-finance scope (bank guarantees)"
+    },
+    {
+     "id": "penziranytu-0367",
+     "prompt": "Milyen szabályok érvényesek a magyarországi életbiztosítási termékekre?",
+     "reason": "unverifiable specific claims (cost caps, profit-sharing share, 2026 change); topic covered by 0082"
+    },
+    {
+     "id": "penziranytu-0368",
+     "prompt": "Milyen jogi következményei vannak a keresztezett csekknek?",
+     "reason": "outside the 18-25 personal-finance scope (crossed cheques are not used in Hungarian retail banking)"
+    },
+    {
+     "id": "penziranytu-0369",
+     "prompt": "Hogyan működik a Nyárszámlás megtakarítás adózása Magyarországon?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0370",
+     "prompt": "Hogyan számítják a magyar bankszámlavezetési díjakat 2026-ban?",
+     "reason": "near-duplicate of 0216 and 0225 (bank account costs)"
+    },
+    {
+     "id": "penziranytu-0371",
+     "prompt": "Mi a különbség a fix és változó kamatú hitelek között?",
+     "reason": "near-duplicate of 0030 (fixed vs variable interest)"
+    },
+    {
+     "id": "penziranytu-0372",
+     "prompt": "Milyen szabályok irányítják a banki betétekbe fizetett kamatok utáni SZJA-t?",
+     "reason": "near-duplicate of the deposit-interest tax rows"
+    },
+    {
+     "id": "penziranytu-0373",
+     "prompt": "Mi a különbség a SZJA és a társalman adózása között?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0374",
+     "prompt": "Milyen szabályokat kell betartani a magyar részvénylettek esetében?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0375",
+     "prompt": "Melyik indexalap a legköltséghatékonyabb hosszú távra Magyarországon?",
+     "reason": "asks for the cheapest named index fund (brand comparison)"
+    },
+    {
+     "id": "penziranytu-0376",
+     "prompt": "Hogyan állítsam be a stop-loss szintet magyar határidős ügyleteknél?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule (stop-loss on futures)"
+    },
+    {
+     "id": "penziranytu-0377",
+     "prompt": "Mi a maximális kitettség kriptoeszközöknél Magyarországon?",
+     "reason": "asks for a personal crypto allocation limit (investment advice)"
+    },
+    {
+     "id": "penziranytu-0378",
+     "prompt": "Hogyan működik a lakástakarékos betétek kamatszámítása és állami támogatása?",
+     "reason": "near-duplicate of the LTP rows (state subsidy ended in 2018)"
+    },
+    {
+     "id": "penziranytu-0379",
+     "prompt": "Mit jelez a tartós alfa-generálás a magyar piacon?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule (alpha generation)"
+    },
+    {
+     "id": "penziranytu-0380",
+     "prompt": "Milyen kritériumokat kell teljesíteni a lakástakarékos támogatások kifizetéséhez?",
+     "reason": "near-duplicate of the LTP rows (state subsidy ended in 2018)"
+    },
+    {
+     "id": "penziranytu-0381",
+     "prompt": "Milyen digitális bankszámla-díjak várhatók 2026-ban?",
+     "reason": "speculation about future bank fees"
+    },
+    {
+     "id": "penziranytu-0382",
+     "prompt": "Hogyan működik a kifizetési adó a magánnyugdíjjai alapoknál?",
+     "reason": "garbled or non-Hungarian question; topic covered by the pension-fund rows"
+    },
+    {
+     "id": "penziranytu-0383",
+     "prompt": "Hogyan működik a személyi jövedelemadó kiszámítása 2026-ban?",
+     "reason": "near-duplicate of the SZJA rows"
+    },
+    {
+     "id": "penziranytu-0384",
+     "prompt": "Mi a különbség a megtakarítási számla és a betétszámla között?",
+     "reason": "near-duplicate of 0224 (savings vs deposit account)"
+    },
+    {
+     "id": "penziranytu-0386",
+     "prompt": "Milyen adókedvezményt igényelhetek TBSZ számlával kapcsolatban?",
+     "reason": "near-duplicate of the TBSZ rows"
+    },
+    {
+     "id": "penziranytu-0387",
+     "prompt": "Milyen szankciók várhatók a késedelmes CBE-bevallásra?",
+     "reason": "question built on a non-existent term or premise ('CBE-bevallás')"
+    },
+    {
+     "id": "penziranytu-0388",
+     "prompt": "Milyen adózási szabályok vonatkoznak a külföldi osztalékok bejelentésére?",
+     "reason": "near-duplicate of 0129 (foreign dividend tax)"
+    },
+    {
+     "id": "penziranytu-0389",
+     "prompt": "Milyen jelei vannak a Ponzi-sémának a magyar piacon?",
+     "reason": "near-duplicate of 0085 (investment fraud, which covers Ponzi schemes)"
+    },
+    {
+     "id": "penziranytu-0390",
+     "prompt": "Milyen digitális fizetési díjak lépnek életbe 2026-ban?",
+     "reason": "speculation about future payment fees"
+    },
+    {
+     "id": "penziranytu-0391",
+     "prompt": "Milyen úton igényelhető vissza a túlfizetett SZJA?",
+     "reason": "near-duplicate of the tax-refund row"
+    },
+    {
+     "id": "penziranytu-0392",
+     "prompt": "Hogyan kezeljem az érzelmi döntéseket kriptópiaci eséseknél?",
+     "reason": "near-duplicate of 0193 (emotions when prices fall)"
+    },
+    {
+     "id": "penziranytu-0393",
+     "prompt": "Hogyan számítják a kamutörvény szerinti kamatokat Magyarországon?",
+     "reason": "question built on a non-existent term or premise"
+    },
+    {
+     "id": "penziranytu-0394",
+     "prompt": "Milyen okosotthon-korszerűsítési támogatás jár 2026-ban?",
+     "reason": "speculation about a home-improvement subsidy"
+    },
+    {
+     "id": "penziranytu-0395",
+     "prompt": "Mi a különbség a magánszemélyi és a vállalkozói adózás között?",
+     "reason": "vague comparison already covered by the sole-trader rows"
+    },
+    {
+     "id": "penziranytu-0396",
+     "prompt": "Válthatok-e jövedelemigazolást más iratra SEBI szabályok szerint?",
+     "reason": "question about a foreign system or product, outside the dataset's Hungarian scope (Indian SEBI rules)"
+    },
+    {
+     "id": "penziranytu-0397",
+     "prompt": "Milyen hozamot kínálnak a magyar kötvények 2026-ban?",
+     "reason": "asks for current bond yields (market rates)"
+    },
+    {
+     "id": "penziranytu-0398",
+     "prompt": "Mi a maximum összeghatár az adómentes családi támogatásokon?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0399",
+     "prompt": "Hogyan működik a progressive adózási rendszer Magyarországon?",
+     "reason": "garbled or non-Hungarian question; Hungary has a flat 15% SZJA"
+    },
+    {
+     "id": "penziranytu-0400",
+     "prompt": "Milyen kritériumok alapján lehet NKF számlát nyitni?",
+     "reason": "question built on a non-existent term or premise ('NKF számla')"
+    },
+    {
+     "id": "penziranytu-0401",
+     "prompt": "Milyen adóvonatok érintik a FAANG részvények magyar tulajdonosait?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0402",
+     "prompt": "Milyen kockázat-hozam arány javasolt magyar retail kereskedésnél?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule"
+    },
+    {
+     "id": "penziranytu-0403",
+     "prompt": "Hogyan léphetek be folyamatban lévő konszorciumba?",
+     "reason": "question about a foreign system or product, outside the dataset's Hungarian scope (Brazilian consórcio)"
+    },
+    {
+     "id": "penziranytu-0404",
+     "prompt": "Mit jelent a személyi nyugdíjmegTopOf adókedvezménye?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0406",
+     "prompt": "Mekkora a THM plafon hitelkártyáknál 2026-ban?",
+     "reason": "near-duplicate of 0066 (APR cap)"
+    },
+    {
+     "id": "penziranytu-0407",
+     "prompt": "Mi a maximum összege az éves adómentestételnek?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0408",
+     "prompt": "Hogyan kerülhető el a külföldi osztalék kettős adózása?",
+     "reason": "near-duplicate of 0129 (foreign dividend tax)"
+    },
+    {
+     "id": "penziranytu-0409",
+     "prompt": "Hogyan számítják a személyi jövedelemadót a tőkehozzámutételeknél?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0410",
+     "prompt": "Milyen adóterhek vonatkoznak a részvényopciók lehívására?",
+     "reason": "outside the 18-25 personal-finance scope (stock options)"
+    },
+    {
+     "id": "penziranytu-0411",
+     "prompt": "Mik welchen feltételek mellett igényelhetőnek a hitelek kamatcsökkentése?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0412",
+     "prompt": "Milyen adókedvezmény jár az üresen álló lakás után?",
+     "reason": "question built on a non-existent term or premise (tax allowance for an empty flat)"
+    },
+    {
+     "id": "penziranytu-0413",
+     "prompt": "Hogyan építsek passzív jövedelmet ingatlanból 2026-ban?",
+     "reason": "outside the 18-25 personal-finance scope (passive income from property investing)"
+    },
+    {
+     "id": "penziranytu-0415",
+     "prompt": "Mi a hatékonyabb: a befektetési alap vagy a részvényportfólió?",
+     "reason": "near-duplicate of the fund vs shares rows"
+    },
+    {
+     "id": "penziranytu-0416",
+     "prompt": "Mikor jóváírják az azonnali utalást 2026-ban?",
+     "reason": "near-duplicate of 0026 (instant transfer)"
+    },
+    {
+     "id": "penziranytu-0417",
+     "prompt": "Mikor történik kényszerlikvidálás a magyar margin szabályok szerint?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule (margin calls)"
+    },
+    {
+     "id": "penziranytu-0418",
+     "prompt": "Milyen díjfizetési kötelezettség terheli a befektetőt 2026-ban?",
+     "reason": "vague question about investor fees"
+    },
+    {
+     "id": "penziranytu-0419",
+     "prompt": "Mi a NAV szabályzata a magánszemélyek osztalékadóságára?",
+     "reason": "near-duplicate of 0124 (dividend tax)"
+    },
+    {
+     "id": "penziranytu-0420",
+     "prompt": "Jogszerű-e a megbízás visszautasítása volatilitás idején Magyarországon?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule"
+    },
+    {
+     "id": "penziranytu-0421",
+     "prompt": "Mi a személyi jövedelemadó aktuális mértéke Magyarországon?",
+     "reason": "near-duplicate of the SZJA rows"
+    },
+    {
+     "id": "penziranytu-0422",
+     "prompt": "Milyen korlátozások vannak a TBSZ éves befektetési limitje kapcsán?",
+     "reason": "question built on a non-existent term or premise (TBSZ has no annual limit); duplicate of the TBSZ rows"
+    },
+    {
+     "id": "penziranytu-0423",
+     "prompt": "Mikor vonható le a veszteség az IRA-szerű nyugdíjszámlákról?",
+     "reason": "question about a foreign system or product, outside the dataset's Hungarian scope (US IRA)"
+    },
+    {
+     "id": "penziranytu-0424",
+     "prompt": "Milyen adókedvezményt kapok az ingatlanelőlegezési támogatás után?",
+     "reason": "question built on a non-existent term or premise"
+    },
+    {
+     "id": "penziranytu-0425",
+     "prompt": "Milyen adókötelezettsége van a külföldi részvények magyarországi tulajdonosának?",
+     "reason": "near-duplicate of the foreign-broker rows"
+    },
+    {
+     "id": "penziranytu-0426",
+     "prompt": "Mi a különbség a megtakarítási számla és a folyószámla között?",
+     "reason": "near-duplicate of 0224 (savings vs deposit account)"
+    },
+    {
+     "id": "penziranytu-0428",
+     "prompt": "Kérhetek-e kártérítést kereskedési korlátozás miatt magyar brókertől?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule"
+    },
+    {
+     "id": "penziranytu-0429",
+     "prompt": "Mi a különbség a kifizetési és a befizetési oldalú adók között?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0430",
+     "prompt": "Mi a legoptimálisabb módja a megtakarítások inflációs védelmének Magyarországon?",
+     "reason": "near-duplicate of the inflation-protection rows (PMÁP)"
+    },
+    {
+     "id": "penziranytu-0431",
+     "prompt": "Mi az MNB aktuális szabályozása a hitelkártyák minimum törlesztési összegeire?",
+     "reason": "unverifiable regulatory detail; topic covered by 0165 (minimum payment)"
+    },
+    {
+     "id": "penziranytu-0432",
+     "prompt": "Mekkora a 15 százalékos kamatadó mértéke 2026-ban?",
+     "reason": "garbled or non-Hungarian question; duplicate of the interest-tax rows"
+    },
+    {
+     "id": "penziranytu-0433",
+     "prompt": "Mekkora a készpénzfelvételi limit fiókban 2026-ban?",
+     "reason": "near-duplicate of the free cash-withdrawal rows, with unverified claims about branch and alapszámla rules"
+    },
+    {
+     "id": "penziranytu-0434",
+     "prompt": "Mi a különbség a TBSZ és a hosszú távú befektetési számla között?",
+     "reason": "question built on a non-existent term or premise (TBSZ is the long-term investment account)"
+    },
+    {
+     "id": "penziranytu-0435",
+     "prompt": "Hol találom a csekkkompensációs kódokat 2026-ban?",
+     "reason": "question built on a non-existent term or premise"
+    },
+    {
+     "id": "penziranytu-0438",
+     "prompt": "Hogyan nyithatok számlát hagyományos bank nélkül?",
+     "reason": "near-duplicate of 0104 (foreign fintech apps); its deposit-insurance claim was wrong for e-money institutions"
+    },
+    {
+     "id": "penziranytu-0439",
+     "prompt": "Hogyan működik a családi pótlék és a SZJA kapcsolata?",
+     "reason": "near-duplicate of the family tax allowance rows; parents' tax question outside the 18-25 focus"
+    },
+    {
+     "id": "penziranytu-0440",
+     "prompt": "Mikor érdemes választani államkötvényt a bankbetétekkel szemben?",
+     "reason": "near-duplicate of the bonds vs deposits rows"
+    },
+    {
+     "id": "penziranytu-0441",
+     "prompt": "Mennyi a jelenlegi személyi jövedelemadó a tőkepi nyereségekre?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0442",
+     "prompt": "Mi a legoptimálisabb módja a rövid távú megtakarítások kezelésének?",
+     "reason": "near-duplicate of 0176 (short-term savings)"
+    },
+    {
+     "id": "penziranytu-0443",
+     "prompt": "Milyen adókedvezmények igényelhetők az ingatlanberuházások után?",
+     "reason": "outside the 18-25 personal-finance scope (tax allowances for property investment)"
+    },
+    {
+     "id": "penziranytu-0444",
+     "prompt": "Hogyan adózik a rövid távú tőkenyereség Magyarországon?",
+     "reason": "near-duplicate of the capital-gains rows"
+    },
+    {
+     "id": "penziranytu-0447",
+     "prompt": "Hogyan számítják a szociális befizetési egybehangolást Magyarországon?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0449",
+     "prompt": "Mi a TBSZ értékpapír-számla aktuális adómentességi szabályzata?",
+     "reason": "near-duplicate of the TBSZ rows"
+    },
+    {
+     "id": "penziranytu-0450",
+     "prompt": "Mit tartalmaz a Központi Hitelinformációs Rendszer 2026-ban?",
+     "reason": "near-duplicate of the KHR rows"
+    },
+    {
+     "id": "penziranytu-0451",
+     "prompt": "Mi a NAV szabályzata a vállalási alapok adózására?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0452",
+     "prompt": "Hogyan adóznak 2026-ban a többnyelvű közösségi alapok?",
+     "reason": "question built on a non-existent term or premise"
+    },
+    {
+     "id": "penziranytu-0453",
+     "prompt": "Hogyan befolyásolja a tőkeemelés az adóalapomat 2026-ban?",
+     "reason": "outside the 18-25 personal-finance scope (capital increase)"
+    },
+    {
+     "id": "penziranytu-0454",
+     "prompt": "Hogyan igényelhetek szabad rendelkezésű margót 2026-ban?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule (margin)"
+    },
+    {
+     "id": "penziranytu-0455",
+     "prompt": "Hogyan valljam be a külföldi befektetéseimet a NAV felé?",
+     "reason": "near-duplicate of 0050 and 0245 (declaring foreign investments)"
+    },
+    {
+     "id": "penziranytu-0456",
+     "prompt": "Mikor érvénytelenítsük a befektetési tézist magyar piacon?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule"
+    },
+    {
+     "id": "penziranytu-0457",
+     "prompt": "Mekkora a THM kockázata forgó hitelkeretnél 2026-ban?",
+     "reason": "near-duplicate of 0066 (APR cap)"
+    },
+    {
+     "id": "penziranytu-0458",
+     "prompt": "Milyen törvényi korlátok vannak a lakástakarék felvonása előtt?",
+     "reason": "near-duplicate of the LTP rows"
+    },
+    {
+     "id": "penziranytu-0459",
+     "prompt": "Mi az NYESZ és hogyan támogatja a nyugdíjmegspórolást?",
+     "reason": "near-duplicate of the NYESZ rows"
+    },
+    {
+     "id": "penziranytu-0460",
+     "prompt": "Mi a current szintek szerinti szociális hozzájárulás mértéke?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0461",
+     "prompt": "Mekkora a Roth típusú nyugdíjszámla éves befizetési limitje?",
+     "reason": "question about a foreign system or product, outside the dataset's Hungarian scope (US Roth account)"
+    },
+    {
+     "id": "penziranytu-0462",
+     "prompt": "Milyen adókedvezményt nyújt a Lakástakarék számla?",
+     "reason": "near-duplicate of the LTP rows (state subsidy ended in 2018)"
+    },
+    {
+     "id": "penziranytu-0463",
+     "prompt": "Milyen energiatudatos megtakarítási lehetőségek léteznek 2026-ban?",
+     "reason": "vague question"
+    },
+    {
+     "id": "penziranytu-0464",
+     "prompt": "Mik a hitelszerződés átvitelének költségei 2026-ban?",
+     "reason": "near-duplicate of 0118 (refinancing a loan)"
+    },
+    {
+     "id": "penziranytu-0465",
+     "prompt": "Milyen jelei vannak a nyugdíjasokat célzó pénzrendezési csalásnak?",
+     "reason": "outside the 18-25 personal-finance scope (scams targeting pensioners)"
+    },
+    {
+     "id": "penziranytu-0466",
+     "prompt": "Hogyan befolyásolja a hitelminősítés a banki kölcsönök kamatlábát?",
+     "reason": "near-duplicate of the credit-rating rows"
+    },
+    {
+     "id": "penziranytu-0467",
+     "prompt": "Milyen adókedvezményt nyújt az ingatlanberuházás Magyarországon?",
+     "reason": "outside the 18-25 personal-finance scope (tax allowances for property investment)"
+    },
+    {
+     "id": "penziranytu-0468",
+     "prompt": "Hogyan kezeljem a mobilbankos tranzakciókat 2026-ban?",
+     "reason": "vague question; generic description of banking apps"
+    },
+    {
+     "id": "penziranytu-0469",
+     "prompt": "Hogyan kell bevallani a külföldi trustból származó jövedelmet?",
+     "reason": "question about a foreign system or product, outside the dataset's Hungarian scope (foreign trusts)"
+    },
+    {
+     "id": "penziranytu-0471",
+     "prompt": "Milyen kritériumok alapján választassak befektetési alapokat Magyarországon?",
+     "reason": "near-duplicate of 0264 (fund costs) and the fund-choice rows"
+    },
+    {
+     "id": "penziranytu-0472",
+     "prompt": "Milyen profitfelvételi szabályok javasoltak magyar kisvállalati részvényeknél?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule"
+    },
+    {
+     "id": "penziranytu-0473",
+     "prompt": "Milyen törvényi Feltételek vonatkoznak a lakástakarékosítási támogatásra?",
+     "reason": "garbled or non-Hungarian question; duplicate of the LTP rows"
+    },
+    {
+     "id": "penziranytu-0474",
+     "prompt": "Hogyan befolyásolja a tudatos költés a 2026-os adókedvezményt?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0475",
+     "prompt": "Hogyan kellbejelenteni a külföldi kamut és osztalékokat?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0476",
+     "prompt": "Hogyan hat érintően a szaldómentes adózás a megtakarításokra?",
+     "reason": "question built on a non-existent term or premise"
+    },
+    {
+     "id": "penziranytu-0477",
+     "prompt": "Hogyan számítják a magyar osztalékadó-kedvezményt 2026-ban?",
+     "reason": "question built on a non-existent term or premise (dividend tax allowance)"
+    },
+    {
+     "id": "penziranytu-0478",
+     "prompt": "Mi a teendő kereskedési felfüggesztés esetén magyar brókernél?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule"
+    },
+    {
+     "id": "penziranytu-0480",
+     "prompt": "Milyen pozícióméretezési szabályok javasoltak magyar részvényeknél?",
+     "reason": "trading / speculation topic, outside the target group and the no-trading-signals rule (position sizing)"
+    },
+    {
+     "id": "penziranytu-0481",
+     "prompt": "Hogyan számoljam a portfólió hőmérsékletét magyar devizában?",
+     "reason": "question built on a non-existent term or premise"
+    },
+    {
+     "id": "penziranytu-0482",
+     "prompt": "Mi a különbség a személyi és a vállalkozói bankszámla között?",
+     "reason": "near-duplicate of 0134 (private vs business account)"
+    },
+    {
+     "id": "penziranytu-0483",
+     "prompt": "Milyen adózási szabályok vonatkoznak a külföldi részvényekre Magyarországon?",
+     "reason": "near-duplicate of the foreign-broker rows"
+    },
+    {
+     "id": "penziranytu-0484",
+     "prompt": "Mi a tőkeátvitel adómentessége magyarországi részvények esetén?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0485",
+     "prompt": "Milyen különbség van a menetkezelési és a megtakarítási számlák között?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0486",
+     "prompt": "Hogyan számoljam a 2026-os inflációs korrekciót magyar adóalapnál?",
+     "reason": "question built on a non-existent term or premise"
+    },
+    {
+     "id": "penziranytu-0487",
+     "prompt": "Milyen előnyei vannak a Nyugdíjmegváltási számla nyitásának?",
+     "reason": "question built on a non-existent term or premise"
+    },
+    {
+     "id": "penziranytu-0488",
+     "prompt": "Milyen stratégiával csökkenthető legálisan a tőke gains adó?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0489",
+     "prompt": "Milyen IGP-M típusú indexálás létezik 2026-ban bérletnél?",
+     "reason": "question about a foreign system or product, outside the dataset's Hungarian scope (Brazilian IGP-M index)"
+    },
+    {
+     "id": "penziranytu-0490",
+     "prompt": "Hogyan működik a kifizetési adó a nyugdossági megtakarításoknál?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0491",
+     "prompt": "Milyen AML ellenőrzések kellenek ingatlanvásárláskor Magyarországon?",
+     "reason": "outside the 18-25 personal-finance scope (AML checks in property purchases)"
+    },
+    {
+     "id": "penziranytu-0492",
+     "prompt": "Hogyan működik a személyi jövedelemadó visszatérítési folyamata?",
+     "reason": "near-duplicate of the tax-refund row"
+    },
+    {
+     "id": "penziranytu-0493",
+     "prompt": "Milyen adókedvezmény jár vállalkozói alapításnál 2026-ban?",
+     "reason": "outside the 18-25 personal-finance scope (tax allowances for founding a company)"
+    },
+    {
+     "id": "penziranytu-0494",
+     "prompt": "Milyen adókedvezmény jár a nyugdíjbefizetések után Magyarországon?",
+     "reason": "near-duplicate of the pension tax credit rows"
+    },
+    {
+     "id": "penziranytu-0495",
+     "prompt": "Milyen adóteher terheli a magyarországi kriptovalutatörzsekre?",
+     "reason": "garbled or non-Hungarian question"
+    },
+    {
+     "id": "penziranytu-0497",
+     "prompt": "Hogyan számítják a kamutörvény szerinti kamutörzséket?",
+     "reason": "question built on a non-existent term or premise"
+    },
+    {
+     "id": "penziranytu-0498",
+     "prompt": "Hogyan maximalizáljam a megtakarítást fiatal felnőttként 2026-ban?",
+     "reason": "near-duplicate of 0160 and 0194 (savings for young people)"
+    },
+    {
+     "id": "penziranytu-0499",
+     "prompt": "Milyen adókedvezményt nyújtanak a magyar nyugdíjkárpótalási alapok?",
+     "reason": "garbled or non-Hungarian question"
+    }
+   ],
+   "rows": {
+    "penziranytu-0312": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 5,
+     "deleted_sentences": [
+      "Ha önként áfakötelezettséget választasz, az öt évig kötelez, és áfabevallási kötelezettséggel jár.",
+      "A tényleges fogyasztás alapján elszámolt közüzemi díj nem számít bevételnek, de a bérleti díj és az áthárított tételek igen."
+     ]
+    },
+    "penziranytu-0324": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 4,
+     "deleted_sentences": [
+      "Keresd fel az MNB honlapját a legfrissebb monetáris politikai döntések és kamatinformációk ellenőrzéséhez."
+     ]
+    },
+    "penziranytu-0335": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 3,
+     "deleted_sentences": []
+    },
+    "penziranytu-0339": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 4,
+     "deleted_sentences": [
+      "Bár a mobilalkalmazásban kártyával is indíthatsz utalást, a kettő működési elve eltérő.",
+      "Készpénzfelvételkor havi két alkalommal vehetsz fel ingyenesen pénzt, összesen háromszázezer forintig, ha előzőleg nyilatkoztál erről a bankodnál.",
+      "Ilyenkor a pénzügyi tranzakciós illetéket a bank fizeti meg, így neked nem keletkezik többletköltséged."
+     ]
+    },
+    "penziranytu-0342": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 2,
+     "deleted_sentences": []
+    },
+    "penziranytu-0351": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 2,
+     "deleted_sentences": []
+    },
+    "penziranytu-0359": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 1,
+     "deleted_sentences": []
+    },
+    "penziranytu-0385": {
+     "prompt_changed": true
+    },
+    "penziranytu-0405": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 2,
+     "deleted_sentences": []
+    },
+    "penziranytu-0414": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 3,
+     "deleted_sentences": [
+      "A beérkező jövedelem automatikusan csökkenti a tartozást, de a díjak és kamatok is csökkentik a rendelkezésre álló limiteket."
+     ]
+    },
+    "penziranytu-0427": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 2,
+     "deleted_sentences": []
+    },
+    "penziranytu-0436": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 1,
+     "deleted_sentences": []
+    },
+    "penziranytu-0437": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 3,
+     "deleted_sentences": []
+    },
+    "penziranytu-0445": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 4,
+     "deleted_sentences": []
+    },
+    "penziranytu-0446": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 2,
+     "deleted_sentences": [
+      "Egyes számlacsomagok korlátozott összeghatárig, például havi 600 ezer forintig biztosíthatnak kedvezményes, középárfolyamhoz közeli váltást, de ez felett már a normál, drágább sáv lép érvénybe."
+     ]
+    },
+    "penziranytu-0448": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 4,
+     "deleted_sentences": []
+    },
+    "penziranytu-0470": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 5,
+     "deleted_sentences": [
+      "A régi banknak két munkanapon belül át kell adnia az ismétlődő jóváírások és beszedések adatait, amelyek alapján az új bank beállítja a szolgáltatásokat."
+     ]
+    },
+    "penziranytu-0479": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 2,
+     "deleted_sentences": []
+    },
+    "penziranytu-0496": {
+     "prompt_changed": true,
+     "rewritten": false,
+     "ops": 2,
+     "deleted_sentences": []
+    }
+   },
+   "summary": {
+    "generated_rows": 199,
+    "kept": 19,
+    "dropped": 180,
+    "prompts_changed": 19,
+    "completions_edited": 18,
+    "completions_rewritten": 0,
+    "targeted_edits": 51
+   }
+  }
+ },
+ "final_rows": 283
+}

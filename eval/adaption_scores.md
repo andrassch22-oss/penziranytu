@@ -12,10 +12,12 @@
 | Same 300-row file, third upload (variance test) | 300 | 5 | C | 7.8 | – |
 | Final 264 rows after alignment and fact review (run-4 input) | 264 | 5.0 | C | 7.2 | 8.4 / 124.3 |
 | Run 4 output (not adopted) | 264 | 4.6 | D | 6.9 | 8 / 160 |
+| Same 264-row file, uploaded again (run-5 input) | 264 | 5 | C | 6.9 | – |
+| Run 5 output (expansion; 19 of 199 new rows kept) | 463 | 4.1 | D | 6.8 | – |
 
 \* Adaption's quick evaluation of the curated file before run 2; it rates the same 6.0 as the original seed.
 
-Relative improvement reported by Adaption: run 1 **+6.7%**, run 2 **+13.3%**, run 3 **+18.0%** (not adopted), run 4 **−8.0%** (not adopted). From the original seed to the last adopted run: **6.0 → 6.8 (+13.3%)**, percentile **7.5 → 15.6**.
+Relative improvement reported by Adaption: run 1 **+6.7%**, run 2 **+13.3%**, run 3 **+18.0%** (not adopted), run 4 **−8.0%** (not adopted), run 5 **−18.0%** (only 19 of its new rows adopted, after review). From the original seed to the last adopted run: **6.0 → 6.8 (+13.3%)**, percentile **7.5 → 15.6**.
 
 ## Runs 3 and 4
 
@@ -25,6 +27,14 @@ Both used the same recipes: Reasoning traces, Hallucination mitigation, Checklis
 - **Run 4** took the final 264 rows after the prompt–answer alignment and the row-by-row fact review (short prompts, blueprint `adaption/blueprint_run4.md` with a "fact fidelity" rule and corrected reference facts). Result: 5.0 → 4.6 (**−8.0%**), grade C → D, percentile 7.2 → 6.9. In the first 100 output rows (View tab) Adaption's per-row checklist averaged 23.8 of 25 points (95%), and in 77 rows the rewritten answer contained at least one number of two or more digits that was neither in the reviewed answer nor in the reference list (mostly new worked examples, some new claims).
 
 Neither output was adopted: each run rewrites every answer, and the rewritten answers would need a new row-by-row fact check.
+
+## Run 5 (expansion)
+
+Input: the final 264 rows again, with *expand* switched on (+200 rows, same task, no other domains), blueprint `adaption/blueprint_run5.md` listing the topics the dataset still lacked. Adaption returned 463 rows (one removed as a duplicate), 199 of them new. Result: 5.0 → 4.1 (**−18.0%**), grade D, percentile 6.8 (`adaption_eval_run5_input.jpg`, `adaption_quality_run5.jpg`).
+
+Most frequently failed quality checks (Measure page): "warns that financial or legal figures may change yearly" 272 of 379 assessments failed (72%); "avoids invented detail" 45 of 461; "prompt gives enough context" 32 of 446; technical terms explained 22 of 461; everything else under 10. The first check fits a count in the export: 230 of the 264 input answers said that a figure or rule can change ("változhat", "változik", "módosulhat"), against 47 of Adaption's rewritten versions and 48 of its 199 new rows.
+
+We reviewed all 199 new rows and kept 19 (see `data/intermediate/expansion_edits.json` for each decision); the rewritten versions of the 264 existing rows were not adopted.
 
 ## Variance test
 
@@ -42,4 +52,4 @@ The evaluation shows different average prompt and answer lengths for each upload
 
 Adaption also reports for run 2 (Measure page): easy / medium / hard requirement pass rates 94.9% / 94.1% / 80.6%; nearly half of the pairs pass 95–100% of their quality checks and about one in ten passes less than 80%. The most frequently failed check is "factual accuracy; no fabricated details".
 
-Screenshots: `adaption_eval_before.jpg` (seed), `adaption_quality_run1.jpg`, `adaption_eval_run2_input.jpg`, `adaption_quality_run2.jpg`, `adaption_quality_run3.jpg`, `adaption_variance_test_a.jpg`, `adaption_variance_test_b.jpg`, `adaption_eval_run4_input.jpg`, `adaption_quality_run4.jpg`, `adaption_quality_run4_grade.jpg`.
+Screenshots: `adaption_eval_before.jpg` (seed), `adaption_quality_run1.jpg`, `adaption_eval_run2_input.jpg`, `adaption_quality_run2.jpg`, `adaption_quality_run3.jpg`, `adaption_variance_test_a.jpg`, `adaption_variance_test_b.jpg`, `adaption_eval_run4_input.jpg`, `adaption_quality_run4.jpg`, `adaption_quality_run4_grade.jpg`, `adaption_eval_run5_input.jpg`, `adaption_quality_run5.jpg`.

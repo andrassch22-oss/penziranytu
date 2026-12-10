@@ -1,0 +1,528 @@
+{
+ "_comment": "Run-5 expansion review: every generated row is dropped with a reason or kept (optionally with a new prompt and edits). Applied by scripts/add_expansion.py.",
+ "prompts": {
+  "0312": "Milyen adót kell fizetnem, ha kiadom a lakásomat?",
+  "0324": "Hogyan hat az infláció a lakáshitelek kamatára?",
+  "0335": "Kell-e adót fizetnem, ha eladom a lakásomat?",
+  "0339": "Miben különbözik a kártyás fizetés az azonnali utalástól?",
+  "0342": "Hogyan adózik az ETF-eken elért nyereség?",
+  "0351": "Mi a különbség a nyílt és a zárt végű befektetési alapok között?",
+  "0359": "Hogyan adózik a külföldi bankszámlán kapott kamat?",
+  "0385": "Csökkenti a devizakártya az árfolyamkockázatot, ha külföldön fizetek?",
+  "0405": "Hol cserélhetem ki a szakadt vagy sérült bankjegyet?",
+  "0414": "Hogyan működik a folyószámlahitel, és mi történik, ha túllépem a keretet?",
+  "0427": "Mire figyeljek adózás szempontjából az első munkahelyemen?",
+  "0436": "Mi a különbség a bruttó és a nettó kamat között?",
+  "0437": "Mit tegyek, ha valaki visszaél a személyes adataimmal a bankomnál?",
+  "0445": "Mit tegyek, ha a befektetési számlámon olyan tranzakciót látok, amit nem én indítottam?",
+  "0446": "Milyen árfolyamon váltják át a pénzt, ha külföldre utalok?",
+  "0448": "Hol tehetek bejelentést, ha kriptós befektetési csalás áldozata lettem?",
+  "0470": "Hogyan vihetem át a bankszámlámat egy másik bankba?",
+  "0479": "Mi az az adósságfék, és hogyan korlátozza a felvehető hitelt?",
+  "0496": "Hogyan adózom, ha szabadúszóként dolgozom?"
+ },
+ "drops": {
+  "0301": "question built on a non-existent term or premise ('DIF' is not a Hungarian tax term)",
+  "0302": "trading / speculation topic, outside the target group and the no-trading-signals rule (R-multiple)",
+  "0303": "trading / speculation topic, outside the target group and the no-trading-signals rule",
+  "0304": "question about a foreign system or product, outside the dataset's Hungarian scope (Brazilian Pix payments)",
+  "0305": "vague mix of transfer blocking and card holds with an unverified time limit",
+  "0306": "near-duplicate of 0286 (retail government bonds); 'államjegyek' is not a product",
+  "0307": "near-duplicate of the TBSZ rows (0279 and others)",
+  "0308": "near-duplicate of the crypto tax rows",
+  "0309": "near-duplicate of 0129 (foreign dividend tax)",
+  "0310": "near-duplicate of the TBSZ rows (0279 and others)",
+  "0311": "near-duplicate of 0030 (fixed vs variable interest)",
+  "0313": "trading / speculation topic, outside the target group and the no-trading-signals rule",
+  "0314": "trading / speculation topic, outside the target group and the no-trading-signals rule (short selling)",
+  "0315": "outside the 18-25 personal-finance scope (qualified investors)",
+  "0316": "trading / speculation topic, outside the target group and the no-trading-signals rule",
+  "0317": "question built on a non-existent term or premise",
+  "0318": "outside the 18-25 personal-finance scope (data protection rules for apps)",
+  "0319": "garbled or non-Hungarian question",
+  "0320": "near-duplicate of the KHR rows ('BAR lista' is the registry's old name)",
+  "0321": "near-duplicate of 0162 (Sharpe ratio)",
+  "0322": "vague question (business payouts) outside the target group",
+  "0323": "near-duplicate of 0069 (gross vs net pay)",
+  "0325": "near-duplicate of the beginner-portfolio rows",
+  "0326": "question about a foreign system or product, outside the dataset's Hungarian scope (Brazilian Pix payments)",
+  "0327": "garbled or non-Hungarian question; near-duplicate of the TBSZ rows",
+  "0328": "near-duplicate of 0299 (deposit insurance)",
+  "0329": "near-duplicate of 0124 and 0129 (dividend tax)",
+  "0330": "question built on a non-existent term or premise (there is no capital transfer tax)",
+  "0331": "asks for the cheapest named bank account (brand comparison)",
+  "0332": "garbled or non-Hungarian question",
+  "0333": "misleading for borrowers (the CSOK Plusz rate is fixed for the borrower) and unverifiable claims about the subsidy formula paid to banks",
+  "0334": "trading / speculation topic, outside the target group and the no-trading-signals rule (algorithmic trading)",
+  "0336": "outside the 18-25 personal-finance scope (corporate tax return)",
+  "0337": "garbled or non-Hungarian question",
+  "0338": "generic question already covered by the savings-plan rows",
+  "0340": "near-duplicate of 0129 and the foreign-broker rows",
+  "0341": "near-duplicate of the family tax allowance rows",
+  "0343": "question built on a non-existent term or premise (IMF rules for Hungarian bank products)",
+  "0344": "question about a foreign system or product, outside the dataset's Hungarian scope (US dividend tax)",
+  "0345": "generic duplicate of the SZJA and szocho rows",
+  "0346": "trading / speculation topic, outside the target group and the no-trading-signals rule",
+  "0347": "garbled or non-Hungarian question",
+  "0348": "question built on a non-existent term or premise (negative interest on Hungarian current accounts)",
+  "0349": "garbled or non-Hungarian question",
+  "0350": "question about a foreign system or product, outside the dataset's Hungarian scope (US 401k)",
+  "0352": "outside the 18-25 personal-finance scope (tax allowances for pensioners)",
+  "0353": "garbled or non-Hungarian question",
+  "0354": "asks for the best named tax software (brand comparison)",
+  "0355": "near-duplicate of the crypto tax rows",
+  "0356": "question built on a non-existent term or premise",
+  "0357": "outside the 18-25 personal-finance scope (correlation risk of government bonds)",
+  "0358": "near-duplicate of 0161 and 0171 (personal loans)",
+  "0360": "question built on a non-existent term or premise (Hungary has a flat 15% SZJA); topic covered by the SZJA rows",
+  "0361": "question about a foreign system or product, outside the dataset's Hungarian scope (Brazilian consórcio)",
+  "0362": "overlaps 0312 and 0335 (rental and property-sale tax)",
+  "0363": "outside the 18-25 personal-finance scope (depreciation of land)",
+  "0364": "garbled or non-Hungarian question",
+  "0365": "outside the 18-25 personal-finance scope (company liquidation)",
+  "0366": "outside the 18-25 personal-finance scope (bank guarantees)",
+  "0368": "outside the 18-25 personal-finance scope (crossed cheques are not used in Hungarian retail banking)",
+  "0369": "garbled or non-Hungarian question",
+  "0371": "near-duplicate of 0030 (fixed vs variable interest)",
+  "0372": "near-duplicate of the deposit-interest tax rows",
+  "0373": "garbled or non-Hungarian question",
+  "0374": "garbled or non-Hungarian question",
+  "0375": "asks for the cheapest named index fund (brand comparison)",
+  "0376": "trading / speculation topic, outside the target group and the no-trading-signals rule (stop-loss on futures)",
+  "0377": "asks for a personal crypto allocation limit (investment advice)",
+  "0378": "near-duplicate of the LTP rows (state subsidy ended in 2018)",
+  "0379": "trading / speculation topic, outside the target group and the no-trading-signals rule (alpha generation)",
+  "0380": "near-duplicate of the LTP rows (state subsidy ended in 2018)",
+  "0381": "speculation about future bank fees",
+  "0382": "garbled or non-Hungarian question; topic covered by the pension-fund rows",
+  "0383": "near-duplicate of the SZJA rows",
+  "0384": "near-duplicate of 0224 (savings vs deposit account)",
+  "0386": "near-duplicate of the TBSZ rows",
+  "0387": "question built on a non-existent term or premise ('CBE-bevallás')",
+  "0388": "near-duplicate of 0129 (foreign dividend tax)",
+  "0390": "speculation about future payment fees",
+  "0391": "near-duplicate of the tax-refund row",
+  "0392": "near-duplicate of 0193 (emotions when prices fall)",
+  "0393": "question built on a non-existent term or premise",
+  "0394": "speculation about a home-improvement subsidy",
+  "0395": "vague comparison already covered by the sole-trader rows",
+  "0396": "question about a foreign system or product, outside the dataset's Hungarian scope (Indian SEBI rules)",
+  "0397": "asks for current bond yields (market rates)",
+  "0398": "garbled or non-Hungarian question",
+  "0399": "garbled or non-Hungarian question; Hungary has a flat 15% SZJA",
+  "0400": "question built on a non-existent term or premise ('NKF számla')",
+  "0401": "garbled or non-Hungarian question",
+  "0402": "trading / speculation topic, outside the target group and the no-trading-signals rule",
+  "0403": "question about a foreign system or product, outside the dataset's Hungarian scope (Brazilian consórcio)",
+  "0404": "garbled or non-Hungarian question",
+  "0406": "near-duplicate of 0066 (APR cap)",
+  "0407": "garbled or non-Hungarian question",
+  "0408": "near-duplicate of 0129 (foreign dividend tax)",
+  "0409": "garbled or non-Hungarian question",
+  "0410": "outside the 18-25 personal-finance scope (stock options)",
+  "0411": "garbled or non-Hungarian question",
+  "0412": "question built on a non-existent term or premise (tax allowance for an empty flat)",
+  "0413": "outside the 18-25 personal-finance scope (passive income from property investing)",
+  "0415": "near-duplicate of the fund vs shares rows",
+  "0416": "near-duplicate of 0026 (instant transfer)",
+  "0417": "trading / speculation topic, outside the target group and the no-trading-signals rule (margin calls)",
+  "0418": "vague question about investor fees",
+  "0419": "near-duplicate of 0124 (dividend tax)",
+  "0420": "trading / speculation topic, outside the target group and the no-trading-signals rule",
+  "0421": "near-duplicate of the SZJA rows",
+  "0422": "question built on a non-existent term or premise (TBSZ has no annual limit); duplicate of the TBSZ rows",
+  "0423": "question about a foreign system or product, outside the dataset's Hungarian scope (US IRA)",
+  "0424": "question built on a non-existent term or premise",
+  "0425": "near-duplicate of the foreign-broker rows",
+  "0426": "near-duplicate of 0224 (savings vs deposit account)",
+  "0428": "trading / speculation topic, outside the target group and the no-trading-signals rule",
+  "0429": "garbled or non-Hungarian question",
+  "0430": "near-duplicate of the inflation-protection rows (PMÁP)",
+  "0431": "unverifiable regulatory detail; topic covered by 0165 (minimum payment)",
+  "0432": "garbled or non-Hungarian question; duplicate of the interest-tax rows",
+  "0434": "question built on a non-existent term or premise (TBSZ is the long-term investment account)",
+  "0435": "question built on a non-existent term or premise",
+  "0440": "near-duplicate of the bonds vs deposits rows",
+  "0441": "garbled or non-Hungarian question",
+  "0442": "near-duplicate of 0176 (short-term savings)",
+  "0443": "outside the 18-25 personal-finance scope (tax allowances for property investment)",
+  "0444": "near-duplicate of the capital-gains rows",
+  "0447": "garbled or non-Hungarian question",
+  "0449": "near-duplicate of the TBSZ rows",
+  "0450": "near-duplicate of the KHR rows",
+  "0451": "garbled or non-Hungarian question",
+  "0452": "question built on a non-existent term or premise",
+  "0453": "outside the 18-25 personal-finance scope (capital increase)",
+  "0454": "trading / speculation topic, outside the target group and the no-trading-signals rule (margin)",
+  "0455": "near-duplicate of 0050 and 0245 (declaring foreign investments)",
+  "0456": "trading / speculation topic, outside the target group and the no-trading-signals rule",
+  "0457": "near-duplicate of 0066 (APR cap)",
+  "0458": "near-duplicate of the LTP rows",
+  "0459": "near-duplicate of the NYESZ rows",
+  "0460": "garbled or non-Hungarian question",
+  "0461": "question about a foreign system or product, outside the dataset's Hungarian scope (US Roth account)",
+  "0462": "near-duplicate of the LTP rows (state subsidy ended in 2018)",
+  "0463": "vague question",
+  "0464": "near-duplicate of 0118 (refinancing a loan)",
+  "0465": "outside the 18-25 personal-finance scope (scams targeting pensioners)",
+  "0466": "near-duplicate of the credit-rating rows",
+  "0467": "outside the 18-25 personal-finance scope (tax allowances for property investment)",
+  "0469": "question about a foreign system or product, outside the dataset's Hungarian scope (foreign trusts)",
+  "0471": "near-duplicate of 0264 (fund costs) and the fund-choice rows",
+  "0472": "trading / speculation topic, outside the target group and the no-trading-signals rule",
+  "0473": "garbled or non-Hungarian question; duplicate of the LTP rows",
+  "0474": "garbled or non-Hungarian question",
+  "0475": "garbled or non-Hungarian question",
+  "0476": "question built on a non-existent term or premise",
+  "0477": "question built on a non-existent term or premise (dividend tax allowance)",
+  "0478": "trading / speculation topic, outside the target group and the no-trading-signals rule",
+  "0480": "trading / speculation topic, outside the target group and the no-trading-signals rule (position sizing)",
+  "0481": "question built on a non-existent term or premise",
+  "0482": "near-duplicate of 0134 (private vs business account)",
+  "0483": "near-duplicate of the foreign-broker rows",
+  "0484": "garbled or non-Hungarian question",
+  "0485": "garbled or non-Hungarian question",
+  "0486": "question built on a non-existent term or premise",
+  "0487": "question built on a non-existent term or premise",
+  "0488": "garbled or non-Hungarian question",
+  "0489": "question about a foreign system or product, outside the dataset's Hungarian scope (Brazilian IGP-M index)",
+  "0490": "garbled or non-Hungarian question",
+  "0491": "outside the 18-25 personal-finance scope (AML checks in property purchases)",
+  "0492": "near-duplicate of the tax-refund row",
+  "0493": "outside the 18-25 personal-finance scope (tax allowances for founding a company)",
+  "0494": "near-duplicate of the pension tax credit rows",
+  "0495": "garbled or non-Hungarian question",
+  "0497": "question built on a non-existent term or premise",
+  "0499": "garbled or non-Hungarian question",
+  "0367": "unverifiable specific claims (cost caps, profit-sharing share, 2026 change); topic covered by 0082",
+  "0370": "near-duplicate of 0216 and 0225 (bank account costs)",
+  "0389": "near-duplicate of 0085 (investment fraud, which covers Ponzi schemes)",
+  "0433": "near-duplicate of the free cash-withdrawal rows, with unverified claims about branch and alapszámla rules",
+  "0438": "near-duplicate of 0104 (foreign fintech apps); its deposit-insurance claim was wrong for e-money institutions",
+  "0439": "near-duplicate of the family tax allowance rows; parents' tax question outside the 18-25 focus",
+  "0468": "vague question; generic description of banking apps",
+  "0498": "near-duplicate of 0160 and 0194 (savings for young people)"
+ },
+ "keep": [
+  "0312",
+  "0324",
+  "0335",
+  "0339",
+  "0342",
+  "0351",
+  "0359",
+  "0385",
+  "0405",
+  "0414",
+  "0427",
+  "0436",
+  "0437",
+  "0445",
+  "0446",
+  "0448",
+  "0470",
+  "0479",
+  "0496"
+ ],
+ "rewrites": {},
+ "ops": [
+  [
+   "sub",
+   "0312",
+   "15% személyi jövedelemadót kell fizetned, de szociális hozzájárulási adót nem.",
+   "15% személyi jövedelemadót kell fizetned."
+  ],
+  [
+   "del",
+   "0312",
+   "Ha önként áfakötelezettséget választasz"
+  ],
+  [
+   "sub",
+   "0312",
+   "akkor a kifizető vonja le az adót helyetted",
+   "akkor a kifizető vonja le az adóelőleget helyetted"
+  ],
+  [
+   "del",
+   "0312",
+   "A tényleges fogyasztás alapján elszámolt közüzemi díj"
+  ],
+  [
+   "sub",
+   "0324",
+   "Változó kamatozású hitelnél a törlesztőd azonnal emelkedik a piaci változások miatt.",
+   "Változó kamatozású hitelnél a törlesztőd a következő kamatfordulón igazodik a megváltozott piaci kamathoz."
+  ],
+  [
+   "sub",
+   "0324",
+   "így a már meglévő hiteled nem változik",
+   "így a már meglévő hiteled törlesztője a kamatperiódus végéig nem változik"
+  ],
+  [
+   "del",
+   "0324",
+   "Keresd fel az MNB honlapját"
+  ],
+  [
+   "sub",
+   "0324",
+   "Következő lépés: Ellenőrizd",
+   "Ellenőrizd"
+  ],
+  [
+   "sub",
+   "0335",
+   "így ilyenkor sem bevallani, sem fizetnem nem kell",
+   "így ilyenkor sem bevallanod, sem fizetned nem kell"
+  ],
+  [
+   "ins",
+   "0335",
+   "az elévülési idő végéig",
+   "Ezek a 2026-os szabályok, amelyek változhatnak."
+  ],
+  [
+   "sub",
+   "0335",
+   "majd használd a NAV hivatalos ingatlanértékesítési kalkulátorát a pontos adóalap meghatározásához.",
+   "majd nézd meg a NAV ingatlan-értékesítésről szóló tájékoztatóját a pontos adóalap meghatározásához."
+  ],
+  [
+   "del",
+   "0339",
+   "Bár a mobilalkalmazásban kártyával is indíthatsz utalást"
+  ],
+  [
+   "del",
+   "0339",
+   "Készpénzfelvételkor havi két alkalommal"
+  ],
+  [
+   "del",
+   "0339",
+   "Ilyenkor a pénzügyi tranzakciós illetéket a bank fizeti meg"
+  ],
+  [
+   "sub",
+   "0339",
+   "A rendszer működéséért és a szabályozási keretekért a Magyar Nemzeti Bank felelős.",
+   "Az azonnali fizetési rendszer szabályait a Magyar Nemzeti Bank határozza meg."
+  ],
+  [
+   "sub",
+   "0342",
+   "Az osztalékfizető alapok esetén a kifizetett hozam után szintén 15 százalék adót vonnak le, míg a felhalmozó típusoknál ez az összeg beépül az árfolyamba, így csak későbbi eladáskor válik adókötelessé.",
+   "A felhalmozó típusú alapoknál a hozam beépül az árfolyamba, így csak eladáskor válik adókötelessé; a hozamot kifizető alapok kifizetéseinek adózása az alap típusától függ, ezt a NAV útmutatójában ellenőrizd."
+  ],
+  [
+   "sub",
+   "0342",
+   "Ha tartós befektetési számlán kezeled ezeket az eszközöket, akkor a három év alatti zárás esetén 18, míg az öt évet meghaladó időszak után 0 százalék az adómérték.",
+   "Ha tartós befektetési számlán (TBSZ) tartod őket, a nyereség öt teljes év után adómentes, korábbi megszüntetésnél viszont adót kell fizetned."
+  ],
+  [
+   "sub",
+   "0351",
+   "a MNB honlapján",
+   "az MNB honlapján"
+  ],
+  [
+   "sub",
+   "0351",
+   "Következő lépés: Olvass el",
+   "Olvass el"
+  ],
+  [
+   "sub",
+   "0405",
+   "és díjat számíthat fel, amely elérheti a kiadott összeg három százalékát is.",
+   "és díjat számíthat fel."
+  ],
+  [
+   "sub",
+   "0405",
+   "Hiányos bankjegy esetén csak akkor kapod meg a névértéket, ha a bankjegy több mint fele megvan és egyértelműen azonosítható.",
+   "Hiányos bankjegy esetén csak akkor kapod meg a névértéket, ha a bankjegy több mint fele megvan."
+  ],
+  [
+   "sub",
+   "0414",
+   "A túllépés nemcsak extra költséggel jár, hanem szerződésfelmondáshoz is vezethet, ha kilencven napnál hosszabb ideig fennáll.",
+   "A tartós túllépés extra költséggel jár, és a bank fel is mondhatja a szerződést."
+  ],
+  [
+   "sub",
+   "0414",
+   "Ilyen esetben a bank negatív adósként regisztrálhat a KHR rendszerben, ami megnehezíti a jövőbeli hitelügyintézést.",
+   "Ha a lejárt tartozásod meghaladja a minimálbér összegét, és ez 90 napnál tovább fennáll, negatív adósként a KHR-be kerülsz, ami megnehezíti a későbbi hitelfelvételt."
+  ],
+  [
+   "del",
+   "0414",
+   "A beérkező jövedelem automatikusan csökkenti a tartozást"
+  ],
+  [
+   "sub",
+   "0427",
+   "általában nem keletkezik biztosítási jogviszony, mégsem kell járulékot fizetni, de az szja-kedvezmény itt is érvényesíthető.",
+   "nappali tagozatos diákként általában nem keletkezik biztosítási jogviszony, ezért járulékot sem vonnak le, a 25 év alattiak szja-kedvezménye pedig itt is érvényesíthető."
+  ],
+  [
+   "sub",
+   "0436",
+   "A tőzsdei részvények osztalékai esetén viszont csak a tizenöt százalékos személyi jövedelemadót vonják le, szociális hozzájárulási adót nem kell fizetni utánuk.",
+   "Az EGT-ben jegyzett tőzsdei részvények osztaléka után viszont csak a tizenöt százalékos személyi jövedelemadót vonják le, szociális hozzájárulási adót nem."
+  ],
+  [
+   "sub",
+   "0437",
+   "Érdemes ellenőrizni a hitelképességi rendszert is",
+   "Érdemes ellenőrizni a Központi Hitelinformációs Rendszert (KHR) is"
+  ],
+  [
+   "sub",
+   "0437",
+   "a panaszt az MNB-nél is bejelentheted",
+   "a Pénzügyi Békéltető Testülethez fordulhatsz, vagy panaszt tehetsz az MNB-nél"
+  ],
+  [
+   "sub",
+   "0437",
+   "Következő lépésként hívd fel",
+   "Hívd fel"
+  ],
+  [
+   "sub",
+   "0445",
+   "Ne várd meg a következő havi kimutatást, mert a késedelem mérsékelheti a felelősséget.",
+   "Ne várd meg a következő havi kimutatást, mert a késlekedés ronthatja az esélyeidet."
+  ],
+  [
+   "sub",
+   "0445",
+   "a felügyeleti szervhez fordulhatsz jogorvoslatért",
+   "a Pénzügyi Békéltető Testülethez vagy az MNB-hez fordulhatsz"
+  ],
+  [
+   "sub",
+   "0445",
+   "A BISZ csak abban az esetben segít, ha a szolgáltató csődbe megy, de egyébként vitás esetekben az MNB az illetékes.",
+   "A Befektető-védelmi Alap (BEVA) csak akkor kártalanít, ha a befektetési szolgáltató fizetésképtelenné válik; a vitás ügyekben az MNB és a Pénzügyi Békéltető Testület az illetékes."
+  ],
+  [
+   "sub",
+   "0445",
+   "Következő lépés: Keresd meg",
+   "Keresd meg"
+  ],
+  [
+   "del",
+   "0446",
+   "havi 600 ezer forintig"
+  ],
+  [
+   "sub",
+   "0446",
+   "2026-ban a forintból történő küldés esetén a pénzintézetek a hivatalos középárfolyamra rátesznek egy felárat",
+   "Forintszámláról küldve a pénzintézetek a középárfolyamra felárat tesznek"
+  ],
+  [
+   "sub",
+   "0448",
+   "és a bankok sem felelősek a saját hibából végrehajtott utalásokért.",
+   "és ha te magad hagytad jóvá az utalást, a bank általában nem köteles visszatéríteni."
+  ],
+  [
+   "sub",
+   "0448",
+   "Tedd meg a következő lépést: Gyűjtsd össze",
+   "Gyűjtsd össze"
+  ],
+  [
+   "sub",
+   "0448",
+   "A szabályokért és a fogyasztóvédelmi figyelmeztetésekért a Magyar Nemzeti Bank (MNB) felelős.",
+   "A csaló szolgáltatókra vonatkozó figyelmeztetéseket a Magyar Nemzeti Bank (MNB) honlapján is megtalálod."
+  ],
+  [
+   "sub",
+   "0470",
+   "A bérszámla váltását 2026-ban az új banknál kell kezdeményezned",
+   "A bankszámlaváltást az új banknál kell kezdeményezned"
+  ],
+  [
+   "del",
+   "0470",
+   "A régi banknak két munkanapon belül"
+  ],
+  [
+   "sub",
+   "0470",
+   "Fontos tudnod, hogy a tényleges teljesítés az új számláról legkorábban az adatok megérkezését követő hatodik munkanapon indulhat, így a váltás teljes ideje körülbelül két hét.",
+   "A teljes folyamat legfeljebb 13 munkanapig tart, és a régi banknál nem kell személyesen megjelenned."
+  ],
+  [
+   "sub",
+   "0470",
+   "Mivel a jogszabály nem automatikusan módosítja a munkáltatód felé leadott utalási adatokat, a béred érkezéséhez külön egyeztetned kell a bérszámfejtéssel foglalkozó kollégákkal az új számlaszámról.",
+   "A béred akkor érkezik biztosan az új számlára, ha az új számlaszámot te magad is megadod a munkáltatódnak."
+  ],
+  [
+   "sub",
+   "0470",
+   "Kérd le a régi bankszámlád elmúlt 13 hónapjának forgalmi kimutatását még a váltás megkezdése előtt a pontos átállításhoz.",
+   "Mielőtt elindítod a váltást, írd össze a régi számlád rendszeres átutalásait és csoportos beszedéseit, hogy semmi ne maradjon ki."
+  ],
+  [
+   "sub",
+   "0479",
+   "míg bizonyos elsőlakás-vásárlók vagy energetikailag hatékony otthonok esetén ez az arány 90 százalékra emelkedhet.",
+   "az első lakásukat vásárlóknál bizonyos feltételekkel 90 százalék is lehet."
+  ],
+  [
+   "sub",
+   "0479",
+   "Ezek a szabályok minden nem üzleti célú, magánszemélyeknek nyújtott hitelre és lízingre vonatkoznak.",
+   "A szabályok a magánszemélyeknek nyújtott hitelek nagy részére vonatkoznak, a kivételeket az MNB adósságfék-szabályai tartalmazzák."
+  ],
+  [
+   "sub",
+   "0496",
+   "Szabadúszóként a bevételed után 15% személyi jövedelemadót kell fizetned",
+   "Szabadúszóként a jövedelmed után 15% személyi jövedelemadót kell fizetned"
+  ],
+  [
+   "sub",
+   "0496",
+   "vagy a bevétel 10%-ának levonását, de egy adóévben csak az egyik módszer alkalmazható.",
+   "vagy a bevétel 10%-ának levonását."
+  ],
+  [
+   "sub",
+   "0312",
+   "Következő lépés: Készíts",
+   "Készíts"
+  ],
+  [
+   "sub",
+   "0427",
+   "Munkaviszonyban a munkáltató automatikusan levonja a 18,5 százalékos társadalombiztosítási járulékot, így ekkor automatikusan biztosítottá válsz, és jogosult leszel az egészségügyi ellátásokra.",
+   "Munkaviszonyban automatikusan biztosított leszel, a munkáltató pedig levonja a béredből a 18,5 százalékos társadalombiztosítási járulékot; ez teszi lehetővé, hogy igénybe vehesd az egészségügyi ellátásokat."
+  ],
+  [
+   "sub",
+   "0359",
+   "13% szocho-ból áll",
+   "13% szochóból áll"
+  ],
+  [
+   "sub",
+   "0448",
+   "a kripto tranzakciókat",
+   "a kriptotranzakciókat"
+  ]
+ ],
+ "sources": {}
+}
