@@ -17,7 +17,8 @@ Usage:
       reads data/intermediate/final_after_alignment.jsonl   (264 reviewed rows, from align_review.py)
             data/intermediate/<batch>_new_rows.jsonl        (raw generated rows)
             data/intermediate/<batch>_edits.json            (every decision of the review)
-      writes data/final_hu_finance.jsonl / .csv and data/intermediate/expansion_log.json
+      writes data/final_hu_finance.jsonl / .csv, data/intermediate/final_after_expansion.jsonl and
+      data/intermediate/expansion_log.json; scripts/context_pass.py (step 10) then writes the final files
 
 Every generated row is either dropped with a reason or kept, possibly with a new prompt, a rewrite
 or targeted edits (format in review_ops.py). A generated row without a decision stops the script,
@@ -123,9 +124,10 @@ for g in out:
     key = g["prompt"].strip().lower()
     assert key not in seen, f"duplicate prompt: {g['id']} repeats {seen[key]}"
     seen[key] = g["id"]
-with open(ROOT / "data" / "final_hu_finance.jsonl", "w", encoding="utf-8") as f:
-    for g in out:
-        f.write(json.dumps({k: g.get(k) for k in FIELDS}, ensure_ascii=False) + "\n")
+for path in (ROOT / "data" / "final_hu_finance.jsonl", INTER / "final_after_expansion.jsonl"):
+    with open(path, "w", encoding="utf-8") as f:
+        for g in out:
+            f.write(json.dumps({k: g.get(k) for k in FIELDS}, ensure_ascii=False) + "\n")
 with open(ROOT / "data" / "final_hu_finance.csv", "w", encoding="utf-8", newline="") as f:
     w = csv.DictWriter(f, fieldnames=["id", "prompt", "completion", "origin", "seed_id", "category", "edited_in_review"])
     w.writeheader()

@@ -1,0 +1,727 @@
+{
+ "yearly_word_added": [
+  "0001",
+  "0003",
+  "0004",
+  "0009",
+  "0016",
+  "0020",
+  "0022",
+  "0025",
+  "0038",
+  "0047",
+  "0074",
+  "0084",
+  "0103",
+  "0109",
+  "0111",
+  "0119",
+  "0137",
+  "0142",
+  "0190",
+  "0192",
+  "0196",
+  "0206",
+  "0230",
+  "0233",
+  "0265",
+  "0291",
+  "0335",
+  "0405",
+  "0414",
+  "0436",
+  "0446",
+  "0501",
+  "0504",
+  "0508",
+  "0509",
+  "0512",
+  "0513",
+  "0514",
+  "0515",
+  "0516",
+  "0519",
+  "0521",
+  "0527",
+  "0530",
+  "0533"
+ ],
+ "note_added": [
+  "0021",
+  "0026",
+  "0082",
+  "0145",
+  "0146",
+  "0172",
+  "0177",
+  "0194",
+  "0216",
+  "0264",
+  "0312",
+  "0324",
+  "0339",
+  "0342",
+  "0351",
+  "0359",
+  "0385",
+  "0427",
+  "0479",
+  "0496",
+  "0503",
+  "0510",
+  "0518",
+  "0526",
+  "0529",
+  "0532",
+  "0012",
+  "0085",
+  "0113",
+  "0204",
+  "0437",
+  "0445",
+  "0448",
+  "0470",
+  "0502",
+  "0505",
+  "0507",
+  "0511",
+  "0523",
+  "0524",
+  "0525",
+  "0528",
+  "0534",
+  "0536",
+  "0537"
+ ],
+ "no_note": {
+  "0017": "budgeting method",
+  "0034": "budgeting habit",
+  "0035": "budgeting method",
+  "0044": "concept (diversification)",
+  "0063": "spending habit",
+  "0162": "concept (Sharpe ratio)",
+  "0189": "budgeting habit",
+  "0221": "budgeting concept",
+  "0248": "concept (nominal vs real rate)"
+ },
+ "prompt_changed": [
+  {
+   "id": "penziranytu-0001",
+   "before": "Mennyi idő alatt épül fel egy jó hitelminősítés?",
+   "after": "Mennyi idő alatt épül fel egy jó hitelminősítés Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0008",
+   "before": "Érdemes-e diákhitelt felvenni külföldi tanulmányokhoz?",
+   "after": "Érdemes-e a magyar Diákhitelt felvenni külföldi tanulmányokhoz?"
+  },
+  {
+   "id": "penziranytu-0013",
+   "before": "Hogyan kell adózni a kriptovaluták után?",
+   "after": "Hogyan kell adózni a kriptovaluták után Magyarországon 2026-ban?"
+  },
+  {
+   "id": "penziranytu-0014",
+   "before": "Sorold fel és mutasd be azokat a befektetési típusokat, amelyek rendszeres havi bevételt biztosítanak.",
+   "after": "Sorold fel és mutasd be azokat a Magyarországon elérhető befektetési típusokat, amelyek rendszeres havi bevételt biztosítanak."
+  },
+  {
+   "id": "penziranytu-0020",
+   "before": "Mi az a szocho?",
+   "after": "Mi az a szocho (szociális hozzájárulási adó) Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0021",
+   "before": "Mennyi a személyi kölcsönök maximális futamideje?",
+   "after": "Mennyi a személyi kölcsönök maximális futamideje Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0024",
+   "before": "Mit jelent a cafeteria a munkahelyi juttatásoknál?",
+   "after": "Mit jelent a cafeteria a munkahelyi juttatásoknál Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0026",
+   "before": "Mi az az azonnali átutalás?",
+   "after": "Mi az az azonnali átutalás Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0036",
+   "before": "Kérlek, érthetően fejtsd ki a lakáshitel és a fogyasztási hitel közötti főbb különbségeket.",
+   "after": "Kérlek, érthetően fejtsd ki a lakáshitel és a fogyasztási hitel közötti főbb különbségeket Magyarországon."
+  },
+  {
+   "id": "penziranytu-0038",
+   "before": "Hogyan ellenőrizhetem a hitelképességemet online?",
+   "after": "Hogyan ellenőrizhetem a hitelképességemet online Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0048",
+   "before": "Milyen szabályok vonatkoznak a külföldi munkavégzés adózására?",
+   "after": "Milyen szabályok vonatkoznak a külföldi munkavégzés adózására, ha Magyarországon vagyok adóügyi illetőségű?"
+  },
+  {
+   "id": "penziranytu-0050",
+   "before": "Milyen adózási formát érdemes választani külföldi befektetések esetén?",
+   "after": "Milyen adózási formát érdemes választani külföldi befektetések esetén Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0053",
+   "before": "Mikor férek hozzá a nyugdíjpénztárban lévő pénzemhez?",
+   "after": "Mikor férek hozzá az önkéntes nyugdíjpénztárban lévő pénzemhez Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0057",
+   "before": "Lekötött betét vagy állampapír, melyik jobb?",
+   "after": "Lekötött betét vagy állampapír, melyik jobb Magyarországon 2026-ban?"
+  },
+  {
+   "id": "penziranytu-0062",
+   "before": "Kell adót fizetnem a diákmunka után?",
+   "after": "Kell adót fizetnem a diákmunka után Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0069",
+   "before": "Mi a különbség a bruttó és a nettó fizetés között?",
+   "after": "Mi a különbség a bruttó és a nettó fizetés között Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0080",
+   "before": "Milyen adókedvezmények járnak egyetemistáknak?",
+   "after": "Milyen adókedvezmények járnak egyetemistáknak Magyarországon 2026-ban?"
+  },
+  {
+   "id": "penziranytu-0081",
+   "before": "Mennyi önerő szükséges lakásvásárláshoz hitel felvétele esetén?",
+   "after": "Mennyi önerő szükséges lakásvásárláshoz hitel felvétele esetén Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0091",
+   "before": "Érdemes lakástakarékot kötni?",
+   "after": "Érdemes lakástakarékot kötni Magyarországon 2026-ban?"
+  },
+  {
+   "id": "penziranytu-0093",
+   "before": "Kérlek, ismertesd a nyugdíjbefektetések adóhatásait.",
+   "after": "Kérlek, ismertesd a nyugdíjbefektetések adóhatásait Magyarországon."
+  },
+  {
+   "id": "penziranytu-0094",
+   "before": "Mi a legbiztosabb rövid távú befektetés?",
+   "after": "Mi a legbiztosabb rövid távú befektetés Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0097",
+   "before": "Hogyan vehetek állampapírt?",
+   "after": "Hogyan vehetek magyar állampapírt?"
+  },
+  {
+   "id": "penziranytu-0098",
+   "before": "Melyik állampapír típus a legideálisabb választás kezdő befektetők számára?",
+   "after": "Melyik magyar lakossági állampapír-típus a legideálisabb választás kezdő befektetők számára?"
+  },
+  {
+   "id": "penziranytu-0100",
+   "before": "Milyen államilag támogatott nyugdíj-megtakarítások vannak?",
+   "after": "Milyen államilag támogatott nyugdíj-megtakarítások vannak Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0101",
+   "before": "Hányszor vehetek fel ingyen készpénzt havonta?",
+   "after": "Hányszor vehetek fel ingyen készpénzt havonta Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0106",
+   "before": "Biztos, hogy nem veszíthetek az állampapíron?",
+   "after": "Biztos, hogy nem veszíthetek a magyar állampapíron?"
+  },
+  {
+   "id": "penziranytu-0107",
+   "before": "Mennyi adójóváírást kapok a nyugdíj-megtakarításom után?",
+   "after": "Mennyi adójóváírást kapok a nyugdíj-megtakarításom után Magyarországon 2026-ban?"
+  },
+  {
+   "id": "penziranytu-0108",
+   "before": "Mi a BUX?",
+   "after": "Mi a BUX a Budapesti Értéktőzsdén?"
+  },
+  {
+   "id": "penziranytu-0114",
+   "before": "Mennyit kell befizetnem a nyugdíjpénztárba a maximális adójóváíráshoz?",
+   "after": "Mennyit kell befizetnem az önkéntes nyugdíjpénztárba a maximális adójóváíráshoz 2026-ban?"
+  },
+  {
+   "id": "penziranytu-0115",
+   "before": "Mire figyeljek, ha megbízási szerződéssel dolgozom?",
+   "after": "Mire figyeljek, ha megbízási szerződéssel dolgozom Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0116",
+   "before": "Levonható-e a jelzáloghitel kamata az adóalapomból?",
+   "after": "Levonható-e a jelzáloghitel kamata az adóalapomból Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0120",
+   "before": "Mennyi illetéket kell fizetnem öröklés esetén?",
+   "after": "Mennyi illetéket kell fizetnem öröklés esetén Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0122",
+   "before": "Nyugdíjpénztár vagy nyugdíjbiztosítás, melyik jobb?",
+   "after": "Nyugdíjpénztár vagy nyugdíjbiztosítás, melyik jobb Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0124",
+   "before": "Kell-e adóznom a tőzsdei osztalékbevételem után?",
+   "after": "Kell-e adóznom a tőzsdei osztalékbevételem után Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0126",
+   "before": "Hogyan készüljek fel pénzügyileg, ha munkanélküli leszek?",
+   "after": "Hogyan készüljek fel pénzügyileg Magyarországon, ha munkanélküli leszek?"
+  },
+  {
+   "id": "penziranytu-0129",
+   "before": "Kell-e adóznom a külföldi osztalékbevételem után?",
+   "after": "Kell-e adóznom a külföldi osztalékbevételem után, ha Magyarországon vagyok adóügyi illetőségű?"
+  },
+  {
+   "id": "penziranytu-0131",
+   "before": "Milyen költségek terhelik a bankszámlát?",
+   "after": "Milyen költségek terhelik a bankszámlát Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0135",
+   "before": "Elszámolható-e költségként a magán-egészségbiztosítás díja vállalkozóként?",
+   "after": "Elszámolható-e költségként a magán-egészségbiztosítás díja vállalkozóként Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0136",
+   "before": "Kérlek, sorold fel és ismertesd a legfontosabb megtakarítási eszközöket és befektetési lehetőségeket, amelyek hatékony védelmet nyújtanak az infláció ellen.",
+   "after": "Kérlek, sorold fel és ismertesd a legfontosabb Magyarországon elérhető megtakarítási eszközöket és befektetési lehetőségeket, amelyek hatékony védelmet nyújtanak az infláció ellen."
+  },
+  {
+   "id": "penziranytu-0137",
+   "before": "Ki igényelheti a családi adókedvezményt válás után?",
+   "after": "Ki igényelheti a családi adókedvezményt válás után Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0138",
+   "before": "Kell adót fizetni a részvényeken elért nyereség után?",
+   "after": "Kell adót fizetni a részvényeken elért nyereség után Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0139",
+   "before": "Milyen adókedvezményeket hagynak gyakran figyelmen kívül az emberek?",
+   "after": "Milyen adókedvezményeket hagynak gyakran figyelmen kívül az emberek Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0140",
+   "before": "Mennyi adót kell fizetni a bankbetétek kamatai után?",
+   "after": "Mennyi adót kell fizetni a bankbetétek kamatai után Magyarországon 2026-ban?"
+  },
+  {
+   "id": "penziranytu-0142",
+   "before": "Mi az a közérdekű adomány?",
+   "after": "Mi az a közérdekű adomány a magyar adózásban?"
+  },
+  {
+   "id": "penziranytu-0144",
+   "before": "Mennyi idő alatt utalják át a folyósított kölcsönt?",
+   "after": "Mennyi idő alatt utalják át a folyósított kölcsönt Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0146",
+   "before": "Mi történik, ha lejárat előtt szükségem van a pénzre, amit állampapírba tettem?",
+   "after": "Mi történik, ha lejárat előtt szükségem van a pénzre, amit magyar állampapírba tettem?"
+  },
+  {
+   "id": "penziranytu-0158",
+   "before": "Mennyi idő alatt bírálnak el egy lakáshitel-kérelmet?",
+   "after": "Mennyi idő alatt bírálnak el egy lakáshitel-kérelmet Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0160",
+   "before": "Kérlek, sorold fel és mutasd be a legmegfelelőbb megtakarítási lehetőségeket kifejezetten egyetemisták számára.",
+   "after": "Kérlek, sorold fel és mutasd be a legmegfelelőbb, Magyarországon elérhető megtakarítási lehetőségeket kifejezetten egyetemisták számára."
+  },
+  {
+   "id": "penziranytu-0161",
+   "before": "Mire figyeljek, mielőtt személyi kölcsönt veszek fel?",
+   "after": "Mire figyeljek, mielőtt személyi kölcsönt veszek fel Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0166",
+   "before": "Kérlek, sorold fel az azonnali gyorskölcsön igénylésének feltételeit.",
+   "after": "Kérlek, sorold fel az azonnali gyorskölcsön igénylésének feltételeit Magyarországon."
+  },
+  {
+   "id": "penziranytu-0171",
+   "before": "Milyen dokumentumok kellenek személyi kölcsön igényléséhez?",
+   "after": "Milyen dokumentumok kellenek személyi kölcsön igényléséhez Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0175",
+   "before": "Melyik nyugdíjpénztár adózik a legkedvezőbben?",
+   "after": "Melyik nyugdíjpénztár adózik a legkedvezőbben Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0180",
+   "before": "Mit tegyek, ha nem tudom fizetni a hiteltörlesztőmet?",
+   "after": "Mit tegyek Magyarországon, ha nem tudom fizetni a hiteltörlesztőmet?"
+  },
+  {
+   "id": "penziranytu-0184",
+   "before": "Mik a diákigazolvány előnyei?",
+   "after": "Mik a diákigazolvány előnyei Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0186",
+   "before": "Melyik bankszámla a legjobb választás kezdő vállalkozók számára?",
+   "after": "Melyik bankszámla a legjobb választás kezdő vállalkozók számára Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0192",
+   "before": "Mikor kezdődik és meddig tart a diákhitel törlesztése?",
+   "after": "Mikor kezdődik és meddig tart a Diákhitel törlesztése?"
+  },
+  {
+   "id": "penziranytu-0204",
+   "before": "Hogyan változtathatom meg a bankszámlám tulajdonosát?",
+   "after": "Hogyan változtathatom meg a bankszámlám tulajdonosát Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0207",
+   "before": "Védi valami a befektetéseimet, ha a befektetési szolgáltató csődbe megy?",
+   "after": "Védi valami a befektetéseimet Magyarországon, ha a befektetési szolgáltató csődbe megy?"
+  },
+  {
+   "id": "penziranytu-0211",
+   "before": "Hogyan igényelhetek tanulmányi vagy szociális ösztöndíjat az egyetemen?",
+   "after": "Hogyan igényelhetek tanulmányi vagy szociális ösztöndíjat egy magyar egyetemen?"
+  },
+  {
+   "id": "penziranytu-0213",
+   "before": "Milyen hitelt érdemes felvenni egyetemistaként?",
+   "after": "Milyen hitelt érdemes felvenni egyetemistaként Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0214",
+   "before": "Mennyi a diákmunka adómentes összege?",
+   "after": "Mennyi a diákmunka adómentes összege Magyarországon 2026-ban?"
+  },
+  {
+   "id": "penziranytu-0219",
+   "before": "Milyen bankszámlát válasszak egyetemistaként?",
+   "after": "Milyen bankszámlát válasszak egyetemistaként Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0226",
+   "before": "Miért kötelező minden évben adóbevallást készíteni?",
+   "after": "Miért kötelező minden évben adóbevallást készíteni Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0227",
+   "before": "Kell adót fizetni az állampapírok kamata után?",
+   "after": "Kell adót fizetni a magyar lakossági állampapírok kamata után?"
+  },
+  {
+   "id": "penziranytu-0230",
+   "before": "Van-e törvényes felső határa a diákmunkának?",
+   "after": "Van-e törvényes felső határa a diákmunkának Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0235",
+   "before": "Mennyi a diákhitel felvehető maximális összege?",
+   "after": "Mennyi a Diákhitel felvehető maximális összege 2026-ban?"
+  },
+  {
+   "id": "penziranytu-0236",
+   "before": "Mikor minősül az adótervezés adóelkerülésnek?",
+   "after": "Mikor minősül az adótervezés adóelkerülésnek a magyar szabályok szerint?"
+  },
+  {
+   "id": "penziranytu-0238",
+   "before": "Mekkora összeg írható le az adóból otthoni iroda költségeként?",
+   "after": "Mekkora összeg írható le az adóból otthoni iroda költségeként Magyarországon 2026-ban?"
+  },
+  {
+   "id": "penziranytu-0243",
+   "before": "Hogyan számolják ki a szociális hozzájárulási adót (szochót)?",
+   "after": "Hogyan számolják ki a szociális hozzájárulási adót (szochót) Magyarországon 2026-ban?"
+  },
+  {
+   "id": "penziranytu-0247",
+   "before": "Kérlek, ismertesd, hogyan igényelhető áthidaló kölcsön ingatlanvásárláshoz, amíg a régi ingatlan el nem kel.",
+   "after": "Kérlek, ismertesd, hogyan igényelhető Magyarországon áthidaló kölcsön ingatlanvásárláshoz, amíg a régi ingatlan el nem kel."
+  },
+  {
+   "id": "penziranytu-0249",
+   "before": "Hogyan használhatom fel a korábbi évek vállalkozási veszteségeit az adóalap csökkentésére?",
+   "after": "Hogyan használhatom fel a korábbi évek vállalkozási veszteségeit az adóalap csökkentésére Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0250",
+   "before": "Milyen költségei vannak a diákszámlának?",
+   "after": "Milyen költségei vannak a diákszámlának Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0252",
+   "before": "Kérlek, sorold fel a külföldi készpénzfelvétel lehetséges költségeit.",
+   "after": "Kérlek, sorold fel a magyar bankkártyával történő külföldi készpénzfelvétel lehetséges költségeit."
+  },
+  {
+   "id": "penziranytu-0256",
+   "before": "Érdemes diákhitelt felvenni?",
+   "after": "Érdemes a Diákhitelt felvenni?"
+  },
+  {
+   "id": "penziranytu-0257",
+   "before": "Van-e díja a bankszámlák közötti átutalásnak?",
+   "after": "Van-e díja a bankszámlák közötti átutalásnak Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0263",
+   "before": "Kérlek, sorold fel és mutasd be a főbb megtakarítási számlatípusokat.",
+   "after": "Kérlek, sorold fel és mutasd be a főbb Magyarországon elérhető megtakarítási számlatípusokat."
+  },
+  {
+   "id": "penziranytu-0271",
+   "before": "Hogyan igényelhetem vissza a túlfizetett adómat?",
+   "after": "Hogyan igényelhetem vissza a túlfizetett adómat Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0272",
+   "before": "Melyek jelenleg a legbiztonságosabb állampapírok?",
+   "after": "Melyek jelenleg a legbiztonságosabb magyar állampapírok?"
+  },
+  {
+   "id": "penziranytu-0276",
+   "before": "Mekkora hitelkeretet igényelhetek egyetemistaként?",
+   "after": "Mekkora hitelkeretet igényelhetek egyetemistaként Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0289",
+   "before": "Mi a diákmunka során elérhető maximális kereset összege?",
+   "after": "Mi a diákmunka során elérhető maximális kereset összege Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0290",
+   "before": "Hogyan nyithatok megtakarítási számlát kiskorú gyermeknek?",
+   "after": "Hogyan nyithatok megtakarítási számlát kiskorú gyermeknek Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0293",
+   "before": "Milyen megtakarítási eszközök tekinthetők kockázatmentesnek?",
+   "after": "Milyen megtakarítási eszközök tekinthetők kockázatmentesnek Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0299",
+   "before": "Biztonságban van a pénzem a bankban, ha a bank csődbe megy?",
+   "after": "Biztonságban van a pénzem egy magyar bankban, ha a bank csődbe megy?"
+  },
+  {
+   "id": "penziranytu-0312",
+   "before": "Milyen adót kell fizetnem, ha kiadom a lakásomat?",
+   "after": "Milyen adót kell fizetnem Magyarországon, ha kiadom a lakásomat?"
+  },
+  {
+   "id": "penziranytu-0335",
+   "before": "Kell-e adót fizetnem, ha eladom a lakásomat?",
+   "after": "Kell-e adót fizetnem Magyarországon, ha eladom a lakásomat?"
+  },
+  {
+   "id": "penziranytu-0342",
+   "before": "Hogyan adózik az ETF-eken elért nyereség?",
+   "after": "Hogyan adózik az ETF-eken elért nyereség Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0359",
+   "before": "Hogyan adózik a külföldi bankszámlán kapott kamat?",
+   "after": "Hogyan adózik a külföldi bankszámlán kapott kamat, ha Magyarországon vagyok adóügyi illetőségű?"
+  },
+  {
+   "id": "penziranytu-0405",
+   "before": "Hol cserélhetem ki a szakadt vagy sérült bankjegyet?",
+   "after": "Hol cserélhetem ki a szakadt vagy sérült forintbankjegyet?"
+  },
+  {
+   "id": "penziranytu-0427",
+   "before": "Mire figyeljek adózás szempontjából az első munkahelyemen?",
+   "after": "Mire figyeljek adózás szempontjából az első magyarországi munkahelyemen?"
+  },
+  {
+   "id": "penziranytu-0436",
+   "before": "Mi a különbség a bruttó és a nettó kamat között?",
+   "after": "Mi a különbség a bruttó és a nettó kamat között Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0437",
+   "before": "Mit tegyek, ha valaki visszaél a személyes adataimmal a bankomnál?",
+   "after": "Mit tegyek Magyarországon, ha valaki visszaél a személyes adataimmal a bankomnál?"
+  },
+  {
+   "id": "penziranytu-0446",
+   "before": "Milyen árfolyamon váltják át a pénzt, ha külföldre utalok?",
+   "after": "Milyen árfolyamon váltják át a pénzt, ha magyar bankszámláról külföldre utalok?"
+  },
+  {
+   "id": "penziranytu-0448",
+   "before": "Hol tehetek bejelentést, ha kriptós befektetési csalás áldozata lettem?",
+   "after": "Hol tehetek bejelentést Magyarországon, ha kriptós befektetési csalás áldozata lettem?"
+  },
+  {
+   "id": "penziranytu-0470",
+   "before": "Hogyan vihetem át a bankszámlámat egy másik bankba?",
+   "after": "Hogyan vihetem át a bankszámlámat egy másik magyar bankba?"
+  },
+  {
+   "id": "penziranytu-0479",
+   "before": "Mi az az adósságfék, és hogyan korlátozza a felvehető hitelt?",
+   "after": "Mi az az adósságfék a magyar hitelszabályokban, és hogyan korlátozza a felvehető hitelt?"
+  },
+  {
+   "id": "penziranytu-0496",
+   "before": "Hogyan adózom, ha szabadúszóként dolgozom?",
+   "after": "Hogyan adózom Magyarországon, ha szabadúszóként dolgozom?"
+  },
+  {
+   "id": "penziranytu-0501",
+   "before": "Mire jó az Európai Egészségbiztosítási Kártya, és hogyan igényelhetem?",
+   "after": "Mire jó az Európai Egészségbiztosítási Kártya, és hogyan igényelhetem Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0502",
+   "before": "Mire figyeljek, mielőtt aláírom az albérleti szerződést?",
+   "after": "Mire figyeljek, mielőtt aláírom az albérleti szerződést Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0503",
+   "before": "Mi a különbség a kötelező gépjármű-felelősségbiztosítás és a casco között?",
+   "after": "Mi a különbség a kötelező gépjármű-felelősségbiztosítás és a casco között Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0504",
+   "before": "Mennyi készpénzt vihetek magammal, ha az Európai Unión kívülre utazom?",
+   "after": "Mennyi készpénzt vihetek magammal, ha Magyarországról az Európai Unión kívülre utazom?"
+  },
+  {
+   "id": "penziranytu-0505",
+   "before": "Mi az a kollégiumi díj, és mitől függ, mennyit kell fizetnem?",
+   "after": "Mi az a kollégiumi díj a magyar egyetemeken, és mitől függ, mennyit kell fizetnem?"
+  },
+  {
+   "id": "penziranytu-0506",
+   "before": "Mi az az alkalmi munka, és hogyan adózik?",
+   "after": "Mi az az alkalmi munka, és hogyan adózik Magyarországon 2026-ban?"
+  },
+  {
+   "id": "penziranytu-0510",
+   "before": "Mire figyeljek, ha pénzt kölcsönzök egy barátomnak?",
+   "after": "Mire figyeljek Magyarországon, ha pénzt kölcsönzök egy barátomnak?"
+  },
+  {
+   "id": "penziranytu-0512",
+   "before": "Mi az az egészségpénztár, és milyen adókedvezmény jár utána?",
+   "after": "Mi az az egészségpénztár, és milyen adókedvezmény jár utána Magyarországon 2026-ban?"
+  },
+  {
+   "id": "penziranytu-0514",
+   "before": "Mennyi pénz kell ahhoz, hogy elköltözzek otthonról?",
+   "after": "Mennyi pénz kell ahhoz Magyarországon, hogy elköltözzek otthonról?"
+  },
+  {
+   "id": "penziranytu-0515",
+   "before": "Hogyan olvassam el a bérjegyzékemet?",
+   "after": "Hogyan olvassam el a bérjegyzékemet, ha Magyarországon dolgozom?"
+  },
+  {
+   "id": "penziranytu-0516",
+   "before": "Mit tegyek, ha a bankkártyámmal olyan fizetés történt, amit nem én indítottam?",
+   "after": "Mit tegyek, ha a magyar bankkártyámmal olyan fizetés történt, amit nem én indítottam?"
+  },
+  {
+   "id": "penziranytu-0518",
+   "before": "Kell-e utasbiztosítást kötnöm, ha az Európai Unión belül utazom?",
+   "after": "Kell-e utasbiztosítást kötnöm, ha Magyarországról az Európai Unión belül utazom?"
+  },
+  {
+   "id": "penziranytu-0519",
+   "before": "Kell-e külföldi bankszámlát nyitnom, ha egy félévre külföldre megyek tanulni?",
+   "after": "Kell-e külföldi bankszámlát nyitnom, ha egy magyar egyetemről egy félévre külföldre megyek tanulni?"
+  },
+  {
+   "id": "penziranytu-0520",
+   "before": "Kaphatok-e lakhatási támogatást albérlethez egyetemistaként?",
+   "after": "Kaphatok-e lakhatási támogatást albérlethez magyar egyetemistaként?"
+  },
+  {
+   "id": "penziranytu-0521",
+   "before": "Mi az az átalányadózás, és kinek érdemes választani?",
+   "after": "Mi az az átalányadózás Magyarországon, és kinek érdemes választani?"
+  },
+  {
+   "id": "penziranytu-0522",
+   "before": "Mi az az alapszámla, és kinek jár?",
+   "after": "Mi az az alapszámla Magyarországon, és kinek jár?"
+  },
+  {
+   "id": "penziranytu-0523",
+   "before": "Mit tegyek, ha rossz számlaszámra utaltam pénzt?",
+   "after": "Mit tegyek, ha egy magyar bankszámláról rossz számlaszámra utaltam pénzt?"
+  },
+  {
+   "id": "penziranytu-0524",
+   "before": "Mi az a másodlagos számlaazonosító, és hogyan utalhatok telefonszámra?",
+   "after": "Mi az a másodlagos számlaazonosító, és hogyan utalhatok telefonszámra Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0526",
+   "before": "Mennyi kauciót kérhet a bérbeadó, és mikor kapom vissza?",
+   "after": "Mennyi kauciót kérhet a bérbeadó Magyarországon, és mikor kapom vissza?"
+  },
+  {
+   "id": "penziranytu-0528",
+   "before": "Visszaküldhetem az interneten vett terméket, ha meggondoltam magam?",
+   "after": "Visszaküldhetem a magyar webáruházban vett terméket, ha meggondoltam magam?"
+  },
+  {
+   "id": "penziranytu-0529",
+   "before": "Megéri albérlőként saját ingóságbiztosítást kötni?",
+   "after": "Megéri albérlőként saját ingóságbiztosítást kötni Magyarországon?"
+  },
+  {
+   "id": "penziranytu-0530",
+   "before": "Kell-e adót vagy illetéket fizetnem, ha a szüleimtől pénzt kapok ajándékba?",
+   "after": "Kell-e adót vagy illetéket fizetnem Magyarországon, ha a szüleimtől pénzt kapok ajándékba?"
+  },
+  {
+   "id": "penziranytu-0531",
+   "before": "Milyen rendszeres költségekkel számoljak, ha veszek egy használt autót?",
+   "after": "Milyen rendszeres költségekkel számoljak Magyarországon, ha veszek egy használt autót?"
+  },
+  {
+   "id": "penziranytu-0533",
+   "before": "Mi a különbség a jótállás és a szavatosság között?",
+   "after": "Mi a különbség a jótállás és a szavatosság között a magyar szabályok szerint?"
+  },
+  {
+   "id": "penziranytu-0535",
+   "before": "Mi az az egészségügyi szolgáltatási járulék, és mikor kell fizetnem?",
+   "after": "Mi az az egészségügyi szolgáltatási járulék Magyarországon, és mikor kell fizetnem?"
+  },
+  {
+   "id": "penziranytu-0537",
+   "before": "Hogyan ellenőrizhetem, hogy jogosult vagyok-e egészségügyi ellátásra?",
+   "after": "Hogyan ellenőrizhetem, hogy jogosult vagyok-e egészségügyi ellátásra Magyarországon?"
+  }
+ ],
+ "summary": {
+  "rows": 320,
+  "yearly_word_added": 45,
+  "note_added": 45,
+  "prompts_changed": 122,
+  "answers_with_yearly_caveat": 313,
+  "answers_without_and_not_exempt": []
+ }
+}

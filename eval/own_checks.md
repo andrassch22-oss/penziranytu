@@ -5,8 +5,8 @@ Automatic checks run by `scripts/own_checks.py` (no LLM involved).
 | Check | Before (seed) | After (final dataset) |
 |---|---|---|
 | Rows | 99 | 320 |
-| Avg. prompt length (words) | 6.8 | 8.2 |
-| Avg. completion length (words) | 46.7 | 158.6 |
+| Avg. prompt length (words) | 6.8 | 8.7 |
+| Avg. completion length (words) | 46.7 | 160.9 |
 | Exact duplicate prompts | 0 | 0 |
 | Near-duplicate prompts (case/accents/punctuation ignored) | 0 | 0 |
 | Rows detected as Hungarian | 100% | 100% |

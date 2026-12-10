@@ -22,14 +22,14 @@
   },
   "after": {
     "rows": 320,
-    "avg_prompt_words": 8.2,
-    "avg_completion_words": 158.6,
+    "avg_prompt_words": 8.7,
+    "avg_completion_words": 160.9,
     "exact_duplicate_prompts": 0,
     "near_duplicate_prompts": 0,
     "hungarian_share": 1.0,
     "official_source_share": 0.803,
     "official_body_wide_share": 0.828,
-    "next_step_share": 0.884,
+    "next_step_share": 0.881,
     "key_fact_rows": {
       "2026 gross minimum wage = 322 800 Ft": 21,
       "interest tax 15% SZJA + 13% szocho = 28%": 51,

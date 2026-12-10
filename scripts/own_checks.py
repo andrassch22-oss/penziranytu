@@ -24,6 +24,9 @@ HU_CHARS = set("áéíóöőúüűÁÉÍÓÖŐÚÜŰ")
 OFFICIAL = re.compile(r"\b(NAV|MNB|ÁKK|Kincstár|Államkincstár|Diákhitel Központ|allampapir\.hu|nav\.gov\.hu|mnb\.hu)", re.I)
 # wider list, added with run 6, whose topics (health insurance, consumer rights, renting) point to other bodies
 OFFICIAL_WIDE = re.compile(OFFICIAL.pattern[:-1] + r"|NEAK|kormányablak|kormányhivatal|fogyasztóvédelmi hatóság|békéltető testület|Tempus Közalapítvány)", re.I)
+# the standard "rules change yearly" sentence added by context_pass.py contains "ellenőrizd"; it is removed
+# before the next-step check so that it is not counted as a next step
+STD_NOTE = re.compile(r"\s*A vonatkozó szabályok és (összegek|eljárások|díjak) évente változhatnak, ezért az aktuális \w+ mindig hivatalos forrásból ellenőrizz?(d|étek)\.")
 NEXT_STEP = re.compile(r"(következő lépés|első lépés|érdemes|nézd meg|ellenőrizd|kezdd|kérdezd|számold ki|nyisd|állíts be|írd fel|hasonlítsd össze|keresd)", re.I)
 
 # (topic regex, correct-figure regex, wrong-figure regex, description)
@@ -90,7 +93,7 @@ def stats(rows):
         "hungarian_share": round(sum(looks_hungarian(p + " " + c) for p, c in rows) / n, 3),
         "official_source_share": round(sum(bool(OFFICIAL.search(c)) for _, c in rows) / n, 3),
         "official_body_wide_share": round(sum(bool(OFFICIAL_WIDE.search(c)) for _, c in rows) / n, 3),
-        "next_step_share": round(sum(bool(NEXT_STEP.search(c[-260:])) for _, c in rows) / n, 3),
+        "next_step_share": round(sum(bool(NEXT_STEP.search(STD_NOTE.sub("", c).rstrip()[-260:])) for _, c in rows) / n, 3),
         "key_fact_rows": dict(fact_rows),
         "key_fact_contradictions": dict(fact_bad),
         "contradiction_examples": bad_examples[:20],
